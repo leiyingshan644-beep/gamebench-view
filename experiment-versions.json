@@ -258,6 +258,23 @@
       "model": "固定脚本",
       "source": "无完整运行提交",
       "attempts": 5
+    },
+    {
+      "id": "skydive-mac-20261221-v1",
+      "checkpoint": null,
+      "suite": "gamebench-57-v2 · Mac 子集 24 项",
+      "state": "external",
+      "model": "Skydive",
+      "harness": "mac-chrome-v1",
+      "attempts": 24,
+      "code": null,
+      "sources": {
+        "推箱子核验版本": "2ad7bb807939ab10f314d75ffea4dbdd133127f0",
+        "Mac 游戏库部署版本": "4d365be594e6a7bbddd3678428bac169fca29dd7"
+      },
+      "source": "MacBook / Chrome，11 款游戏，每题一局。按游戏判分，任务回执时间窗与 V1 提示词逐局匹配。按键或点击各计一次。2048 上限 640，滚珠迷宫与六边形消除上限 512，其余 160。独立展示。",
+      "config": "071922de4c92dd4a96dc9dba10a15c4932ca0a641f5ec0b2f996d278fe6df24b",
+      "projection_sha256": "f0f5a9083fb4cdf34f471c989b992635c7974abc23dd2fb37247675b273bac58"
     }
   ],
   "v3": {

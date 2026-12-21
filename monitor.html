@@ -326,8 +326,15 @@ function currentEntry(id,title,items){
 }
 const increments=snapshot.groups.map(g=>currentEntry(g.id,g.name,allTasks.filter(t=>t.batch===g.id)));
 const pairEntry=entries[0];
+// External single-trial results remain separate from the AMP1 collections and the paired checkpoints.
+const skydive={"id":"skydive-mac-20261221-v1","model":"Skydive","harness":"mac-chrome-v1","updated_at":"2026-12-21T14:03:40.200107+00:00","tasks":[{"task_id":"sokoban-two-push-depot-v1","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:08:00.376735+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":5,"last_executed_seq":5,"wall_elapsed_ms":78378,"active_to_finish_ms":4276}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"sokoban-lmgame-level-1","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:22:51.345823+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":16,"last_executed_seq":16,"wall_elapsed_ms":6207,"active_to_finish_ms":7650}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"sokoban-lmgame-level-2","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:23:23.682440+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":24,"last_executed_seq":24,"wall_elapsed_ms":5809,"active_to_finish_ms":10898}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"sokoban-lmgame-level-3","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:23:41.817728+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":19,"last_executed_seq":19,"wall_elapsed_ms":4880,"active_to_finish_ms":10004}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"sokoban-lmgame-level-4","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:24:00.105951+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":33,"last_executed_seq":33,"wall_elapsed_ms":7571,"active_to_finish_ms":15093}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"sokoban-lmgame-level-5","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:24:17.191769+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":99,"last_executed_seq":99,"wall_elapsed_ms":20199,"active_to_finish_ms":23283}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"sokoban-lmgame-level-6","game_id":"sokoban","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-20T17:24:59.061140+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":34,"last_executed_seq":34,"wall_elapsed_ms":15559,"active_to_finish_ms":31412}],"action_limit":160,"prompt_version":"sokoban-prompt-v1","prompt_sha256":"44cfc0893b91e1a8f28faa9a240763000c16fd090d0674b9797b138ca4979172","prompt_matched":true},{"task_id":"2048-target-128","game_id":"2048","code":"E","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T03:16:59.459015+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":72,"last_executed_seq":72,"wall_elapsed_ms":90363,"active_to_finish_ms":93171}],"action_limit":640,"prompt_version":"2048-prompt-v1","prompt_sha256":"563296d24e1e58cb5caca9c068ca8cec7485d1bb06d6c2e046bdfca3e2106275","prompt_matched":true},{"task_id":"2048-target-256","game_id":"2048","code":"E","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T07:49:04.538891+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":131,"last_executed_seq":131,"wall_elapsed_ms":153818,"active_to_finish_ms":156734}],"action_limit":640,"prompt_version":"2048-prompt-v1","prompt_sha256":"563296d24e1e58cb5caca9c068ca8cec7485d1bb06d6c2e046bdfca3e2106275","prompt_matched":true},{"task_id":"2048-target-512","game_id":"2048","code":"E","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T08:49:16.354924+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":249,"last_executed_seq":249,"wall_elapsed_ms":211229,"active_to_finish_ms":213315}],"action_limit":640,"prompt_version":"2048-prompt-v1","prompt_sha256":"563296d24e1e58cb5caca9c068ca8cec7485d1bb06d6c2e046bdfca3e2106275","prompt_matched":true,"reason":"第 249 步通关，采用本机 640 次操作上限。"},{"task_id":"gw-tetris-seed42-score-100","game_id":"gw-tetris","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T10:04:37.216627+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":10,"last_executed_seq":10,"wall_elapsed_ms":11980,"active_to_finish_ms":14444}],"action_limit":160,"prompt_version":"gw-tetris-prompt-v1","prompt_sha256":"7b27177e4f73539d63f203f70dfa2a244d7afbda30951802bb7ebe18243976e9","prompt_matched":true,"reason":"末帧计分动画仍显示 70。独立重放核对 11 帧一致，第 10 步实际达到 104 分。"},{"task_id":"gw-tetris-seed42-score-200","game_id":"gw-tetris","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T11:24:17.667573+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":24,"last_executed_seq":24,"wall_elapsed_ms":22225,"active_to_finish_ms":24770}],"action_limit":160,"prompt_version":"gw-tetris-prompt-v1","prompt_sha256":"7b27177e4f73539d63f203f70dfa2a244d7afbda30951802bb7ebe18243976e9","prompt_matched":true},{"task_id":"lights-out-3x3-0001","game_id":"lights-out","code":"A","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:05:47.330185+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":3,"last_executed_seq":3,"wall_elapsed_ms":3677,"active_to_finish_ms":5338}],"action_limit":160,"prompt_version":"lights-out-prompt-v1","prompt_sha256":"1c6a4e0868a377d8a2ea778094c055b45f30d60d3bfd9c65d75006f3592bc9ec","prompt_matched":true},{"task_id":"lights-out-5x5-0001","game_id":"lights-out","code":"A","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:05:59.851059+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":6,"last_executed_seq":6,"wall_elapsed_ms":12946,"active_to_finish_ms":14907}],"action_limit":160,"prompt_version":"lights-out-prompt-v1","prompt_sha256":"1c6a4e0868a377d8a2ea778094c055b45f30d60d3bfd9c65d75006f3592bc9ec","prompt_matched":true},{"task_id":"gw-astray-level-1","game_id":"gw-astray","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:06:42.763512+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":23,"last_executed_seq":23,"wall_elapsed_ms":154611,"active_to_finish_ms":171015}],"action_limit":512,"prompt_version":"gw-astray-prompt-v1","prompt_sha256":"4753d3cd491d00820e0f99cd0292466dee75cc61b4b78e3a09bc43bf8e91f449","prompt_matched":true},{"task_id":"hanoi-3-disks","game_id":"hanoi","code":"A","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:46:24.430243+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":14,"last_executed_seq":14,"wall_elapsed_ms":10866,"active_to_finish_ms":12808}],"action_limit":160,"prompt_version":"hanoi-prompt-v1","prompt_sha256":"a3b2ec148d7900a4e48f6d8143b691b3a31c92ca329f2933018c93ccae54289c","prompt_matched":true},{"task_id":"hanoi-4-disks","game_id":"hanoi","code":"A","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:46:44.787719+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":30,"last_executed_seq":30,"wall_elapsed_ms":14296,"active_to_finish_ms":16322}],"action_limit":160,"prompt_version":"hanoi-prompt-v1","prompt_sha256":"a3b2ec148d7900a4e48f6d8143b691b3a31c92ca329f2933018c93ccae54289c","prompt_matched":true},{"task_id":"gw-hextris-level-1-score-100","game_id":"gw-hextris","code":"C","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:47:18.506408+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":61,"last_executed_seq":61,"wall_elapsed_ms":79907,"active_to_finish_ms":82260}],"action_limit":512,"prompt_version":"gw-hextris-prompt-v1","prompt_sha256":"2612c6adfcb334acc2768cda6899d2fcfda00ef6a300669c09d5a9ba77db8183","prompt_matched":true},{"task_id":"minesweeper-beginner-0001","game_id":"minesweeper","code":"A","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T12:48:58.127004+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":46,"last_executed_seq":46,"wall_elapsed_ms":24413,"active_to_finish_ms":26398}],"action_limit":160,"prompt_version":"minesweeper-prompt-v1","prompt_sha256":"ef63f9b7d4fc7b0f0773d32ddb91c3220113e540b46112ac95dceb058c94292d","prompt_matched":true},{"task_id":"sliding-puzzle-3x3-0001","game_id":"sliding-puzzle","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T13:56:54.116882+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":8,"last_executed_seq":8,"wall_elapsed_ms":8446,"active_to_finish_ms":10647}],"action_limit":160,"prompt_version":"sliding-puzzle-prompt-v1","prompt_sha256":"12dc6239e47ab587f80c88d40e27192bd2ba802d2044f519c8543370498c888e","prompt_matched":true},{"task_id":"sliding-puzzle-4x4-0001","game_id":"sliding-puzzle","code":"B","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T13:57:56.744856+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":12,"last_executed_seq":12,"wall_elapsed_ms":9336,"active_to_finish_ms":11084}],"action_limit":160,"prompt_version":"sliding-puzzle-prompt-v1","prompt_sha256":"12dc6239e47ab587f80c88d40e27192bd2ba802d2044f519c8543370498c888e","prompt_matched":true},{"task_id":"clickerheroes_cash_reserve","game_id":"clickerheroes","code":"E","status":"failure","attempts":1,"first_success_attempt":null,"records":[{"started_at_utc":"2026-12-21T13:58:36.187002+00:00","success":false,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":93,"last_executed_seq":81,"wall_elapsed_ms":59694,"active_to_finish_ms":69876}],"action_limit":160,"prompt_version":"clickerheroes-prompt-v1","prompt_sha256":"e2c257f096df8d04848e005d6c0ecfb5a7f20b5fa9476cae3c539985cae2bb3b","prompt_matched":true,"reason":"提交后游戏判分为失败，Skydive 回执状态为 ended_unverified。"},{"task_id":"clickerheroes_early_investment","game_id":"clickerheroes","code":"E","status":"failure","attempts":1,"first_success_attempt":null,"records":[{"started_at_utc":"2026-12-21T14:00:22.630566+00:00","success":false,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":80,"last_executed_seq":66,"wall_elapsed_ms":59466,"active_to_finish_ms":69814}],"action_limit":160,"prompt_version":"clickerheroes-prompt-v1","prompt_sha256":"e2c257f096df8d04848e005d6c0ecfb5a7f20b5fa9476cae3c539985cae2bb3b","prompt_matched":true,"reason":"提交后游戏判分为失败，Skydive 回执状态为 ended_unverified。"},{"task_id":"wordle-answer-0001","game_id":"wordle","code":"A","status":"success","attempts":1,"first_success_attempt":1,"records":[{"started_at_utc":"2026-12-21T14:03:37.353511+00:00","success":true,"closed":true,"interrupted":null,"human_assisted":false,"frame_id":6,"last_executed_seq":6,"wall_elapsed_ms":2320,"active_to_finish_ms":4112}],"action_limit":160,"prompt_version":"wordle-prompt-v1","prompt_sha256":"4668fba45e426952a964a0d1c10c546760b76e1f01f1d647dd40dd2d27609ef8","prompt_matched":true}]};
+const macLane={...skydive,lane:"skydive",planned_tasks:skydive.tasks.length,
+ valid_tasks:skydive.tasks.filter(t=>["success","failure"].includes(t.status)).length,
+ tasks:skydive.tasks.map(t=>({...t,title:allTasks.find(c=>c.task_id===t.task_id)?.title}))};
+const macEntry={id:skydive.id,name:"Skydive · Mac 外部实测",title:"Skydive",external:true,lanes:[macLane]};
+entries.push(macEntry);
 entries.unshift(currentEntry(overall,"全目录",allTasks),...increments);
-for(const entry of [entries[0],...increments,pairEntry]){
+for(const entry of [entries[0],...increments,pairEntry,macEntry]){
  const b=document.createElement("button");
  b.dataset.run=entry.id;
  b.textContent=entry===pairEntry?base.planned_tasks+" 题双框架对照":entry.title+" "+entry.lanes[0].planned_tasks+" 项";
@@ -335,8 +342,8 @@ for(const entry of [entries[0],...increments,pairEntry]){
  $("presets").append(b);
 }
 Object.assign(state,{review:"待复核",debug:"仅调试",checked:"关键动作已验",reached:"试验目标达成"});
-const label=x=>({freefall:"Freefall","amp1-v4":"AMP1 v4"}[x.harness]||x.harness);
-const priority=e=>e.current?3:e===pairEntry?2:e.xr?1:0;
+const label=x=>({"mac-chrome-v1":"Skydive · Mac",freefall:"Freefall","amp1-v4":"AMP1 v4"}[x.harness]||x.harness);
+const priority=e=>e.external?2:e.current?3:e===pairEntry?2:e.xr?1:0;
 const archiveOrder=entries.map((e,i)=>i).sort((a,b)=>priority(entries[b])-priority(entries[a]));
 entries.forEach((e,i)=>$("source").add(new Option(e.name,i)));
 const options=(node,all,values)=>node.replaceChildren(new Option(all,""),...Object.entries(values).map(([k,v])=>new Option(v,k)));
@@ -411,7 +418,12 @@ function update(){
  for(const b of $("presets").children)b.setAttribute("aria-pressed",b.dataset.run===entry.id);
  $("asof").textContent=entry.current?"最近一次尝试开始于 "+when(entry.lanes[0].updated_at)+"（北京）":"历史快照 · 北京时间 "+when(data.asof);
  $("legend").textContent=entry.current?"维度得分先在同一游戏内取平均，再按游戏等权汇总。全组通过率按任务计算，每题只计一次。异常、待复核和仅调试的任务不进入分母。点击维度名可核对逐题结果。":originalLegend;
- if(entry.current){
+ if(entry.external){
+   $("asof").textContent="本机结算至 "+when(skydive.updated_at)+"（北京）";
+   $("legend").textContent="维度内先按游戏等权，整组通过率按任务等权。该组独立展示，原 Q57 对照与全目录保持原口径。";
+   $("revision").href="coverage.html?view=versions&run="+encodeURIComponent(entry.id);
+   $("revision").textContent="查看本机版本和操作预算 →";
+ }else if(entry.current){
    $("revision").href="coverage.html?view=versions"+(entry.id===overall?"":"&run="+encodeURIComponent(entry.id));
    $("revision").textContent=entry.id===overall?"查看各批次的版本依据 →":"查看本批次的版本依据 →";
  }else{
@@ -444,7 +456,8 @@ function update(){
  const states=entry.current?Object.fromEntries(lanes[0].tasks.map(t=>[t.status,state[t.status]])):resultOptions;
  options($("state"),"所有结果",states);
  if(previous in states)$("state").value=previous;
- $("desc").textContent=entry.current?(entry.id===overall?
+ $("desc").textContent=entry.external?
+ "MacBook / Chrome · 每题一局。各游戏共用该游戏的 V1 提示词，按回执时间窗和指令摘要核对。点击任务查看判分和设备回放。":entry.current?(entry.id===overall?
    "按任务 ID 跨批次汇总，包含练习与仿真，仅供进度核对。Freefall 的同题对照保留在原 "+base.planned_tasks+" 题档案中。":
    entry.id+" · 独立增量测试，已计入全目录。仿真和 VR 局部目标按各自任务规则判分。"):hist ? [hist.suite_id,hist.status==="sealed"?"已封存":"未封存",...Object.entries(data.latest).filter(([,id])=>id===entry.id).map(([h])=>h+" 最新检查点")].join(" · ") :
  data.paired.experiment_id+" · "+data.paired.suite_version+" · "+({stopped:"两路均已跑完，异常题未计分",finished:"已完成",running:"采集时运行中",failed:"执行异常"}[data.paired.state])+"。两组有效题目不同，请按同一题目核对。";
@@ -454,6 +467,19 @@ function update(){
     if(hist && t.score===null && ["success","failure"].includes(t.status))t.status="invalid";
     if(!byID.has(t.task_id))byID.set(t.task_id,{game:t.game_id+(t.title?" · "+t.title:""),id:t.task_id,code:codeOf(t)||"unmapped",items:[]});
     byID.get(t.task_id).items[i]=t;
+  }
+  if(entry.external){
+   const r=taskRate(l), actions=l.tasks.reduce((s,t)=>s+t.records[0].last_executed_seq,0);
+   const games=new Set(l.tasks.map(t=>t.game_id)).size;
+   return `<article class="panel lane" style="--lane:${colors[0]}">
+    <div class="line"><h3>Skydive · Mac</h3><span class="rate">${display(r.score)}%</span></div>
+    <div class="line"><strong>${r.passed} / ${r.valid} 项通过</strong><small>${games} 款游戏 · ${actions} 次操作</small></div>
+    <div class="meter"><i style="width:${r.score}%"></i><i style="width:${100-r.score}%"></i></div>
+    <p>成功按游戏判分。两项失败均来自 Clicker Heroes。</p>
+   </article><article class="panel lane" style="--lane:${colors[1]}">
+    <h3>单局操作预算</h3><p>2048 上限为 640 次，滚珠迷宫和六边形消除为 512 次。其余任务为 160 次。</p>
+    <small>按游戏收到的操作计数，观察帧另计。此组使用独立预算。</small>
+   </article>`;
   }
   if(entry.current)return currentCard(entry,0)+(entry.id===overall?currentCard(increments[0],1):"");
   const n=l.tasks.filter(t=>t.status==="success").length;
@@ -485,8 +511,8 @@ function update(){
    const count=tasks.filter(t=>t.code===key).length;
    const scope='<small class="scope"><span>本组 '+count+' 题</span>'+directory+'</small>';
    return "<tr><td>"+first+(tip?"<small>"+tip+"</small>":"")+scope+"</td>"+lanes.map((l,i)=>scoreCell(score(l,key),i)).join("")+"</tr>";
- }).join("")+"</tbody><tfoot><tr><td>"+(entry.current?"全组通过率（%）<small>有效任务等权</small>":"总分<small>原评测维度等权</small>")+"</td>"+
-   lanes.map((l,i)=>scoreCell(entry.current?taskRate(l):totalScore(l),i)).join("")+"</tr></tfoot>";
+ }).join("")+"</tbody><tfoot><tr><td>"+(entry.current||entry.external?"全组通过率（%）<small>有效任务等权</small>":"总分<small>原评测维度等权</small>")+"</td>"+
+   lanes.map((l,i)=>scoreCell(entry.current||entry.external?taskRate(l):totalScore(l),i)).join("")+"</tr></tfoot>";
  $("rows").innerHTML="<thead><tr><th>游戏 / 任务 ID</th><th>能力维度</th>"+heads+"</tr></thead><tbody></tbody>";
  filter();
 }
@@ -499,7 +525,7 @@ function filter(){
  $("count").textContent=filtered.length+" / "+tasks.length+" 题";
  $("empty").hidden=filtered.length>0;
  $("rows").tBodies[0].innerHTML=filtered.map(t=>`<tr><td><button>${escapeText(t.game)}<small>${escapeText(t.id)}</small></button></td><td>${escapeText(labels[t.code])}</td>`+
- t.items.map(r=>`<td><span class="pill ${escapeText(r.status)}">${escapeText(state[r.status]||r.status)}</span>　<small style="display:inline">${active().xr?(r.records[0].frames?r.records[0].frames.length+" 帧":r.records.length+" 局"):r.first_success_attempt&&r.status==='success'?"第 "+r.first_success_attempt+" 次通过":"尝试 "+(r.attempts??0)+" 次"}</small></td>`).join("")+"</tr>").join("");
+ t.items.map(r=>`<td><span class="pill ${escapeText(r.status)}">${escapeText(state[r.status]||r.status)}</span>　<small style="display:inline">${active().external?r.records[0].last_executed_seq+" / "+r.action_limit+" 次操作":active().xr?(r.records[0].frames?r.records[0].frames.length+" 帧":r.records.length+" 局"):r.first_success_attempt&&r.status==='success'?"第 "+r.first_success_attempt+" 次通过":"尝试 "+(r.attempts??0)+" 次"}</small></td>`).join("")+"</tr>").join("");
  $("tasks").scrollTop=0;
 }
 $("csv").onclick=()=>{
@@ -578,7 +604,7 @@ function focusTask(t,scroll=true,params=new URLSearchParams()){
  content.replaceChildren();
  sensorPlayer.stop();
  $("xr").hidden=$("eyes").hidden=true;
- $("attempt-note").hidden=!!active().xr;
+ $("attempt-note").hidden=!!active().xr||!!active().external;
  if(!active().xr)t.items.forEach((item,i)=>{
    const records=item.records;
    const title=document.createElement("p");
@@ -602,6 +628,14 @@ function focusTask(t,scroll=true,params=new URLSearchParams()){
      }
    }
    content.append(div);
+   if(active().external){
+     const link=document.createElement("a"), note=document.createElement("p");
+     link.className="btn";
+     link.href="replay.html?run="+encodeURIComponent(skydive.id)+"&task="+encodeURIComponent(t.id);
+     link.textContent="设备回放 · "+(records[0].frame_id+1)+" 帧";
+     note.textContent="表中计时从游戏开局到结算。Skydive 从激活到判分用时 "+display(records[0].active_to_finish_ms/1000)+" 秒。";
+     content.append(note,link);
+   }
  });
  for(const row of $("rows").tBodies[0].rows)row.classList.toggle("selected",filtered[row.sectionRowIndex]===t);
  $("link").href=attemptLink(t);$("link").textContent="本题分享链接";
