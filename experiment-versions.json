@@ -4,6 +4,24 @@
   "suite": "gamebench-57-v2",
   "versions": [
     {
+      "id": "q152-amp1-v3-1221",
+      "checkpoint": "q152-amp1-v3-1221",
+      "suite": "gamebench-v3-pilot-1 · 53 项",
+      "state": "independent",
+      "model": "qwen3.8-flash",
+      "harness": "amp1-v4",
+      "attempts": 78,
+      "code": null,
+      "sources": {
+        "增量适配与调度": "7f5b35f730527617dea09bfed2c802191fd75a1a",
+        "独立题包": "cc88c29bddd1c652fc510c8aa4598a037da7cb4b",
+        "XR 运行基线": "4d365be + 本地补丁"
+      },
+      "source": "AMP1 独立补测。VR 仅判局部目标，规则仿真与原作分开。",
+      "config": "46b8fe88fae3e89757f7efb9bfb2e48e016a18439329d3aea1d2ad5475b75e5b",
+      "projection_sha256": "33a26faa4ebef0435e0e7263d26698aa87a9b5994b4f2090e0642db615f497ce"
+    },
+    {
       "id": "q99-increment-1221",
       "checkpoint": null,
       "suite": "chc-expanded-v3 · 增量 40",
