@@ -49,11 +49,11 @@ function draw(){
 function show(){
  active=rows.find(t=>t.id===location.hash.slice(1))||rows[0];const t=active,vr=t.group==='v3xr';
  el('title').textContent=t.title;el('tag').textContent=t.game+' · '+t.domain+' · '+t.grade;
- el('task').textContent=t.id+' · 脚本验收';el('status').href='coverage.html?scope=v3&find='+t.id;
+ el('task').textContent=t.id+' · AMP1 已测';el('status').href='v3-replay.html?task='+t.id;
  el('goal').textContent=t.goal;el('hint').textContent=vr?t.limit:t.group==='v3sim'?t.limit+'点击操作或按数字键。独立仿真，不运行原版。':'点击画面后使用键鼠。'+(t.gid==='sokoban'?'此处为同布局网页预览，本机以原引擎判定。':'');
  el('reset').hidden=frame.hidden=vr;el('xr').hidden=!vr;
  frame.srcdoc=vr?'':data.frames[t.id];
- if(vr)el('xr').innerHTML='<img alt="同款游戏的原始试验画面" src="game-library/'+t.gid+'.png">上图来自同款游戏的首批试验。此题使用离线 WebXR 环境，尚无模型回放。<br><a href="vr.html#'+t.gid+'">查看该游戏的验收说明 →</a>';
+ if(vr)el('xr').innerHTML='<img alt="同款游戏的原始试验画面" src="game-library/'+t.gid+'.png">上图来自同款游戏的首批试验。此题使用离线 WebXR 环境，可查看 AMP1 操作回放。<br><a href="vr.html#'+t.gid+'">查看该游戏的验收说明 →</a>';
  draw();resize();
  const item=el('list').querySelector('[aria-current]');if(item)el('list').scrollTop=item.offsetTop-el('list').firstChild.offsetTop;
 }
