@@ -35,6 +35,12 @@ nav{max-width:1580px;padding:0 28px;gap:19px}
 #scores .subscore{margin:3px 0 0;color:var(--sub);text-align:right;font-variant-numeric:tabular-nums}
 #scores td:first-child{width:27%}
 #scores .empty{color:var(--sub);font-weight:400}
+#scores tfoot td{background:#1b2b36;border-top:2px solid #506575;border-bottom:0}
+#scores tfoot td:first-child,#scores tfoot b{font-weight:700;font-size:16px}
+#scores .scope{display:flex;flex-wrap:wrap;gap:0 8px;font-weight:400}
+#scores .scope .browse{margin-left:0}
+#scores .scope span{white-space:nowrap}
+@media(max-width:700px){#scores .scope{font-size:12px}#scores .scope .browse{font-size:12px}#scores tfoot .subscore{white-space:normal}}
 #scope-note a{white-space:nowrap}#scope-note{margin-top:12px;line-height:1.6}
 #task-panel{scroll-margin:16px}#source{max-width:100%}
 @media(max-width:700px){.switch button{padding:6px 8px}#scores td:first-child{white-space:normal;min-width:80px}#scores .score{min-width:96px;gap:3px}#scores .bar{display:none}#scores td,#scores th{padding:9px 4px}#scores .score b{min-width:28px}#scores .score small{width:auto;margin-left:auto}#scores .subscore{font-size:12px}#scores .domain{font-size:14px}.line label{min-width:0}}
@@ -56,7 +62,7 @@ nav{max-width:1580px;padding:0 28px;gap:19px}
 <button data-axis="8">8 维能力</button><button data-axis="18">18 维 CHC</button><button data-axis="6">6 维原版</button></div></div>
 <p id="scope-note" class="muted" aria-live="polite"></p>
 <div class="scroll"><table aria-label="任务分类得分" id="scores"></table></div>
-<p class="muted" id="legend">百分制得分与通过比例可能不同。先在同一游戏内取平均，再按游戏等权汇总。未测不计零分。各组有效题不同，请点维度名核对逐题结果。只有全套有效且已封存才发布正式总分。</p>
+<p class="muted" id="legend">维度得分先在同一游戏内取平均，再按游戏等权汇总。总分沿用原评测 A–E 五维的等权平均，切换视图不改变总分。暂计只取有成绩的维度，练习、异常和未测题不计分。各组有效题可能不同，可点维度名核对。全套有效且已封存后才发布正式总分。</p>
 </section>
 <section class="panel" id="task-panel">
 <div class="line"><h2>逐题结果</h2><small>选择任务查看每次尝试</small><button id="csv">下载筛选结果 CSV</button></div>
@@ -97,6 +103,23 @@ function score(l,code){
  }
  const mean=vs=>vs.reduce((a,b)=>a+b,0)/vs.length;
  return {planned:rows.length,valid,passed,score:games.size?mean([...games.values()].map(mean)):null};
+}
+// Keep the original scorecard weights across all three display taxonomies.
+function totalScore(l){
+ const scored=l.abilities.filter(a=>a.score!=null);
+ const official=l.status==="official" && l.total!=null;
+ return {
+  planned:l.abilities.reduce((n,a)=>n+a.planned_tasks,0),
+  valid:l.abilities.reduce((n,a)=>n+a.valid_tasks,0),
+  passed:l.tasks.filter(t=>t.code && t.status==="success" && value(t,l)!=null).length,
+  score:official?l.total:scored.length?scored.reduce((n,a)=>n+a.score,0)/scored.length:null,
+  note:official?"正式":"暂计"
+ };
+}
+function scoreCell(r,i){
+ if(!r.planned && !r.note)return '<td class="empty">本组未纳入</td>';
+ const detail=r.valid?(r.note?r.note+" · ":"")+"通过 "+r.passed+" 题":"暂无有效结果";
+ return `<td><div class="score" style="--lane:${colors[i%2]}"><div class="bar"><i style="width:${r.score??0}%"></i></div><b>${display(r.score)}</b><small>${r.valid} / ${r.planned}</small></div><small class="subscore">${detail}</small></td>`;
 }
 let lanes, tasks, filtered, labels;
 document.querySelectorAll("[data-axis]").forEach(b=>b.onclick=()=>{
@@ -143,18 +166,17 @@ function update(){
  const heads=lanes.map(l=>"<th>"+escapeText(label(l))+"</th>").join("");
  const used=new Set(tasks.filter(t=>t.code!=="unmapped").map(t=>t.code));
  $("scope-note").innerHTML="本组 "+tasks.length+" 题，覆盖 "+used.size+" / "+axis+" 维。"+(missing?missing+" 道练习单列。":"")+
-   '得分按游戏等权，右列为有效题数 / 计划题数。目录含未参评任务。<a href="tasks.html">扩展目录 '+axes.total+' 项</a> · <a href="vr.html">VR 关卡</a>';
+   '分数旁为有效题数 / 本组选题数。目录包含本组未纳入的题目。<a href="tasks.html">扩展目录 '+axes.total+' 项</a> · <a href="vr.html">VR 关卡</a>';
  $("scores").innerHTML="<thead><tr><th>能力维度</th>"+heads+"</tr></thead><tbody>"+Object.entries(axes.names[axis]).map(([key,name])=>{
    const title=escapeText(text(key,name));
    const tip=axis==="8"?Object.keys(axes.eight).filter(x=>axes.eight[x]===key).join(" · "):axis==="18"?axes.names["8"][axes.eight[key]]:"";
    const first=used.has(key)?'<button class="domain" data-filter="'+key+'">'+title+'</button>':'<span class="empty">'+title+'</span>';
    const directory=axis==="6"?"":'<a class="browse" href="tasks.html?'+(axis==="8"?"ability="+encodeURIComponent(name):"domain="+key)+'">目录 '+axes.totals[key]+' 项</a>';
-   return "<tr><td>"+first+"<small>"+tip+" "+directory+"</small></td>"+lanes.map((l,i)=>{
-     const r=score(l,key);
-     if(!r.planned)return '<td class="empty">未设题</td>';
-     return `<td><div class="score" style="--lane:${colors[i%2]}"><div class="bar"><i style="width:${r.score??0}%"></i></div><b>${display(r.score)}</b><small>${r.valid} / ${r.planned}</small></div><small class="subscore">${r.valid?"通过 "+r.passed+" 题":"暂无有效结果"}</small></td>`;
-   }).join("")+"</tr>";
- }).join("")+"</tbody>";
+   const count=tasks.filter(t=>t.code===key).length;
+   const scope='<small class="scope"><span>本组 '+count+' 题</span>'+directory+'</small>';
+   return "<tr><td>"+first+(tip?"<small>"+tip+"</small>":"")+scope+"</td>"+lanes.map((l,i)=>scoreCell(score(l,key),i)).join("")+"</tr>";
+ }).join("")+"</tbody><tfoot><tr><td>总分<small>原评测维度等权</small></td>"+
+   lanes.map((l,i)=>scoreCell(totalScore(l),i)).join("")+"</tr></tfoot>";
  $("rows").innerHTML="<thead><tr><th>游戏 / 任务 ID</th><th>能力维度</th>"+heads+"</tr></thead><tbody></tbody>";
  filter();
 }
