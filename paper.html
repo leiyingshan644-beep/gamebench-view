@@ -19,49 +19,50 @@ main{display:grid;grid-template-columns:255px minmax(0,1fr);gap:24px;padding:18p
 </style></head>
 <body>
 <header><nav aria-label="主导航"><a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a><a href="games.html">游戏库</a><a href="tasks.html">任务总表</a><a href="monitor.html">实验结果</a><strong>论文全文</strong></nav></header>
-<main><aside><div class="tag">ICML 2027　/　V0.2.1</div>
+<main><aside><div class="tag">ICML 2027　/　V0.2.2</div>
 <h1>GUA-Bench</h1><p class="subject">在游戏中评测视觉语言智能体的类人感知与行动能力</p>
-<div class="status">讨论稿 · 8 页 · 人类对照待测</div>
+<div class="status">讨论稿 · 9 页 · 人类对照待测</div>
 <div class="label">按页阅读</div><div id="toc">
 <a href="#p1"><span>01</span>摘要与八维主图</a>
-<a href="#p2"><span>02</span>九项基准对比</a>
+<a href="#p2"><span>02</span>17 项基准对比</a>
 <a href="#p3"><span>03</span>任务分布与难度</a>
-<a href="#p4"><span>04</span>实验协议与初步结果</a>
-<a href="#p5"><span>05</span>多模型与人类对照</a>
+<a href="#p4"><span>04</span>实验协议与任务覆盖</a>
+<a href="#p5"><span>05</span>模型结果与人类对照</a>
 <a href="#p6"><span>06</span>八维实验设计与结论</a>
-<a href="#p7"><span>07</span>参考文献</a>
-<a href="#p8"><span>08</span>任务示例与数据审计</a>
+<a href="#p7"><span>07</span>影响声明与参考文献</a>
+<a href="#p8"><span>08</span>参考文献（续）</a>
+<a href="#p9"><span>09</span>任务示例与数据审计</a>
 </div>
-<div class="label">数据范围</div><p class="detail">本稿固定快照的 76 项任务中，57 项进入基线。两套框架共同有效的 21 项仅用于阶段分析。表中的横线表示尚未测量。</p>
-<div class="actions"><a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/71459ed4a13f27c59569ef028837624d5d5ca8a9">数据快照 ↗</a><a href="paper.pdf?v=021" download="GUA-Bench-v0.2.1.pdf">下载 PDF ↓</a></div></aside>
+<div class="label">数据范围</div><p class="detail">本稿固定快照的 76 项任务中，57 项进入基线。两套框架共同有效的 21 项仅用于阶段分析。表 1 的横线表示原文中未查到相应证据，实验表中的横线表示尚未测量。</p>
+<div class="actions"><a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/71459ed4a13f27c59569ef028837624d5d5ca8a9">数据快照 ↗</a><a href="paper.pdf?v=022" download="GUA-Bench-v0.2.2.pdf">下载 PDF ↓</a></div></aside>
 <section class="viewer" aria-label="论文阅读器"><div class="bar"><div class="modes"><button id="pages" aria-pressed="true">逐页阅读</button><button id="pdf" aria-pressed="false">内嵌 PDF</button></div>
-<div class="tools"><button id="prev" aria-label="上一页">←</button><span id="pageNo" aria-live="polite">1 / 8</span><button id="next" aria-label="下一页">→</button></div>
-<a class="file" target="_blank" rel="noopener" href="paper.pdf?v=021">打开 PDF ↗</a></div>
-<div id="reader" tabindex="0"><img class="sheet" src="paper-pages/p-1.png?v=021" alt="GUA-Bench 论文第 1 页，摘要与八维主图"></div>
+<div class="tools"><button id="prev" aria-label="上一页">←</button><span id="pageNo" aria-live="polite">1 / 9</span><button id="next" aria-label="下一页">→</button></div>
+<a class="file" target="_blank" rel="noopener" href="paper.pdf?v=022">打开 PDF ↗</a></div>
+<div id="reader" tabindex="0"><img class="sheet" src="paper-pages/p-1.png?v=022" alt="GUA-Bench 论文第 1 页，摘要与八维主图"></div>
 <div class="bottom">页面由 LaTeX 编译的 PDF 生成。点击页面可放大，切换到内嵌 PDF 可选取文字。</div>
 </section></main>
 <script>
 const $=id=>document.getElementById(id),links=[...$('toc').querySelectorAll('a')],reader=$('reader');
 let mode='pages',current=1;
 function draw(){
- const n=Number(location.hash.slice(2));current=Number.isInteger(n)&&n>=1&&n<=8?n:1;
+ const n=Number(location.hash.slice(2));current=Number.isInteger(n)&&n>=1&&n<=links.length?n:1;
  links.forEach((a,i)=>{if(i===current-1)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const t=links[current-1];if(innerWidth<=760)$('toc').scrollLeft=t.offsetLeft-16;
- $('pageNo').textContent=current+' / 8';$('prev').disabled=current===1;$('next').disabled=current===8;
+ $('pageNo').textContent=current+' / '+links.length;$('prev').disabled=current===1;$('next').disabled=current===links.length;
  $('pages').setAttribute('aria-pressed',String(mode==='pages'));$('pdf').setAttribute('aria-pressed',String(mode==='pdf'));
- const url='paper.pdf?v=021#page='+current+'&zoom=page-width';
+ const url='paper.pdf?v=022#page='+current+'&zoom=page-width';
  document.querySelector('.file').href=url;
  if(mode==='pdf'){
  const iframe=document.createElement('iframe');iframe.title='GUA-Bench 完整 PDF';iframe.src=url;reader.replaceChildren(iframe);
  }else{
- const img=new Image();img.className='sheet';img.alt='第 '+current+' 页 '+t.innerText;img.src='paper-pages/p-'+current+'.png?v=021';
+ const img=new Image();img.className='sheet';img.alt='第 '+current+' 页 '+t.innerText;img.src='paper-pages/p-'+current+'.png?v=022';
  img.onclick=e=>{const box=img.getBoundingClientRect(),x=(e.clientX-box.left)/box.width,y=(e.clientY-box.top)/box.height;img.classList.toggle('large');reader.scrollTo(img.clientWidth*x-reader.clientWidth/2,img.clientHeight*y-reader.clientHeight/2)};
  reader.replaceChildren(img);reader.scrollTo(0,0);
  }
  document.querySelector('.bottom').textContent=mode==='pdf'?'浏览器不支持内嵌 PDF 时，可切换到逐页阅读。目录按页跳转，PDF 内部滚动独立。':'逐页显示 LaTeX 编译结果。点击页面放大，使用左右方向键翻页。内嵌 PDF 可选择文字。';
 }
 $('prev').onclick=()=>{if(current>1)location.hash='p'+(current-1)};
-$('next').onclick=()=>{if(current<8)location.hash='p'+(current+1)};
+$('next').onclick=()=>{if(current<links.length)location.hash='p'+(current+1)};
 for(const id of ['pages','pdf'])$(id).onclick=()=>{mode=id;draw()};
 addEventListener('hashchange',draw);addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});draw();
 </script></body></html>
