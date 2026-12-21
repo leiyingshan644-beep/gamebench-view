@@ -99,7 +99,7 @@ nav{max-width:1580px;padding:0 28px;gap:19px}
 <div style="min-width:0">
 <div class="line"><h1>实验结果</h1><small id="asof"></small></div>
 <div class="views"><a aria-current="page" href="monitor.html">实验分数</a><a href="coverage.html">任务覆盖</a><a href="coverage.html?view=versions">版本对应</a></div>
-<div class="line"><label>实验档案　<select id="source"></select></label><a id="chc" class="btn" href="chc.html">查看当时的 CHC 映射</a></div>
+<div class="line"><label>实验档案　<select id="source"></select></label><a class="btn" href="replay.html">AMP1 · 99 项设备回放</a><a id="chc" class="btn" href="chc.html">查看当时的 CHC 映射</a></div>
 <p class="muted" id="desc"></p><a id="revision"></a>
 <div class="summary" id="summary"></div>
 <section class="panel" id="score-panel">
@@ -526,6 +526,14 @@ function focusTask(t,scroll=true,params=new URLSearchParams()){
        const result=r.human_assisted?"人工介入":r.interrupted?"中断":r.success?"达成":r.closed?"未达成":"未结束";
        return "<tr>"+[j+1,r.started_at_utc?when(r.started_at_utc):"—",result,r.wall_elapsed_ms==null?"—":display(r.wall_elapsed_ms/1000)+" 秒",r.last_executed_seq??"—",r.frame_id??"—"].map(v=>"<td>"+escapeText(v)+"</td>").join("")+"</tr>";
      }).join("")+"</tbody></table>";
+   if(lanes[i].lane==="amp1" && entries[Number($("source").value)].id==="q57v2-1219-pair"){
+     for(const [index,row] of Array.from(div.querySelectorAll("tbody tr")).entries()){
+       const devicesLink=document.createElement("a");
+       devicesLink.href="replay.html?task="+encodeURIComponent(t.id)+"&attempt="+(index+1);
+       devicesLink.textContent="第 "+(index+1)+" 次 · 设备回放";
+       row.cells[0].replaceChildren(devicesLink);
+     }
+   }
    content.append(div);
  });
  for(const row of $("rows").tBodies[0].rows)row.classList.toggle("selected",filtered[row.sectionRowIndex]===t);

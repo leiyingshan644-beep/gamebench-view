@@ -4,6 +4,22 @@
   "suite": "gamebench-57-v2",
   "versions": [
     {
+      "id": "q99-increment-1221",
+      "checkpoint": null,
+      "suite": "chc-expanded-v3 · 增量 40",
+      "code": null,
+      "state": "independent",
+      "harness": "amp1-v4",
+      "model": "qwen3.8-flash",
+      "source": "35 项基于扩展分支，5 项使用独立 WebXR 工作区。另有外置适配，未核实单一提交。",
+      "attempts": 55,
+      "sources": {
+        "扩展分支基线": "cee271327edd46acc03104275abba0a20256e206",
+        "WebXR 基线": "4d365be + 本地补丁"
+      },
+      "projection_sha256": "f1a94f62b29db19a3ce8870d45f422b0d2c8083f7427e5a87fbe5e2a97e806db"
+    },
+    {
       "id": "q57v2-1219-pair",
       "checkpoint": "q57v2-1219-pair-amp1",
       "suite": "gamebench-57-v2",
