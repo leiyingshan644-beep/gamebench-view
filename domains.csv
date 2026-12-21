@@ -1,19 +1,19 @@
-﻿领域,任务数,原版基线,独立游戏,交互仿真,WebXR,新增游戏关卡,进阶挑战,双眼 WebXR 游戏,网页进阶练习,原版与独立游戏名称,仿真名称,接入计划与上次进度,下一步
-Gf 流体推理,17,9,0,0,0,0,2,1,5,汉诺塔、关灯谜题、扫雷、Freedoom、2048、密室逃脱,,,用不同初态复核汉诺塔和关灯谜题，增加规则变化，检查固定解法是否仍奏效。
-Gv 视空间加工,27,21,0,0,0,0,1,2,3,Freedoom、Astray、俄罗斯方块、Helltaker、数字华容道、推箱子、Teeworlds、Xonotic、Hextris、Factorio Demo、韦诺之战、万象归形、拾径,,,单列推箱子关卡的首推和死锁，避免同款多题放大权重。
-Gp 心理运动能力,18,15,0,1,0,0,0,2,0,DDNet、Hedgewars、HoloCure、Neverball、Slime Rancher Demo、SuperTux、SuperTuxKart、TrackMania Nations Forever、Mineclonia、Ape Climb VR、QuestBox,惯性停球,,记录落点、超调与救援，连续控制结果按行为任务呈现。
-Gq 定量知识,7,6,0,1,0,0,0,0,0,Factorio Demo、Clicker Heroes、Endless Sky、韦诺之战,码头收银,GCompris（两关找零）、Sweet Shop Simulator Demo（加载受阻）,先验 Endless Sky 的多种合法采购方案，再用 GCompris 的等值找零交叉检查。
-Gkn 领域知识,6,5,0,1,0,0,0,0,0,0 A.D.、Mineclonia、OpenTTD,木工台,Mineclonia（有合成记录）,去掉 Mineclonia 配方提示，加入错误材料，记录第一次选择。
-Grw 读写能力,3,1,0,1,0,0,1,0,0,Wordle,通关回执,Spud Customs Demo（教程可操作）、GCompris（图词交互）,先验证护照审批的正确与错误反馈，再增设书面回执，分别计阅读和写作。
-Gwm 工作记忆,2,0,0,1,0,0,1,0,0,关灯谜题,仓库交班,Factorio Demo（库存可读取）,在 Factorio 隐藏订单并更新需求，对照可回看与不可回看两组。
-Gs 加工速度,1,0,0,1,0,0,0,0,0,,分拣线,Cognizer（首关通过）,在 Cognizer 对齐限时和不限时题目，同时记录正确数、误选和耗时。
-Gt 反应与决策速度,1,0,0,1,0,0,0,0,0,,航向纠偏,3D Aim Trainer（进入训练场）、SuperTuxKart（可完成圈赛）,在 Tile Frenzy 给目标出现与首次正确操作打同源时间戳，加入空刺激。
-Gl 学习效率,2,0,0,1,0,0,1,0,0,数字华容道,星港暗号,Message From Aliens Demo（符号可标注）、Chants of Sennaar Demo（启动受阻）,先用 Message From Aliens 学习陌生符号，清除提示后测试新组合。
-Gr 提取流畅性,3,0,0,1,0,1,1,0,0,Wordle,补给清单,Categories（菜单可操作）、Tower Words（无授权）,先复验 Wordle 的类别词库与未收录词，再接 Categories 私有局。
-Gc 理解与知识,2,0,0,1,0,0,1,0,0,Wordle,词义驿站,GCompris（图词交互）,用 GCompris 未见图组记首次图词选择，纠错后晋级单独记录。
-Ga 听觉加工,1,0,0,1,0,0,0,0,0,,声呐值班,Rocococo Audiogame Fantastique Demo（双声道出声）、GCompris（翻牌出声）、GNU Solfege（已备校准）,将 Rocococo 双声道接入模型，做正常、静音和左右互换对照。
-Gei 情绪能力,2,0,1,1,0,0,0,0,0,Emoji Match,营地对话,Our Life: Beginnings & Always（教程可操作）,固定 Our Life 对话分支，独立多人标注合适回应。表情分类另报。
-Gh 触觉,1,0,0,0,1,0,0,0,0,,振动节奏,PunchPulse（仅源码）,在 WebXR 换种子复测正常、静默和乱序信号，限定为仿真触觉。
-Gk 动觉,4,0,0,0,1,1,2,0,0,Two Hands,遮手对位,,复验 Two Hands 双锁的起始位姿和误差，再用 WebXR 作遮蔽对照。
-Gps 心理运动速度,1,0,0,1,0,0,0,0,0,,节拍工坊（代理）,Clicker Heroes（仅有改造建议）,在不同链路延迟下校准节拍误差。此项仅表示接口重复控制，不能换算为人的手速。
-Go 嗅觉,1,0,0,1,0,0,0,0,0,,虚拟气味配对（代理）,,增加噪声和陌生传感器模板对照。只测数字模式匹配，真实嗅觉仍缺直接输入。
+﻿领域,任务数,原版基线,独立游戏,交互仿真,WebXR,新增游戏关卡,进阶挑战,双眼 WebXR 游戏,网页进阶练习,V3 · 游戏改关,V3 · 策略仿真,V3 · WebXR 操作,原版与独立游戏名称,仿真名称,接入计划与上次进度,下一步
+Gf 流体推理,37,9,0,0,0,0,2,1,5,14,6,0,汉诺塔、关灯谜题、扫雷、Freedoom、2048、密室逃脱,齿轮装配线、燃料轮换、隔河选线、断线抢修、绕过关闭港、穿林护送,,用不同初态复核汉诺塔和关灯谜题，增加规则变化，检查固定解法是否仍奏效。
+Gv 视空间加工,38,21,0,0,0,0,1,2,3,8,0,3,Freedoom、Astray、俄罗斯方块、Helltaker、数字华容道、推箱子、Teeworlds、Xonotic、Hextris、Factorio Demo、韦诺之战、万象归形、拾径、密室逃脱,,,单列推箱子关卡的首推和死锁，避免同款多题放大权重。
+Gp 心理运动能力,24,15,0,1,0,0,0,2,0,0,0,6,DDNet、Hedgewars、HoloCure、Neverball、Slime Rancher Demo、SuperTux、SuperTuxKart、TrackMania Nations Forever、Mineclonia、Ape Climb VR、QuestBox、万象归形、密室逃脱、拾径,惯性停球,,记录落点、超调与救援，连续控制结果按行为任务呈现。
+Gq 定量知识,14,6,0,1,0,0,0,0,0,2,5,0,Factorio Demo、Clicker Heroes、Endless Sky、韦诺之战、2048,码头收银、两笔限量订单、地底补给、三期经营、双港套利、三回合军饷,GCompris（两关找零）、Sweet Shop Simulator Demo（加载受阻）,先验 Endless Sky 的多种合法采购方案，再用 GCompris 的等值找零交叉检查。
+Gkn 领域知识,8,5,0,1,0,0,0,0,0,0,2,0,0 A.D.、Mineclonia、OpenTTD,木工台、熔炉冷启动、木镐与采石,Mineclonia（有合成记录）,去掉 Mineclonia 配方提示，加入错误材料，记录第一次选择。
+Grw 读写能力,7,1,0,1,0,0,1,0,0,2,2,0,Wordle,通关回执、例外货单、条件军令,Spud Customs Demo（教程可操作）、GCompris（图词交互）,先验证护照审批的正确与错误反馈，再增设书面回执，分别计阅读和写作。
+Gwm 工作记忆,2,0,0,1,0,0,1,0,0,0,0,0,关灯谜题,仓库交班,Factorio Demo（库存可读取）,在 Factorio 隐藏订单并更新需求，对照可回看与不可回看两组。
+Gs 加工速度,1,0,0,1,0,0,0,0,0,0,0,0,,分拣线,Cognizer（首关通过）,在 Cognizer 对齐限时和不限时题目，同时记录正确数、误选和耗时。
+Gt 反应与决策速度,2,0,0,1,0,0,0,0,0,0,0,1,QuestBox,航向纠偏,3D Aim Trainer（进入训练场）、SuperTuxKart（可完成圈赛）,在 Tile Frenzy 给目标出现与首次正确操作打同源时间戳，加入空刺激。
+Gl 学习效率,2,0,0,1,0,0,1,0,0,0,0,0,数字华容道,星港暗号,Message From Aliens Demo（符号可标注）、Chants of Sennaar Demo（启动受阻）,先用 Message From Aliens 学习陌生符号，清除提示后测试新组合。
+Gr 提取流畅性,3,0,0,1,0,1,1,0,0,0,0,0,Wordle,补给清单,Categories（菜单可操作）、Tower Words（无授权）,先复验 Wordle 的类别词库与未收录词，再接 Categories 私有局。
+Gc 理解与知识,4,0,0,1,0,0,1,0,0,2,0,0,Wordle,词义驿站,GCompris（图词交互）,用 GCompris 未见图组记首次图词选择，纠错后晋级单独记录。
+Ga 听觉加工,1,0,0,1,0,0,0,0,0,0,0,0,,声呐值班,Rocococo Audiogame Fantastique Demo（双声道出声）、GCompris（翻牌出声）、GNU Solfege（已备校准）,将 Rocococo 双声道接入模型，做正常、静音和左右互换对照。
+Gei 情绪能力,2,0,1,1,0,0,0,0,0,0,0,0,Emoji Match,营地对话,Our Life: Beginnings & Always（教程可操作）,固定 Our Life 对话分支，独立多人标注合适回应。表情分类另报。
+Gh 触觉,1,0,0,0,1,0,0,0,0,0,0,0,,振动节奏,PunchPulse（仅源码）,在 WebXR 换种子复测正常、静默和乱序信号，限定为仿真触觉。
+Gk 动觉,4,0,0,0,1,1,2,0,0,0,0,0,Two Hands,遮手对位,,复验 Two Hands 双锁的起始位姿和误差，再用 WebXR 作遮蔽对照。
+Gps 心理运动速度,1,0,0,1,0,0,0,0,0,0,0,0,,节拍工坊（代理）,Clicker Heroes（仅有改造建议）,在不同链路延迟下校准节拍误差。此项仅表示接口重复控制，不能换算为人的手速。
+Go 嗅觉,1,0,0,1,0,0,0,0,0,0,0,0,,虚拟气味配对（代理）,,增加噪声和陌生传感器模板对照。只测数字模式匹配，真实嗅觉仍缺直接输入。

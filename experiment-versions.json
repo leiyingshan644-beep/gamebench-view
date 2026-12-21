@@ -1,6 +1,6 @@
 {
   "pair": "q57v2-1219-pair",
-  "catalog": "chc-expanded-v3",
+  "catalog": "chc-expanded-v3.1",
   "suite": "gamebench-57-v2",
   "versions": [
     {
@@ -242,5 +242,11 @@
       "attempts": 5
     }
   ],
-  "catalog_sha256": "03e26a8e9b5b6c33dfd09a74328021034c5605c666d257ddd207ae7996e96b61"
+  "v3": {
+    "version": "gamebench-v3-pilot-1",
+    "source_commit": "cc88c29bddd1c652fc510c8aa4598a037da7cb4b",
+    "dirty": false,
+    "fixture_sha256": "46b8fe88fae3e89757f7efb9bfb2e48e016a18439329d3aea1d2ad5475b75e5b"
+  },
+  "catalog_sha256": "e47bced34c328c2224924b11ecdc8f6018870e4d60687355ee72c8c8b16a1b43"
 }
