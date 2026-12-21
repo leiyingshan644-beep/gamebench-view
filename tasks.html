@@ -44,7 +44,7 @@ nav .actions,.actions{gap:10px;font-size:13px}section{padding:12px}.tabs,.filter
 #planbar[hidden]{display:none}#planbar select{font-size:14px}
 #planbar a{margin-left:auto}.body code{overflow-wrap:anywhere}.box{overflow-wrap:anywhere}
 </style>
-<header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="monitor.html">实验结果</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="games.html#xr">WebXR 轨迹 ↗</a></div></nav></header>
+<header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="monitor.html">实验结果</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="monitor.html?run=webxr-amp1">WebXR 轨迹 ↗</a></div></nav></header>
 <main><h1>18 个领域的扩展任务总表</h1>
 <p>36 款游戏、83 个游戏关卡、16 项仿真，共 99 项。12 个领域有游戏关卡，另 6 个领域由仿真覆盖。展开每行可查看任务 ID、试玩和已部署游戏的接入进度。</p>
 <p style="margin-top:8px">已纳入目录和已完成模型评测分别统计。<a href="vr.html">VR 的 30 关设计</a>　<a href="levels.html">试玩新增关卡</a>　<a href="monitor.html">按能力查看原成绩</a></p><div class="stats">
@@ -76,7 +76,7 @@ const uniq=a=>[...new Set(a)],label=d=>d+' '+domains[d].name,txt=(id,v)=>$(id).t
 const pill=(s,cls='')=>'<span class="pill '+cls+'">'+esc(s)+'</span>',small=s=>'<small>'+esc(s)+'</small>';
 const tag=d=>'<b class="d">'+d+'</b><b>'+domains[d].name+'</b>';
 const cell=(s,n)=>'<div class="stack" '+(n?'data-name="'+n+'"':'')+'>'+s+'</div>';
-const link=t=>t.group==='practice'?'<a href="levels.html#'+t.id+'">立即试玩</a>':t.group==='xrgame'?'<a href="vr.html#'+t.gid+'">查看验收与设计</a>':t.group==='challenge'?'<a href="challenge.html">查看挑战</a>':game(t)?'':'<a href="'+(t.group==='xr'?'games.html':'practice.html')+'#'+t.domain.toLowerCase()+'">'+(t.group==='xr'?'复核轨迹':'立即试玩')+' ↗</a>';
+const link=t=>t.group==='practice'?'<a href="levels.html#'+t.id+'">立即试玩</a>':t.group==='xr'?'<a href="monitor.html?run=webxr-amp1&task='+t.id+'">查看传感观测</a>':t.group==='xrgame'?'<a href="monitor.html?run=webxr-checks&task='+t.id+'">逐步看双眼观测</a>　<a href="vr.html#'+t.gid+'">验收与设计</a>':t.group==='challenge'?'<a href="challenge.html">查看挑战</a>':game(t)?'':'<a href="'+(t.group==='xr'?'games.html':'practice.html')+'#'+t.domain.toLowerCase()+'">'+(t.group==='xr'?'复核轨迹':'立即试玩')+' ↗</a>';
 const record=(cells,body,cls='')=>'<details class="rec"><summary class="grid '+cls+'">'+cells+'<span class="arrow" aria-hidden="true"></span></summary><div class="body">'+body+'</div></details>';
 txt('total',tasks.length);txt('games',uniq(tasks.filter(game).map(t=>t.gid)).length);txt('sims',tasks.filter(t=>!game(t)).length);txt('pending',queue.length);
 for(const d of Object.keys(domains))$('domain').add(new Option(label(d),d));

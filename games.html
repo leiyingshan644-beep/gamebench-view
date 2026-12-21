@@ -28,34 +28,6 @@ dialog{max-width:min(700px,94vw);color:var(--fg);padding:0;width:100%;max-height
 footer{margin:42px auto 28px;font-size:13px;color:var(--sub)}footer a{margin-left:12px}[hidden]{display:none!important}
 @media(max-width:960px){nav,main,footer{padding:0 22px}nav{gap:17px}.metric{padding:0 16px;gap:9px}.metric svg{display:none}.split{grid-template-columns:1fr}.playlist{display:grid;grid-template-columns:1fr 1fr}.pick{min-height:68px}.cards{grid-template-columns:1fr 1fr}.charts{gap:20px}.bar{gap:6px}.tools input{min-width:170px}td,th{padding:10px}.caption{flex-wrap:wrap}}
 @media(max-width:700px){nav,main,footer{padding:0 15px}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 5px;padding-block:13px}.brand,nav a:last-child{grid-column:span 2}nav a{font-size:13px}nav a:last-child{order:-1}.brand{order:-2;font-size:19px;gap:6px}nav a:not(:last-child):not(.brand){flex:1;text-align:center}.intro{margin:22px 0 16px;gap:5px}.metrics{grid-template-columns:1fr 1fr;row-gap:18px}.metric:nth-child(2){border:none}.metric svg{display:block;width:33px;height:33px;padding:7px}.metric b{font-size:24px}.metric span{font-size:12px}h2{font-size:21px}.line{gap:8px}.charts,.cards{grid-template-columns:1fr}.charts{padding:18px;gap:26px}.playlist{gap:4px;padding:6px}.pick{padding:7px;gap:7px;font-size:12px}.pick img{width:30%;aspect-ratio:1}.pick small{font-size:11px}.pick i{display:none}.caption{padding:12px;gap:8px}.caption h3{font-size:16px}.caption>div:first-child{flex:1;min-width:170px}.tabs{width:100%;flex-wrap:wrap}.tabs button{padding:6px 4px;flex:auto;font-size:12px}.tools{padding:12px;gap:8px}.tools input{flex-basis:100%}.tools select{flex:auto;font-size:12px;padding:7px;max-width:48%}table,tbody{display:block}thead{display:none}tbody tr{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:12px 14px;border-top:1px solid var(--edge);gap:6px}td{padding:0;border:0;font-size:13px}td:first-child,td:nth-child(5),td:nth-child(6){grid-column:1/-1}td:first-child button{font-size:15px}td:first-child small{display:none}td:nth-child(3){text-align:right}td:nth-child(4){grid-column:1/-1}td:nth-child(5):before{content:"大小  ";color:var(--sub)}td:last-child{color:var(--sub)}.foot{padding:12px;gap:10px}section{margin:30px 0 0}.stamp{font-size:12px}.charts .bar{margin-top:11px}footer a{margin:0 8px 0 0}}
-#xr{font-variant-numeric:tabular-nums}
-#xr .panel{padding:22px}
-#xr .xr-head,#xr-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-#xr select,#xr button{border:1px solid var(--edge);border-radius:8px;padding:7px 11px;font-size:14px;background:var(--bg)}
-#xr select{max-width:100%;color:var(--fg)}
-#xr-score,#xr-result,#xr #xr-json,#xr summary{color:var(--mint)}
-#xr-rule,#xr details{font-size:14px;color:#bdcbd6;margin-top:15px}
-#xr .xr-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:24px;align-items:center;margin:20px 0}
-#xr-plot{display:block;width:100%;background:var(--bg);border-radius:10px;margin:10px 0;font-size:14px}
-#xr .xr-readout{padding:15px 18px;background:#0f1922;border-left:2px solid var(--blue);border-radius:0 10px 10px 0}
-#xr .xr-readout p{white-space:pre-line;margin-top:3px}
-#xr .xr-readout p+small{display:block;margin-top:14px}
-#xr-controls{justify-content:flex-start}
-#xr-count{margin-left:auto;color:var(--sub);font-size:13px}
-#xr #xr-play,#xr button[aria-pressed=true]{background:#163932;color:var(--mint);border-color:var(--mint)}
-#xr-rounds{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-bottom:14px}
-#xr-rounds button{padding:7px 0}
-#xr-rounds span{display:block;font-size:12px;color:#bdcbd6}
-#xr summary{cursor:pointer}
-#xr details{border-top:1px solid var(--edge);padding-top:14px;overflow-wrap:anywhere}
-#xr details p{margin-top:8px}
-@media(max-width:850px){
-  #xr .xr-grid{grid-template-columns:1fr;gap:12px}
-  #xr-rounds{grid-template-columns:repeat(4,1fr)}
-  #xr .panel{padding:13px}
-  #xr-controls{gap:6px}
-  #xr-controls button{padding:7px}
-}
 @media(max-width:760px){
   header nav{display:flex;flex-wrap:wrap;gap:10px 16px;padding-block:14px}
   header nav .brand{width:100%}
@@ -97,7 +69,7 @@ nav{gap:clamp(11px,1.7vw,24px);flex-wrap:wrap;padding-block:12px}body{font-size:
 <body>
 <header><nav aria-label="主导航">
 <a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
-<a href="#demos">实机试玩</a><a href="#xr">WebXR 回放</a><a href="#inventory">游戏清单</a><a href="#charts">分布图</a><a href="#gallery">桌面图鉴</a>
+<a href="#demos">实机试玩</a><a href="#inventory">游戏清单</a><a href="#charts">分布图</a><a href="#gallery">桌面图鉴</a>
 <a href="tasks.html">18 域任务</a><a href="challenge.html">进阶关卡</a><a href="vr.html">VR 关卡</a><a href="https://leiyingshan644-beep.github.io/gamebench-view/paper.html">论文全文</a><a href="monitor.html">实验结果</a></nav></header>
 <main>
 <div class="line intro"><h1>游戏库与试玩</h1><small class="stamp" id="stamp"></small></div>
@@ -113,155 +85,13 @@ nav{gap:clamp(11px,1.7vw,24px);flex-wrap:wrap;padding-block:12px}body{font-size:
 <video controls playsinline preload="metadata" aria-label="SuperTux 到达终点的验收回放" poster="game-library/supertux.jpg" src="game-library/supertux.mp4"></video>
 </div>
 </section>
-<section id="xr" aria-labelledby="xr-title">
-  <div class="line"><h2 id="xr-title">WebXR 实验回放</h2><small>AMP1 v4　/　Qwen3.8 Flash　·　2026-12-20</small></div>
-  <div class="panel">
-    <div class="xr-head">
-      <label>实验记录　<select id="xr-run">
-        <option value="0">Gk · 遮手对位　新一局</option>
-        <option value="1">Gh · 振动节奏　历史局</option>
-        <option value="2">Gk · 遮手对位　历史局</option>
-      </select></label>
-      <strong id="xr-score"></strong>
-    </div>
-    <p id="xr-rule"></p>
-    <div class="xr-grid">
-      <div>
-        <div class="xr-head"><b id="xr-step"></b><small id="xr-meta"></small></div>
-        <svg id="xr-plot" viewBox="0 0 520 196" role="img"></svg>
-        <div id="xr-controls">
-          <button id="xr-play">▶ 播放</button><button id="xr-back">上一步</button><button id="xr-next">下一步</button>
-          <span id="xr-count"></span>
-        </div>
-      </div>
-      <div class="xr-readout">
-        <small>01　模型程序读到的信号</small><p id="xr-sense"></p>
-        <small>02　发送给模拟控制器的指令</small><p id="xr-command"></p>
-        <small>03　本轮最终评分 · 仅回放可见</small><p id="xr-result"></p>
-      </div>
-    </div>
-    <div id="xr-rounds" role="group" aria-label="跳至该轮第一步"></div>
-    <div class="xr-head"><small id="xr-total"></small><button id="xr-json">下载本局 JSON ↓</button></div>
-    <details><summary>模型怎么玩？查看实验编号与评分说明</summary>
-      <p>AMP1 在沙箱中运行模型写的 Python 程序。程序通过 game.observe() 读取模拟信号，用 game.xr() 操作控制器，再根据新读数调整。一次模型调用可以执行多步，截图只显示进度。每步都经过 Chromium 中的 IWER 模拟设备确认。</p>
-      <p>这里按动作顺序重绘数据，播放速度与实验耗时无关。Gk 图中目标由参考手读数镜像得到，每轴含 ±3 mm 测量噪声。评分器用仿真内部的真实位置计算松手误差。Gh 的波形来自模拟振动，间隔按脉冲起点计算。两项都要求 8 轮至少通过 7 轮。</p>
-      <p>三局均为正常信号下的独立调试，未使用真实头显或手柄。未测试完整商业游戏，结果不计入正式榜单。早期另有两局调试，其中一局 Gk 只提交了 1 轮。</p>
-      <p id="xr-id"></p>
-    </details>
-  </div>
-</section>
-<script type="application/json" id="xr-traces">[{"task":"xr-gk","condition":"normal","model":"qwen3.8-flash","harness":"amp1-v4","episode_id":"2b80afdc57ad4d078cd23501c8faf4cc","status":"model_finished","actions":23,"code_errors":0,"format_errors":0,"completed":8,"success":true,"correct":8,"median_mm":5.422000000000001,"webxr":{"actions":23,"pulses":0,"frames":23},"usage":{"calls":2,"prompt_tokens":16993,"completion_tokens":1608,"cached_tokens":1280,"usage_complete":true,"estimated_cny":0.01704},"trace":[{"frame":0,"observation":{"trial":1,"done":false,"completed":0,"active":"right","grip":false,"steps_left":8,"hand_mm":[322,1076,-296],"reference_mm":[-229,1087,-304]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[-93,11,-8],"grip":true},"event":12},{"frame":1,"observation":{"trial":1,"done":false,"completed":0,"active":"right","grip":true,"steps_left":7,"hand_mm":[232,1083,-303],"reference_mm":[-234,1086,-303]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":19},{"frame":2,"observation":{"trial":2,"done":false,"completed":1,"active":"left","grip":false,"steps_left":8,"hand_mm":[-126,1307,-345],"reference_mm":[328,1066,-296]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-67,-80,16],"grip":true},"event":26},{"frame":3,"observation":{"trial":2,"done":false,"completed":1,"active":"left","grip":true,"steps_left":7,"hand_mm":[-192,1224,-330],"reference_mm":[332,1068,-300]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-67,-80,16],"grip":true},"event":33},{"frame":4,"observation":{"trial":2,"done":false,"completed":1,"active":"left","grip":true,"steps_left":6,"hand_mm":[-263,1147,-318],"reference_mm":[329,1068,-296]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-67,-80,16],"grip":true},"event":40},{"frame":5,"observation":{"trial":2,"done":false,"completed":1,"active":"left","grip":true,"steps_left":5,"hand_mm":[-329,1065,-296],"reference_mm":[333,1068,-299]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":47},{"frame":6,"observation":{"trial":3,"done":false,"completed":2,"active":"right","grip":false,"steps_left":8,"hand_mm":[173,1326,-242],"reference_mm":[-116,1334,-321]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[-57,8,-79],"grip":true},"event":54},{"frame":7,"observation":{"trial":3,"done":false,"completed":2,"active":"right","grip":true,"steps_left":7,"hand_mm":[111,1337,-323],"reference_mm":[-120,1334,-325]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":61},{"frame":8,"observation":{"trial":4,"done":false,"completed":3,"active":"left","grip":false,"steps_left":8,"hand_mm":[-304,1118,-465],"reference_mm":[142,1085,-358]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[81,-16,54],"grip":true},"event":68},{"frame":9,"observation":{"trial":4,"done":false,"completed":3,"active":"left","grip":true,"steps_left":7,"hand_mm":[-219,1105,-412],"reference_mm":[140,1085,-356]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[81,-16,54],"grip":true},"event":75},{"frame":10,"observation":{"trial":4,"done":false,"completed":3,"active":"left","grip":true,"steps_left":6,"hand_mm":[-138,1086,-360],"reference_mm":[140,1085,-356]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":82},{"frame":11,"observation":{"trial":5,"done":false,"completed":4,"active":"right","grip":false,"steps_left":8,"hand_mm":[127,1299,-270],"reference_mm":[-174,1052,-360]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[24,-124,-45],"grip":true},"event":89},{"frame":12,"observation":{"trial":5,"done":false,"completed":4,"active":"right","grip":true,"steps_left":7,"hand_mm":[151,1172,-315],"reference_mm":[-173,1051,-364]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[24,-124,-45],"grip":true},"event":96},{"frame":13,"observation":{"trial":5,"done":false,"completed":4,"active":"right","grip":true,"steps_left":6,"hand_mm":[175,1050,-359],"reference_mm":[-173,1056,-362]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":103},{"frame":14,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":false,"steps_left":8,"hand_mm":[-271,1126,-302],"reference_mm":[123,1234,-389]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[74,54,-44],"grip":true},"event":110},{"frame":15,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":true,"steps_left":7,"hand_mm":[-193,1174,-343],"reference_mm":[125,1235,-389]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[74,54,-44],"grip":true},"event":117},{"frame":16,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":true,"steps_left":6,"hand_mm":[-119,1234,-386],"reference_mm":[124,1238,-391]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":124},{"frame":17,"observation":{"trial":7,"done":false,"completed":6,"active":"left","grip":false,"steps_left":8,"hand_mm":[-119,1120,-401],"reference_mm":[160,1271,-249]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-20,76,76],"grip":true},"event":131},{"frame":18,"observation":{"trial":7,"done":false,"completed":6,"active":"left","grip":true,"steps_left":7,"hand_mm":[-139,1197,-322],"reference_mm":[159,1274,-246]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-20,76,76],"grip":true},"event":138},{"frame":19,"observation":{"trial":7,"done":false,"completed":6,"active":"left","grip":true,"steps_left":6,"hand_mm":[-160,1270,-251],"reference_mm":[156,1275,-247]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":145},{"frame":20,"observation":{"trial":8,"done":false,"completed":7,"active":"right","grip":false,"steps_left":8,"hand_mm":[227,1237,-234],"reference_mm":[-142,1108,-322]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[-42,-64,-44],"grip":true},"event":152},{"frame":21,"observation":{"trial":8,"done":false,"completed":7,"active":"right","grip":true,"steps_left":7,"hand_mm":[185,1171,-278],"reference_mm":[-139,1108,-326]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[-42,-64,-44],"grip":true},"event":159},{"frame":22,"observation":{"trial":8,"done":false,"completed":7,"active":"right","grip":true,"steps_left":6,"hand_mm":[148,1104,-324],"reference_mm":[-140,1108,-322]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":166}],"score":{"profile":"xr-pilot/1","condition":"normal","trials":[{"hand":"right","error_mm":7.071,"steps":2,"path_mm":93.989,"timeout":false,"correct":true},{"hand":"left","error_mm":4.0,"steps":4,"path_mm":316.71,"timeout":false,"correct":true},{"hand":"right","error_mm":5.099,"steps":2,"path_mm":97.745,"timeout":false,"correct":true},{"hand":"left","error_mm":2.0,"steps":3,"path_mm":197.312,"timeout":false,"correct":true},{"hand":"right","error_mm":5.745,"steps":3,"path_mm":268.157,"timeout":false,"correct":true},{"hand":"left","error_mm":7.28,"steps":3,"path_mm":203.254,"timeout":false,"correct":true},{"hand":"left","error_mm":2.236,"steps":3,"path_mm":218.65,"timeout":false,"correct":true},{"hand":"right","error_mm":7.348,"steps":3,"path_mm":176.59,"timeout":false,"correct":true}],"completed":8,"accuracy":1.0,"timeouts":0,"median_mm":5.422000000000001,"p90_mm":7.348,"webxr":{"actions":23,"pulses":0,"frames":23}},"model_turns":[{"event":5,"frame":0,"latency_ms":16475},{"event":174,"frame":23,"latency_ms":2630}],"finish_event":176},{"task":"xr-gh","condition":"normal","model":"qwen3.8-flash","harness":"amp1-v4","episode_id":"4f52e27377734634adf24d76818e9687","status":"model_finished","actions":8,"code_errors":0,"format_errors":0,"completed":8,"success":true,"correct":8,"median_mm":null,"webxr":{"actions":8,"pulses":48,"frames":8},"usage":{"calls":2,"prompt_tokens":20984,"completion_tokens":797,"cached_tokens":2560,"usage_complete":true,"estimated_cny":0.017147100000000002},"trace":[{"frame":0,"observation":{"trial":1,"done":false,"completed":0,"samples":[0,0,0,0,0,42,42,42,42,42,42,42,42,42,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,42,42,42,42,42,42,42,42,42,0,0,0,0,0,0,0,0,0,0,42,42,42,42,42,42,42,42,42,42,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"right"},"event":12},{"frame":1,"observation":{"trial":2,"done":false,"completed":1,"samples":[0,0,0,0,0,71,71,71,71,71,71,71,71,71,71,0,0,0,0,0,0,0,0,0,0,71,71,71,71,71,71,71,71,71,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,71,71,71,71,71,71,71,71,71,71,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"left"},"event":20},{"frame":2,"observation":{"trial":3,"done":false,"completed":2,"samples":[0,0,0,0,0,68,68,68,68,68,68,68,68,68,68,0,0,0,0,0,0,0,0,0,0,68,68,68,68,68,68,68,68,68,68,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,68,68,68,68,68,68,68,68,68,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"left"},"event":28},{"frame":3,"observation":{"trial":4,"done":false,"completed":3,"samples":[0,0,0,0,0,72,72,72,72,72,72,72,72,72,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,72,72,72,72,72,72,72,72,72,72,0,0,0,0,0,0,0,0,0,0,72,72,72,72,72,72,72,72,72,72,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"right"},"event":36},{"frame":4,"observation":{"trial":5,"done":false,"completed":4,"samples":[0,0,0,0,0,54,54,54,54,54,54,54,54,54,54,0,0,0,0,0,0,0,0,0,0,54,54,54,54,54,54,54,54,54,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,54,54,54,54,54,54,54,54,54,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"left"},"event":44},{"frame":5,"observation":{"trial":6,"done":false,"completed":5,"samples":[0,0,0,0,0,72,72,72,72,72,72,72,72,72,72,0,0,0,0,0,0,0,0,0,0,72,72,72,72,72,72,72,72,72,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,72,72,72,72,72,72,72,72,72,72,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"left"},"event":52},{"frame":6,"observation":{"trial":7,"done":false,"completed":6,"samples":[0,0,0,0,0,50,50,50,50,50,50,50,50,50,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,50,50,50,50,50,50,50,50,50,0,0,0,0,0,0,0,0,0,0,50,50,50,50,50,50,50,50,50,50,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"right"},"event":60},{"frame":7,"observation":{"trial":8,"done":false,"completed":7,"samples":[0,0,0,0,0,48,48,48,48,48,48,48,48,48,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,48,48,48,48,48,48,48,48,48,0,0,0,0,0,0,0,0,0,0,48,48,48,48,48,48,48,48,48,48,0,0,0,0,0],"sample_ms":10},"action":{"at_ms":0,"kind":"xr_trigger","hand":"right"},"event":68}],"score":{"profile":"xr-pilot/1","condition":"normal","trials":[{"expected":"right","response":"right","correct":true},{"expected":"left","response":"left","correct":true},{"expected":"left","response":"left","correct":true},{"expected":"right","response":"right","correct":true},{"expected":"left","response":"left","correct":true},{"expected":"left","response":"left","correct":true},{"expected":"right","response":"right","correct":true},{"expected":"right","response":"right","correct":true}],"completed":8,"accuracy":1.0,"webxr":{"actions":8,"pulses":48,"frames":8}},"model_turns":[{"event":5,"frame":0,"latency_ms":7640},{"event":77,"frame":8,"latency_ms":2777}],"finish_event":79},{"task":"xr-gk","condition":"normal","model":"qwen3.8-flash","harness":"amp1-v4","episode_id":"9212e6174f984beba91304e52264e8fe","status":"model_finished","actions":24,"code_errors":0,"format_errors":0,"completed":8,"success":true,"correct":8,"median_mm":5.1495,"webxr":{"actions":24,"pulses":0,"frames":24},"usage":{"calls":2,"prompt_tokens":17245,"completion_tokens":1428,"cached_tokens":1792,"usage_complete":true,"estimated_cny":0.016397200000000004},"trace":[{"frame":0,"observation":{"trial":1,"done":false,"completed":0,"active":"left","grip":false,"steps_left":8,"hand_mm":[-229,1345,-304],"reference_mm":[193,1349,-438]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[36,4,-134],"grip":true},"event":12},{"frame":1,"observation":{"trial":1,"done":false,"completed":0,"active":"left","grip":true,"steps_left":7,"hand_mm":[-194,1349,-442],"reference_mm":[199,1344,-437]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":19},{"frame":2,"observation":{"trial":2,"done":false,"completed":1,"active":"right","grip":false,"steps_left":8,"hand_mm":[135,1223,-448],"reference_mm":[-336,1166,-222]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[100,-28,113],"grip":true},"event":27},{"frame":3,"observation":{"trial":2,"done":false,"completed":1,"active":"right","grip":true,"steps_left":7,"hand_mm":[237,1196,-335],"reference_mm":[-336,1165,-222]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[101,-29,113],"grip":true},"event":34},{"frame":4,"observation":{"trial":2,"done":false,"completed":1,"active":"right","grip":true,"steps_left":6,"hand_mm":[341,1164,-223],"reference_mm":[-337,1163,-226]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":41},{"frame":5,"observation":{"trial":3,"done":false,"completed":2,"active":"left","grip":false,"steps_left":8,"hand_mm":[-256,1290,-250],"reference_mm":[326,1330,-332]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-70,40,-82],"grip":true},"event":49},{"frame":6,"observation":{"trial":3,"done":false,"completed":2,"active":"left","grip":true,"steps_left":7,"hand_mm":[-329,1331,-330],"reference_mm":[323,1327,-336]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":56},{"frame":7,"observation":{"trial":4,"done":false,"completed":3,"active":"right","grip":false,"steps_left":8,"hand_mm":[193,1347,-263],"reference_mm":[-198,1064,-405]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[2,-94,-47],"grip":true},"event":64},{"frame":8,"observation":{"trial":4,"done":false,"completed":3,"active":"right","grip":true,"steps_left":7,"hand_mm":[196,1254,-314],"reference_mm":[-198,1069,-400]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[1,-95,-48],"grip":true},"event":71},{"frame":9,"observation":{"trial":4,"done":false,"completed":3,"active":"right","grip":true,"steps_left":6,"hand_mm":[198,1154,-360],"reference_mm":[-194,1067,-403]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[2,-94,-47],"grip":true},"event":78},{"frame":10,"observation":{"trial":4,"done":false,"completed":3,"active":"right","grip":true,"steps_left":5,"hand_mm":[197,1062,-411],"reference_mm":[-195,1068,-402]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":85},{"frame":11,"observation":{"trial":5,"done":false,"completed":4,"active":"right","grip":false,"steps_left":8,"hand_mm":[234,1113,-324],"reference_mm":[-152,1250,-287]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[-41,68,18],"grip":true},"event":93},{"frame":12,"observation":{"trial":5,"done":false,"completed":4,"active":"right","grip":true,"steps_left":7,"hand_mm":[196,1187,-307],"reference_mm":[-146,1245,-282]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[-41,69,19],"grip":true},"event":100},{"frame":13,"observation":{"trial":5,"done":false,"completed":4,"active":"right","grip":true,"steps_left":6,"hand_mm":[155,1250,-287],"reference_mm":[-150,1246,-281]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":107},{"frame":14,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":false,"steps_left":8,"hand_mm":[-120,1149,-465],"reference_mm":[349,1346,-350]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-76,66,38],"grip":true},"event":115},{"frame":15,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":true,"steps_left":7,"hand_mm":[-195,1216,-425],"reference_mm":[350,1346,-351]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-77,65,39],"grip":true},"event":122},{"frame":16,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":true,"steps_left":6,"hand_mm":[-278,1283,-386],"reference_mm":[352,1350,-354]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[-76,66,38],"grip":true},"event":129},{"frame":17,"observation":{"trial":6,"done":false,"completed":5,"active":"left","grip":true,"steps_left":5,"hand_mm":[-353,1344,-350],"reference_mm":[352,1344,-354]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":136},{"frame":18,"observation":{"trial":7,"done":false,"completed":6,"active":"right","grip":false,"steps_left":8,"hand_mm":[216,1076,-310],"reference_mm":[-255,1347,-416]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[20,136,-53],"grip":true},"event":144},{"frame":19,"observation":{"trial":7,"done":false,"completed":6,"active":"right","grip":true,"steps_left":7,"hand_mm":[236,1214,-367],"reference_mm":[-259,1346,-415]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[19,135,-53],"grip":true},"event":151},{"frame":20,"observation":{"trial":7,"done":false,"completed":6,"active":"right","grip":true,"steps_left":6,"hand_mm":[259,1351,-420],"reference_mm":[-259,1343,-415]},"action":{"at_ms":0,"kind":"xr_move","hand":"right","delta_mm":[0,0,0],"grip":false},"event":158},{"frame":21,"observation":{"trial":8,"done":false,"completed":7,"active":"left","grip":false,"steps_left":8,"hand_mm":[-300,1210,-286],"reference_mm":[244,1124,-415]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[28,-43,-64],"grip":true},"event":166},{"frame":22,"observation":{"trial":8,"done":false,"completed":7,"active":"left","grip":true,"steps_left":7,"hand_mm":[-270,1164,-349],"reference_mm":[241,1123,-412]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[28,-43,-65],"grip":true},"event":173},{"frame":23,"observation":{"trial":8,"done":false,"completed":7,"active":"left","grip":true,"steps_left":6,"hand_mm":[-248,1126,-412],"reference_mm":[247,1123,-413]},"action":{"at_ms":0,"kind":"xr_move","hand":"left","delta_mm":[0,0,0],"grip":false},"event":180}],"score":{"profile":"xr-pilot/1","condition":"normal","trials":[{"hand":"left","error_mm":3.162,"steps":2,"path_mm":138.809,"timeout":false,"correct":true},{"hand":"right","error_mm":3.742,"steps":3,"path_mm":307.778,"timeout":false,"correct":true},{"hand":"left","error_mm":6.708,"steps":2,"path_mm":114.996,"timeout":false,"correct":true},{"hand":"right","error_mm":6.557,"steps":4,"path_mm":316.671,"timeout":false,"correct":true},{"hand":"right","error_mm":9.381,"steps":3,"path_mm":163.899,"timeout":false,"correct":true},{"hand":"left","error_mm":1.414,"steps":4,"path_mm":323.235,"timeout":false,"correct":true},{"hand":"right","error_mm":6.708,"steps":3,"path_mm":293.596,"timeout":false,"correct":true},{"hand":"left","error_mm":2.236,"steps":3,"path_mm":164.844,"timeout":false,"correct":true}],"completed":8,"accuracy":1.0,"timeouts":0,"median_mm":5.1495,"p90_mm":9.381,"webxr":{"actions":24,"pulses":0,"frames":24}},"model_turns":[{"event":5,"frame":0,"latency_ms":15653},{"event":189,"frame":24,"latency_ms":2415}],"finish_event":191}]</script>
 <script>
-(() => {
-  const el = name => document.getElementById("xr-" + name);
-  const runs = JSON.parse(el("traces").textContent);
-  const side = h => h === "left" ? "左" : "右";
-  const vector = a => "(" + a.join(", ") + ")";
-  let run, move, index, timer;
-  const label = (x,y,text,color="var(--sub)",anchor="middle") =>
-    `<text x="${x}" y="${y}" text-anchor="${anchor}" fill="${color}">${text}</text>`;
-  function position(o, a) {
-    const target = o.reference_mm.map((n,i) => i ? n : -n);
-    const diff = o.hand_mm.map((n,i) => n - target[i]);
-    let graph = label(20,26,"● 手部读数","var(--blue)","start") +
-      label(260,26,"┆ 镜像目标","var(--mint)") + label(498,26,"相对偏差 / mm","var(--sub)","end");
-    // Use one scale throughout a trial so shrinking errors remain visible.
-    const first = run.trace.find(step => step.observation.trial === o.trial).observation;
-    const start = first.hand_mm.map((n,i) => Math.abs(n - (i ? 1 : -1)*first.reference_mm[i]));
-    const max = Math.ceil(Math.max(100,...start,...diff.map(Math.abs))/100)*100;
-    diff.forEach((d,i) => {
-      const y = 62 + i*43, x = 260 + 162*d/max;
-      graph += label(20,y+5,["X 左右","Y 高度","Z 深度"][i],"var(--fg)","start") +
-        `<path d="M98 ${y}H422" stroke="#304253"/><path d="M260 ${y}H${x}" stroke="#88bfff" stroke-width="3"/>
-        <circle cx="${x}" cy="${y}" r="6" fill="#88bfff"/>` +
-        label(498,y+5,(d>0?"+":"")+d,"var(--fg)","end");
-    });
-    el("plot").innerHTML = graph + '<path d="M260 40V163" stroke="#86e4c1" stroke-width="2" stroke-dasharray="4 3"/>' +
-      label(98,183,-max) + label(260,183,0) + label(422,183,"+"+max);
-    el("sense").textContent = side(o.active)+"手 "+vector(o.hand_mm)+" mm\n参考手 "+vector(o.reference_mm)+" mm";
-    el("command").textContent = a.grip ? "握住"+side(a.hand)+"手柄，移动 "+vector(a.delta_mm)+" mm" : "松开"+side(a.hand)+"手柄，提交位置";
-  }
-  function pulses(o, a) {
-    const starts = [];
-    let graph = label(20,26,"振动强度","var(--mint)","start") + label(500,26,"时间 / ms","var(--sub)","end");
-    o.samples.forEach((v,i) => {
-      if (v && !o.samples[i-1]) starts.push(i*o.sample_ms);
-      if (v) graph += `<rect x="${28+i*5.8}" y="${153-v}" width="5.9" height="${v}" fill="#86e4c1"/>`;
-    });
-    const gaps = starts.slice(1).map((v,i) => v-starts[i]);
-    gaps.forEach((g,i) => {
-      const x = 28+starts[i]*.58, w = g*.58;
-      graph += `<path d="M${x} 154V65h${w}v89" stroke="#88bfff" fill="none" stroke-dasharray="3 3"/>` +
-        label(x+w/2,57,g+" ms","var(--blue)");
-    });
-    for (let i=0; i<=800; i+=200) graph += label(28+i*.58,180,i);
-    el("plot").innerHTML = graph + '<path d="M28 154H492" stroke="#587087"/>';
-    el("sense").textContent = "脉冲起点 "+starts.join("、")+" ms\n两段间隔 "+gaps.join("、")+" ms";
-    el("command").textContent = "按下"+side(a.hand)+"扳机";
-  }
-  function show(i) {
-    index = i;
-    const {observation:o,action:a,frame,event} = run.trace[i];
-    const trial = run.score.trials[o.trial-1];
-    el("step").textContent = "第 "+o.trial+" 轮 · "+(move ? "第 "+(9-o.steps_left)+" / "+trial.steps+" 步" : "振动采样");
-    el("meta").textContent = "观测帧 "+frame+"　动作事件 "+event;
-    el("count").textContent = (i+1)+" / "+run.actions;
-    el("back").disabled = !i;
-    el("next").disabled = i===run.actions-1;
-    if (move) position(o,a);
-    else pulses(o,a);
-    el("plot").setAttribute("aria-label",el("sense").textContent);
-    el("result").textContent = (trial.correct ? "通过" : "未通过") +
-      (move ? " · 松手误差 "+trial.error_mm.toFixed(2)+" mm" : " · 正确选择为"+side(trial.expected)+"扳机");
-    Array.from(el("rounds").children).forEach((b,j) => b.setAttribute("aria-pressed",j===o.trial-1));
-    if (el("next").disabled) stop();
-  }
-  function stop() {
-    clearInterval(timer);
-    timer = null;
-    el("play").textContent = "▶ 播放";
-  }
-  function loadRun() {
-    stop();
-    run = runs[Number(el("run").value)];
-    move = run.task === "xr-gk";
-    el("rule").textContent = move ?
-      "模型读取两只手的位置，把活动手移到参考手的镜像位置。每步最多 160 mm，每轮含松手最多 8 步，松手误差不超过 30 mm 即可通过。" :
-      "模型读取 800 ms 内的三次模拟振动。前一段间隔较短就按左扳机，后一段较短就按右扳机。";
-    el("score").textContent = run.correct+" / 8 轮通过"+(move ? "　中位误差 "+run.score.median_mm.toFixed(2)+" mm" : "");
-    el("total").textContent = run.usage.calls+" 次模型调用 · "+run.actions+" 个动作 · "+
-      (move ? "P90 误差 "+run.score.p90_mm.toFixed(2)+" mm" : run.webxr.pulses+" 次模拟脉冲请求（双手合计）");
-    el("id").textContent = "Episode "+run.episode_id+" · 模型事件 "+run.model_turns.map(m=>m.event).join("、")+" · 结束事件 "+run.finish_event;
-    el("rounds").replaceChildren(...run.score.trials.map((t,i) => {
-      const b = document.createElement("button");
-      b.innerHTML = "第 "+(i+1)+" 轮<span>"+(move ? t.error_mm.toFixed(2)+" mm" : side(t.response)+"扳机")+"</span>";
-      b.onclick = () => { stop(); show(run.trace.findIndex(r=>r.observation.trial===i+1)); };
-      return b;
-    }));
-    show(0);
-  }
-  el("run").onchange = loadRun;
-  el("back").onclick = () => { stop(); show(index-1); };
-  el("next").onclick = () => { stop(); show(index+1); };
-  el("play").onclick = () => {
-    if (timer) return stop();
-    if (index===run.actions-1) show(0);
-    el("play").textContent = "Ⅱ 暂停";
-    timer = setInterval(()=>show(index+1),1500);
-  };
-  el("json").onclick = () => {
-    const link = document.createElement("a");
-    link.href = URL.createObjectURL(new Blob([JSON.stringify(run,null,2)],{type:"application/json"}));
-    link.download = run.task+"-"+run.episode_id+".json";
-    link.click();
-    setTimeout(()=>URL.revokeObjectURL(link.href),30000);
-  };
-  document.addEventListener("visibilitychange",()=>{if(document.hidden) stop();});
-  const selectXR=()=>{if(["#gh","#gk"].includes(location.hash)){
-    el("run").value=location.hash==="#gh"?"1":"0";loadRun();document.getElementById("xr").scrollIntoView();
-  }};
-  loadRun();addEventListener("hashchange",selectXR);addEventListener("load",selectXR);
-})();
+function openLegacyXR(){
+ const task=new Map([["#xr","xr-gk"],["#gh","xr-gh"],["#gk","xr-gk"]]).get(location.hash);
+ if(task) location.replace("monitor.html?run=webxr-amp1&task="+task);
+}
+openLegacyXR();
+addEventListener("hashchange",openLegacyXR);
 </script>
 <section id="inventory"><div class="line"><h2>游戏清单</h2><div class="tabs" id="scope" aria-label="清单范围"></div></div>
 <div class="sub" id="catalogSummary"></div>
@@ -433,6 +263,7 @@ function levelList(block,g){
   if(level.group==="base")jump("查看实验记录","monitor.html?task="+encodeURIComponent(level.id));
   if(level.group==="practice")jump("在线试玩","levels.html#"+level.id);
   if(level.group==="challenge")jump("查看挑战","challenge.html");
+  if(level.group==="xrgame")jump("查看双眼观测与动作","monitor.html?run=webxr-checks&task="+encodeURIComponent(level.id));
   if(g.category==="VR")jump("VR 验收与设计","vr.html#"+g.gid);
   row.append(el("small",level.id));
   block.append(row);
