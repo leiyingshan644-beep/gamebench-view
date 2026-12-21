@@ -188,7 +188,7 @@ if(benchmark){
  summaryLine("V3 扩关","新增 28 道游戏改关、10 道 WebXR 操作及 15 道独立仿真。","v3.html","查看 53 道新题");
  summaryLine("VR 关卡","6 款游戏共 18 关已收入目录，另有 20 项设计。","vr.html","查看画面与验收");
  summaryLine("进阶试玩","扫雷、数字华容道和关灯谜题新增 8 关，已计入游戏关卡。","levels.html","打开试玩");
- summaryLine("对照实验",b.baseGames+" 款游戏 · "+b.baseTasks+" 题。AMP1 和 Freefall 的成绩按这套题统计。","monitor.html","查看实验结果");
+ summaryLine("实验成绩","AMP1 汇总 "+(b.gameTasks+b.simulations)+" 项任务，另保留 "+b.baseTasks+" 题的 AMP1 与 Freefall 对照。","monitor.html","查看实验结果");
  const details=el("details",undefined,"roster"),summary=el("summary","逐款核对");
  const grid=el("div",undefined,"rosterGrid");
  for(const [id,g] of Object.entries(b.games)){
