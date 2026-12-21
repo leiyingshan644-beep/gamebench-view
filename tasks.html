@@ -44,7 +44,7 @@ nav .actions,.actions{gap:10px;font-size:13px}section{padding:12px}.tabs,.filter
 #planbar[hidden]{display:none}#planbar select{font-size:14px}
 #planbar a{margin-left:auto}.body code{overflow-wrap:anywhere}.box{overflow-wrap:anywhere}
 </style>
-<header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="monitor.html">实验结果</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="monitor.html?run=webxr-amp1">WebXR 轨迹 ↗</a></div></nav></header>
+<header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="monitor.html">实验结果</a><a href="coverage.html">任务覆盖</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="monitor.html?run=webxr-amp1">WebXR 轨迹 ↗</a></div></nav></header>
 <main><h1>18 个领域的扩展任务总表</h1>
 <p>36 款游戏、83 个游戏关卡、16 项仿真，共 99 项。12 个领域有游戏关卡，另 6 个领域由仿真覆盖。展开每行可查看任务 ID、试玩和已部署游戏的接入进度。</p>
 <p style="margin-top:8px">已纳入目录和已完成模型评测分别统计。<a href="vr.html">VR 的 30 关设计</a>　<a href="levels.html">试玩新增关卡</a>　<a href="monitor.html">按能力查看原成绩</a></p><div class="stats">
@@ -83,6 +83,7 @@ for(const d of Object.keys(domains))$('domain').add(new Option(label(d),d));
 let tab=location.hash==='#queue'?'queue':'domains';
 const params=new URLSearchParams(location.search);
 if(params.has('ability')){tab='tasks';$('q').value=params.get('ability')}
+if(params.has('q')){tab='tasks';$('q').value=params.get('q')}
 if(params.has('domain')){tab='tasks';$('domain').value=params.get('domain')}
 const tests=r=>'<div class="checks">'+[['验收条件',r.pass_test],['反例与对照',r.control],['需留证据',r.proof],['当前限制',r.blocker]].map(([a,b])=>'<p><b>'+a+'</b>　'+esc(b)+'</p>').join('')+'</div>';
 function taskBody(t){
