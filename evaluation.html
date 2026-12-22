@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>GameBench · 逐题判分与难度</title>
+<title>GameBench · 任务与判分</title>
 <style>
 *{box-sizing:border-box}body{background:#0d151d;color:#edf5fc;font:15px/1.6 system-ui,sans-serif;margin:0;--muted:#aac0d0;--mint:#88e6c3;--line:#2b4150;--ink:#16222d}
 header{border-bottom:1px solid var(--line)}nav,main{width:min(1320px,94%);margin:auto}nav,.line,.tags{display:flex;gap:16px;flex-wrap:wrap;align-items:center}nav{padding:15px 0}nav strong{font-size:22px}a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}main{padding:26px 0 60px}.line{justify-content:space-between}h1,h2,p{margin:0 0 8px}h1{font-size:clamp(25px,4vw,34px)}h2{font-size:19px}small,p,summary,th{color:var(--muted)}
@@ -11,15 +11,22 @@ input,button,select{background:#0e1821;border:1px solid #3b5264;border-radius:8p
 @media(max-width:990px){.tools{grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.sheet,article{padding:12px}.compare{grid-template-columns:1fr}.cards,nav{gap:8px}.line{gap:6px}table,tbody,td,tr{display:block}thead,tr[hidden]{display:none}td{border:none;padding:5px 3px}tr{border-top:1px solid var(--line);padding:12px 0}td small{margin-top:2px}td button{margin-top:6px}td:nth-child(3):before{content:'难度依据 · ';color:var(--muted)}.tags{margin:6px 0}article b{font-size:25px}.more td{padding:12px}}
 </style>
-<header><nav><strong>GameBench</strong><a href="games.html">游戏库</a><a href="monitor.html">实验分数</a><a href="native-v4.html">V4 任务去向</a><a href="design.html">任务设计</a><b>判分与难度</b><a href="vr.html#results">VR 实测</a></nav></header>
-<main><div class="line"><h1>逐题判分与难度</h1><a href="evaluation.csv" download>下载全表 CSV ↓</a></div>
-<p>V4.0.1 目录与历史实验对照。点击「核对判据」查看条件、判分代码与回放。历史任务结果不计入 V4 新成绩。</p>
+<link rel="stylesheet" href="site-nav.css">
+<header><nav class="site-nav" aria-label="主导航">
+<a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
+<a href="games.html">游戏库</a>
+<a href="evaluation.html" aria-current="page">任务与判分</a>
+<a href="monitor.html">实验结果</a>
+<a href="paper.html">论文全文</a>
+</nav></header>
+<main><div class="line"><h1>任务与判分</h1><a href="design.html">任务设计</a><a href="evaluation.csv" download>下载全表 CSV ↓</a></div>
+<p>点击「核对判据」查看任务要求与判分代码。实验记录沿用原判分规则。</p>
 <div id="cards" class="cards"></div>
 <details class="note" id="method"><summary>如何判胜、处理异常和确定难度？</summary>
 <div class="compare">
 <div><h2>① 游戏结果</h2><p>先看本局、指定地图的原生结算。内置棋盘检查终局，局部任务检查指定事件或阈值。VR 局部动作达标不能替代原作通关。仅看像素和缺少过程证据的题已暂缓。</p></div>
-<div><h2>② 计分资格</h2><p>V4 每题最多三试，首胜即停。缺失证据或环境胜利与终止状态冲突时暂停复核。完整题组按游戏内平均、游戏间等权汇总。非视觉感知未取得合格成绩，嗅觉未测。</p></div>
-<div><h2>③ 设计与约束</h2><p>原游戏难度用于挑题。实际比较时先固定游戏、控制方式和预算。解谜看最短解和可多走几步，竞速看限时与失误代价，VR 看精度、双手协调和时间窗。V3 的进阶、挑战是设计预估。</p></div>
+<div><h2>② 计分资格</h2><p>每题最多三试，首胜即停。缺失证据或环境胜利与终止状态冲突时暂停复核。完整题组按游戏内平均、游戏间等权汇总。非视觉感知未取得合格成绩，嗅觉未测。</p></div>
+<div><h2>③ 设计与约束</h2><p>原游戏难度用于挑题。实际比较时先固定游戏、控制方式和预算。解谜看最短解和可多走几步，竞速看限时与失误代价，VR 看精度、双手协调和时间窗。进阶、挑战是设计预估。</p></div>
 <div><h2>④ 模型实测</h2><p>先用参考操作验收，再用多种模型在同预算、多组初态下独立重复。分别统计有效首试、三试内成功率和异常率，并报告样本量与不确定性。样本不足保留未标定。调试、异常和待复核不作失败。</p></div>
 </div>
 <p>最少步数只对固定关卡成立。汉诺塔计移盘、推箱子计行走和推动、华容道计滑动、关灯计按灯、2048 计有效滑动、资源仿真计操作。它们不是模型调用次数，也不能直接跨游戏排序。题名中标注的步数单列为原设计参数。</p>
@@ -31,7 +38,7 @@ input,button,select{background:#0e1821;border:1px solid #3b5264;border-radius:8p
 <select id="family" aria-label="判分方式"><option value="">所有判分方式</option></select>
 <select id="track" aria-label="任务去向"><option value="">全部去向</option></select>
 <select id="design" aria-label="设计预估"><option value="">全部设计预估</option></select><button id="clear">清除筛选</button></div>
-<table><thead><tr><th style="width:23%">游戏与任务</th><th style="width:37%">目标与判据</th><th style="width:21%">难度依据</th><th>历史实验 · Qwen3.8 Flash</th></tr></thead><tbody id="rows"></tbody></table>
+<table><thead><tr><th style="width:23%">游戏与任务</th><th style="width:37%">目标与判据</th><th style="width:21%">难度依据</th><th>实验记录 · Qwen3.8 Flash</th></tr></thead><tbody id="rows"></tbody></table>
 <p id="empty" hidden>没有匹配的任务，请清除部分筛选。</p></section>
 <p style="margin-top:16px">「试」是同一题的尝试次数。AMP1 与 Freefall 是两套框架。参考代码链接需项目仓库权限，部分专项依赖额外的运行环境。<a href="coverage.html?view=versions">核对实验版本 →</a></p></main>
 <script src="task-design.js"></script>
@@ -40,16 +47,16 @@ input,button,select{background:#0e1821;border:1px solid #3b5264;border-radius:8p
 const $=id=>document.getElementById(id), data=JSON.parse($('guide').textContent), params=new URLSearchParams(location.search);
 function add(parent,tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
 function link(parent,text,href){const e=add(parent,'a',text);e.href=href;return e}
-const modes={'全部':r=>true,'有最短解':r=>r.minimum!=null,'V3 预估':r=>r.design!=='未分级','新增未跑':r=>!r.source,'暂缓计分':r=>r.track==='暂缓计分'};
+const modes={'全部':r=>true,'有最短解':r=>r.minimum!=null,'设计预估':r=>r.design!=='未分级','未测':r=>!r.source,'暂缓计分':r=>r.track==='暂缓计分'};
 let mode='全部';
 const taxonomy=window.taskDesign;
 if(taxonomy){
  for(const [k,label] of Object.entries(taxonomy.types))$('kind').add(new Option(k+' · '+label,k));
  if(Object.hasOwn(taxonomy.types,params.get('kind')))$('kind').value=params.get('kind');
 }else $('kind').disabled=true;
-for(const [label,num,hint] of [['目录条目',data.length,'含历史任务和新增题'],['有最短解',data.filter(modes['有最短解']).length,'固定初态 · 已计算'],['有设计预估',data.filter(modes['V3 预估']).length,'仅 V3 预估 · 非实测等级'],['已校准难度',0,'尚无跨模型重复标定']]){
+for(const [label,num,hint] of [['目录条目',data.length,'游戏关卡与仿真任务'],['有最短解',data.filter(modes['有最短解']).length,'固定初态 · 已计算'],['有设计预估',data.filter(modes['设计预估']).length,'尚未实测校准'],['已校准难度',0,'尚无跨模型重复标定']]){
  const c=add($('cards'),'article',label);add(c,'b',num);add(c,'small',hint)}
-$('compare').textContent='V3 历史 AMP1 三试内通过情况　'+['进阶','挑战'].map(d=>{const a=data.filter(r=>r.design===d&&/^(通过|未通过)/.test(r.amp));const n=a.filter(r=>r.amp.startsWith('通过')).length;return d+' '+n+'/'+a.length+'（'+(100*n/a.length).toFixed(1)+'%）'}).join('　')+'。两档在这次实验中通过率接近。';
+$('compare').textContent='已有 AMP1 三试内通过情况　'+['进阶','挑战'].map(d=>{const a=data.filter(r=>r.design===d&&/^(通过|未通过)/.test(r.amp));const n=a.filter(r=>r.amp.startsWith('通过')).length;return d+' '+n+'/'+a.length+'（'+(100*n/a.length).toFixed(1)+'%）'}).join('　')+'。两档在这次实验中通过率接近。';
 for(const key of ['method','track','design']){
  const node=$(key==='method'?'family':key);
  for(const t of new Set(data.map(r=>r[key])))node.add(new Option(t,t))
@@ -69,10 +76,10 @@ function show(){
   const desc=add(tr,'td',r.goal);add(desc,'small',r.method+' · '+r.check);if(r.note)add(desc,'small',r.note,'warn');
   const diff=add(tr,'td',r.constraint);add(diff,'small',r.design==='未分级'?'未分级':'设计预估 · '+r.design);
   const result=add(tr,'td','');
-  if(!r.source)add(result,'span','新增 · 未跑');
+  if(!r.source)add(result,'span','未测');
   else{
-   add(result,'span','AMP1  '+r.amp,r.amp.startsWith('通过')?'good':'');if(r.freefall!=='无记录')add(result,'small','Freefall  '+r.freefall);
-   add(result,'small',r.batch);link(result,'查看历史回放 ↗',r.replay)}
+   add(result,'span','AMP1  '+r.amp,r.amp.startsWith('通过')?'good':'');
+   if(r.replay)link(result,'查看回放 ↗',r.replay).style.display='block'}
   const more=add($('rows'),'tr','','more');more.hidden=true;more.id='detail-'+r.id;
   const cell=add(more,'td','');cell.colSpan=4;
   add(cell,'strong','核验方式 · '+r.method);add(cell,'p',r.check);

@@ -16,9 +16,15 @@ main{display:grid;grid-template-columns:255px minmax(0,1fr);gap:24px;padding:18p
 @media(max-width:920px){main{grid-template-columns:205px minmax(0,1fr);gap:14px}.tools{gap:6px}.bar{padding:8px}.modes button{padding:5px 7px}}
 @media(max-width:760px){nav,main{width:100%}nav{gap:15px;height:51px;padding:0 13px;font-size:13px}.brand{font-size:17px;gap:5px}.brand svg{width:23px}nav strong,.label,.subject,.detail,.actions,.bottom{display:none}main{display:block;padding:0}aside{padding:12px 12px 7px;display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px}.tag{font-size:11px;order:2;letter-spacing:0}h1{font-size:24px;margin:0;order:1}.status{margin:0;order:3;font-size:11px}#toc{order:4;width:100%;display:flex;overflow-x:auto;gap:5px;padding:6px 0 0}#toc a{font-size:13px;gap:6px;padding:6px 9px;background:#192630}#toc a span{font-size:12px}.viewer{height:calc(100dvh - 165px);border-radius:0;min-height:420px;position:static}.bar{font-size:12px}.sheet{width:100%;margin:0 auto 9px}.tools{gap:8px}.tools button{font-size:16px;padding:3px}#reader{overscroll-behavior:contain}}
 @media(max-width:400px){nav{gap:10px}.tag{display:none}.modes button{padding:5px}.tools{gap:4px}.bar{padding:6px;gap:3px}}
-</style></head>
+</style><link rel="stylesheet" href="site-nav.css"></head>
 <body>
-<header><nav aria-label="主导航"><a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a><a href="games.html">游戏库</a><a href="tasks.html">任务总表</a><a href="monitor.html">实验结果</a><strong>论文全文</strong></nav></header>
+<header><nav class="site-nav" aria-label="主导航">
+<a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
+<a href="games.html">游戏库</a>
+<a href="evaluation.html">任务与判分</a>
+<a href="monitor.html">实验结果</a>
+<a href="paper.html" aria-current="page">论文全文</a>
+</nav></header>
 <main><aside><div class="tag">ICML 2027　/　V0.2.7</div>
 <h1>GUA-Bench</h1><p class="subject">在游戏中评测视觉语言智能体的类人感知与行动能力</p>
 <div class="status">讨论稿 · 9 页 · 人类对照待测</div>

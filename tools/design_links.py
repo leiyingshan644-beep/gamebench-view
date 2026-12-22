@@ -7,7 +7,12 @@ LINK = '<a href="design.html">任务设计</a>'
 ASSET = '<script src="task-design.js"></script>'
 
 def update(name, s):
-    if LINK not in s:
+    if 'class="site-nav"' in s:
+        if name == 'evaluation' and LINK not in s:
+            s=s.replace('<h1>任务与判分</h1>', '<h1>任务与判分</h1>'+LINK)
+        elif name=='monitor' and LINK not in s:
+            s=s.replace('<div class="views">','<div class="views">'+LINK)
+    elif LINK not in s:
         marker='<b>判分与难度</b>' if name=='evaluation' else '<a href="evaluation.html">'
         assert marker in s, name
         s=s.replace(marker,LINK+marker,1)
@@ -39,7 +44,7 @@ const byRecord=new Map""")
   block.append(route,el("p","开发方向 · "+spec.plan));
  }
  for(const level of g.levels){""")
-        s=s.replace('row.append(el("b",level.title)', 'row.append(el("b",(structures.get(level.id)?structures.get(level.id)+" · ":"")+level.title)')
+        s=s.replace('row.append(el("b",level.title)', 'row.append(el("b",(structures.get(level.source||level.id)?structures.get(level.source||level.id)+" · ":"")+level.title)')
         s=s.replace('const heading=el("small",g.category+', 'const heading=el("small",(designs.has(g.gid)?designs.get(g.gid).primary+" · ":"")+g.category+')
         s=s.replace('<p id="galleryStatus"', '<p><a href="design.html#directory">按 Level、Match、Mission、Skill 查任务 ↗</a>　卡片标注游戏主类型，点开可看每题的结构。</p>\n<p id="galleryStatus"')
         assert 'const designs=' in s and 'spec.primary' in s

@@ -26,11 +26,12 @@
 官网的 evaluation.csv 与 games.html 提供目录及游戏 ID。tools/task_design.py 中的 GAMES 保存各游戏开发方向、默认题型和建议，classify 处理单题差异。design-examples.json 维护四例。添加新任务时先人工复核分类、目录版本和预期数量，再更新校验。页面刷新后在本站根目录运行以下命令。
 
 ```sh
+python3 tools/build_library.py
 python3 tools/task_design.py
 python3 tools/design_links.py
 python3 tools/task_design.py --check
 python3 tools/design_links.py --check
-python3 -B -m unittest tools.test_sensory
+python3 -B -m unittest tools.test_sensory tools.test_library
 ```
 
 task-design.csv 供筛选，task-design.js 供静态页面共用。独立规则练习和专项环境不计入图鉴游戏数量。分类表可按任务 ID 与 evaluation.csv 连接，历史 Neverball 两个旧 ID 通过历史 ID 字段关联，禁止把旧成绩记到新版。

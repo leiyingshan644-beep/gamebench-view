@@ -30,7 +30,14 @@ table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{text-align:le
 @media(max-width:960px){#types svg{display:none}#types button{padding:12px}.path{gap:25px}.tree{column-gap:40px}.node{padding:10px}.path.series .node+.node:before{left:-24px}}
 @media(max-width:760px){#types{grid-template-columns:1fr 1fr;gap:8px}#types b{font-size:16px}#types span{font-size:14px}main{padding-top:18px}section,details{padding:15px}nav{gap:8px 15px;font-size:14px}.path{grid-template-columns:1fr;gap:26px}.path.series .node+.node:before{content:"↓";left:50%;top:-31px}.Skill .path{gap:10px}.tree{display:flex;flex-direction:column;gap:12px}.tree .node{align-self:stretch!important}.tree .node:nth-child(2){order:2}.tree .node:nth-child(3){order:4}.tree .node:nth-child(4){order:3}.tree .node:nth-child(5){order:5}.tree .node:nth-child(n+2){margin-left:16px}.tree .node:nth-child(n+4){margin-left:32px}.tree .node:before,.tree .node:after{display:none}.tools{display:grid;grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}.tools>*{width:100%}table,tbody,td,tr{display:block}thead{display:none}td{border:0;padding:3px 0}tr{padding:12px 0;border-top:1px solid var(--line)}td:first-child{font-size:17px}td[data-name]:before{content:attr(data-name)"　";font-size:13px;color:var(--sub)}}
 </style>
-<header><nav><strong>GameBench</strong><a href="games.html">游戏库与试玩</a><b>任务设计</b><a href="evaluation.html">判分与难度</a><a href="native-v4.html">V4 任务去向</a><a href="monitor.html">实验分数</a></nav></header>
+<link rel="stylesheet" href="site-nav.css">
+<header><nav class="site-nav" aria-label="主导航">
+<a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
+<a href="games.html">游戏库</a>
+<a href="evaluation.html" aria-current="location">任务与判分</a>
+<a href="monitor.html">实验结果</a>
+<a href="paper.html">论文全文</a>
+</nav></header>
 <main>
 <div class="line"><h1>四种任务结构</h1><div class="links"><a href="#directory">按游戏查任务 ↓</a><a href="task-design.csv" download>下载分类表 ↓</a></div></div>
 <p>结构决定怎样出题，八维能力决定怎样计分。选择一种结构，查看游戏实例。</p>
