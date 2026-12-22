@@ -17,11 +17,11 @@
 #screen:has(img:not([hidden])){height:clamp(250px,39vh,520px)}
 #screen img{background:#070f19}
 </style></head>
-<body><header><span class="mark">GB</span><strong>GameBench</strong><small>Qwen3.8 Flash　/　AMP1 v4</small><a id="back" href="monitor.html">实验档案 ↗</a></header>
-<div class="shell"><div class="line"><h1>设备与动作回放</h1><span class="tag" id="mode"></span></div><p id="brief"></p>
-<details id="overview"><summary>99 项任务成绩与费用 · 点击任务 ID 回放</summary><div class="pad line"><small id="cost"></small><button id="download">下载 CSV</button></div><div class="scroll"><table id="results"></table></div></details>
+<body><header><span class="mark">GB</span><strong>GameBench</strong><small>Qwen3.8 Flash　/　AMP1 v4</small><a id="back" href="monitor.html">实验结果 ↗</a></header>
+<div class="shell"><div class="line"><h1>设备与动作回放</h1><span class="tag" id="mode"></span></div>
+<details id="overview"><summary>99 项任务成绩与费用 · 点击任务 ID 回放</summary><p id="brief" class="pad"></p><div class="pad line"><small id="cost"></small><button id="download">下载 CSV</button></div><div class="scroll"><table id="results"></table></div></details>
 <main><aside><div class="pad border column"><div class="line"><h3>任务列表</h3><small id="count"></small></div>
-<input id="search" placeholder="搜索游戏、任务或能力" aria-label="搜索任务"><div class="grid"><select id="batch" aria-label="任务范围"><option value="">全部 99 项</option><option value="new">本轮增量</option><option value="vr">五款 VR</option><option value="Q57">原 57 题</option><option value="debug">历史调试</option></select><select id="filter" aria-label="任务结果"><option value="">全部结果</option><option>通过</option><option>未通过</option><option>异常</option><option>待复核</option><option>调试</option></select></div></div><div id="list"></div></aside>
+<input id="search" placeholder="搜索游戏、任务或能力" aria-label="搜索任务"><div class="grid"><select id="batch" aria-label="任务范围"><option value="">本组全部</option><option value="new">补测任务</option><option value="vr">五款 VR</option><option value="Q57">基准任务</option><option value="debug">调试任务</option></select><select id="filter" aria-label="任务结果"><option value="">全部结果</option><option>通过</option><option>未通过</option><option>异常</option><option>待复核</option><option>调试</option></select></div></div><div id="list"></div></aside>
 <section><div class="pad"><div class="title"><div><div id="lab" class="caps"></div><h2 id="game"></h2></div><select id="attempt" aria-label="切换尝试"></select></div><small id="tid"></small><p id="goal"></p><div id="warn"></div></div>
 <div class="viewerbar">
 <div id="views" class="viewmodes" role="group" aria-label="画面来源" hidden>
@@ -184,8 +184,8 @@ function filters(){
 }
 function choose(t,idx){
  if(!t.runs.length)return;
- task=t;stop();if(selected)selected.classList.remove('active');selected=Array.from($('list').children).find(e=>e.dataset.id===t.id);if(selected)selected.classList.add('active');
- txt('lab',sources[t.source]+'　/　'+t.ability+'　/　'+t.result);
+ task=t;stop();$('back').search='?task='+encodeURIComponent(t.id);if(selected)selected.classList.remove('active');selected=Array.from($('list').children).find(e=>e.dataset.id===t.id);if(selected)selected.classList.add('active');
+ txt('lab',t.kind+'　/　'+t.ability+'　/　'+t.result);
  txt('game',label(t));txt('tid',t.id+'　·　'+t.domain+'　·　'+t.kind);txt('goal',t.goal);
  $('attempt').replaceChildren(...t.runs.map((r,i)=>new Option('第 '+(i+1)+' 次 · '+(r.alias?'接口异常':r.review?'待复核':r.win?'达标':t.source==='debug'?'调试未达标':['model_finished','turn_limit','action_limit'].includes(r.status)?'未达标':'异常'),i)));
  $('attempt').selectedIndex=idx>=0&&idx<t.runs.length?idx:t.runs.length-1;
