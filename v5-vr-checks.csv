@@ -1,7 +1,29 @@
-﻿任务ID,复验局次,关卡,参考程序动作步数,原生通关,错放未通过,最后一片松手前未通过,吸附脉冲所在操作步,布局摘要,测试版本,说明
-p0-wanxiang-pumpkin-2,1,南瓜双片,32,是,是,是,18 / 32,a92ffea1bd3140f5a190256e37ec2e2c906f40fcbab3ec491ad3137b4168d0c9,f3b9f3e,WebXR 仿真，同布局重开。参考程序读取内部几何，步数含负例。无模型成绩，未验证感知依赖。
-p0-wanxiang-pumpkin-2,2,南瓜双片,32,是,是,是,18 / 32,a92ffea1bd3140f5a190256e37ec2e2c906f40fcbab3ec491ad3137b4168d0c9,f3b9f3e,WebXR 仿真，同布局重开。参考程序读取内部几何，步数含负例。无模型成绩，未验证感知依赖。
-p0-wanxiang-rocket-3,1,火箭三片,49,是,是,是,19 / 34 / 49,bda9b39d720b6d6f20405924cc71935a81e67e50b34a3d82b3de4a7be23cbc34,f3b9f3e,WebXR 仿真，同布局重开。参考程序读取内部几何，步数含负例。无模型成绩，未验证感知依赖。
-p0-wanxiang-rocket-3,2,火箭三片,49,是,是,是,19 / 34 / 49,bda9b39d720b6d6f20405924cc71935a81e67e50b34a3d82b3de4a7be23cbc34,f3b9f3e,WebXR 仿真，同布局重开。参考程序读取内部几何，步数含负例。无模型成绩，未验证感知依赖。
-p0-wanxiang-penguin-6,1,企鹅六片,115,是,是,是,19 / 32 / 48 / 77 / 92 / 115,caba1e7accf8fe871d51cfa0001f6c64dd1b3b93f04a95ec2b9ece18f67f75ad,f3b9f3e,WebXR 仿真，同布局重开。参考程序读取内部几何，步数含负例。无模型成绩，未验证感知依赖。
-p0-wanxiang-penguin-6,2,企鹅六片,115,是,是,是,19 / 32 / 48 / 77 / 92 / 115,caba1e7accf8fe871d51cfa0001f6c64dd1b3b93f04a95ec2b9ece18f67f75ad,f3b9f3e,WebXR 仿真，同布局重开。参考程序读取内部几何，步数含负例。无模型成绩，未验证感知依赖。
+﻿任务ID,复验局次,关卡,参考程序动作步数,试验,原生通关,错放或错误路线未通过,终局前一步未通过,吸附脉冲所在操作步,原生计时秒,布局或路线摘要,测试版本,说明
+p0-wanxiang-pumpkin-2,1,2 片,32,参考操作,是,是,是,18 / 32,,a92ffea1bd3140f5a190256e37ec2e2c906f40fcbab3ec491ad3137b4168d0c9,f3b9f3e,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-2,2,2 片,32,参考操作,是,是,是,18 / 32,,a92ffea1bd3140f5a190256e37ec2e2c906f40fcbab3ec491ad3137b4168d0c9,f3b9f3e,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-3,1,3 片,49,参考操作,是,是,是,19 / 34 / 49,,bda9b39d720b6d6f20405924cc71935a81e67e50b34a3d82b3de4a7be23cbc34,f3b9f3e,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-3,2,3 片,49,参考操作,是,是,是,19 / 34 / 49,,bda9b39d720b6d6f20405924cc71935a81e67e50b34a3d82b3de4a7be23cbc34,f3b9f3e,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-6,1,6 片,115,参考操作,是,是,是,19 / 32 / 48 / 77 / 92 / 115,,caba1e7accf8fe871d51cfa0001f6c64dd1b3b93f04a95ec2b9ece18f67f75ad,f3b9f3e,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-6,2,6 片,115,参考操作,是,是,是,19 / 32 / 48 / 77 / 92 / 115,,caba1e7accf8fe871d51cfa0001f6c64dd1b3b93f04a95ec2b9ece18f67f75ad,f3b9f3e,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-2,1,2 片,29,参考操作,是,是,是,17 / 29,,ffd6743bc3dda20a5ba02decd3a45509eefe0557f4c9bed6a551208462fcbe34,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-2,2,2 片,29,参考操作,是,是,是,17 / 29,,ffd6743bc3dda20a5ba02decd3a45509eefe0557f4c9bed6a551208462fcbe34,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-3,1,3 片,50,参考操作,是,是,是,19 / 34 / 50,,c4bc853f274ef244d4ba2e28c156f3fd057fe108465361eecb249a922b73da14,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-3,2,3 片,50,参考操作,是,是,是,19 / 34 / 50,,c4bc853f274ef244d4ba2e28c156f3fd057fe108465361eecb249a922b73da14,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-4,1,4 片,78,参考操作,是,是,是,19 / 33 / 50 / 78,,53eca810a681b81bf6dd099178f62091fbb9ce750ba77f06758e4909c3bfe9f8,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-penguin-4,2,4 片,78,参考操作,是,是,是,19 / 33 / 50 / 78,,53eca810a681b81bf6dd099178f62091fbb9ce750ba77f06758e4909c3bfe9f8,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-3,1,3 片,48,参考操作,是,是,是,19 / 33 / 48,,77cab34022944388c6c3ec985a2862f2f400fbdbf614015bb4c18b996f179865,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-3,2,3 片,48,参考操作,是,是,是,19 / 33 / 48,,77cab34022944388c6c3ec985a2862f2f400fbdbf614015bb4c18b996f179865,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-4,1,4 片,92,参考操作,是,是,是,23 / 43 / 67 / 92,,a54c5df0f8e3b713eb77b18be3f8e24b2bd9e01c11910959c4bdda4e0d82f937,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-4,2,4 片,93,参考操作,是,是,是,24 / 44 / 68 / 93,,a54c5df0f8e3b713eb77b18be3f8e24b2bd9e01c11910959c4bdda4e0d82f937,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-6,1,6 片,138,参考操作,是,是,是,24 / 43 / 67 / 93 / 115 / 138,,5a9f8e97b0d0aaacc5d916732bd1167b8e6bb90169cb91cf15b86c086ba6f471,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-pumpkin-6,2,6 片,139,参考操作,是,是,是,25 / 43 / 68 / 94 / 116 / 139,,5a9f8e97b0d0aaacc5d916732bd1167b8e6bb90169cb91cf15b86c086ba6f471,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-2,1,2 片,30,参考操作,是,是,是,17 / 30,,4b3c52d0dca92cdbfe8790e0906d622003fc5c40e20dfc2ef4459c9972e12432,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-2,2,2 片,30,参考操作,是,是,是,17 / 30,,4b3c52d0dca92cdbfe8790e0906d622003fc5c40e20dfc2ef4459c9972e12432,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-4,1,4 片,91,参考操作,是,是,是,25 / 46 / 66 / 91,,a87bce7b59a988d4f67477e68f3537555b34e02f5f39b0c4bcf91d37f9aa4404,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-4,2,4 片,91,参考操作,是,是,是,25 / 46 / 66 / 91,,a87bce7b59a988d4f67477e68f3537555b34e02f5f39b0c4bcf91d37f9aa4404,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-6,1,6 片,148,参考操作,是,是,是,24 / 52 / 79 / 107 / 126 / 148,,b368d45eeee77566924bf304e96874a588dc32f46b1b0bcc414eaee9f9692ddd,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+p0-wanxiang-rocket-6,2,6 片,147,参考操作,是,是,是,24 / 52 / 78 / 106 / 125 / 147,,b368d45eeee77566924bf304e96874a588dc32f46b1b0bcc414eaee9f9692ddd,9e8dbdf632,WebXR 同布局重开，参考程序读取内部几何。步数含负例，未验证感知依赖。
+xr-ape-pilot-v1,1,Ape Climb VR · 攀登终点,115,固定手柄路线,是,,是,,10.333333,be90f452c803ded3500defa38dfa8dd94f333d1100b3b6137a96401965ab871a,9e8dbdf632,WebXR。完赛由原作计时器判定。两条负例应不通关，固定动作不依赖反馈。
+xr-ape-pilot-v1,2,Ape Climb VR · 攀登终点,115,走错路线,否,是,,,,,9e8dbdf632,WebXR。完赛由原作计时器判定。两条负例应不通关，固定动作不依赖反馈。
+xr-ape-pilot-v1,3,Ape Climb VR · 攀登终点,115,原地等待,否,,,,,,9e8dbdf632,WebXR。完赛由原作计时器判定。两条负例应不通关，固定动作不依赖反馈。
+xr-ape-pilot-v1,4,Ape Climb VR · 攀登终点,115,固定手柄路线,是,,是,,10.333333,be90f452c803ded3500defa38dfa8dd94f333d1100b3b6137a96401965ab871a,9e8dbdf632,WebXR。完赛由原作计时器判定。两条负例应不通关，固定动作不依赖反馈。

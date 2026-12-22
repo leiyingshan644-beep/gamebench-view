@@ -20,17 +20,20 @@ function download(a,obj,name){
 }
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
-const vrChecks={
-  'p0-wanxiang-pumpkin-2':'参考程序用手柄两次完整拼好南瓜，均为 32 步。已记录抓取、错放与吸附振动。',
-  'p0-wanxiang-rocket-3':'参考程序用手柄两次完整拼好火箭，均为 49 步。错放、最后一片未松手均未判胜。',
-  'p0-wanxiang-penguin-6':'参考程序用手柄重新抓取后排拼片，两次完整通关，每次 115 步。',
-  'xr-ape-pilot-v1':'手掌接触时双手均有振动请求。完整攀登仍待复验。',
-  'xr-questbox-pilot-v1':'已记录命中振动。三次命中只作诊断，待核实原生整场结算。'
-};
-const vrPlan='https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/f3b9f3e0ca2d0225274e1989c1e68069cb84ff63/scripts/vr_feedback/README.md';
 const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
 function start(data){
-  const classes=data.classes;
+  const classes=data.classes, vrData=data.vrNative;
+  const vrPlan=v5?'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+vrData.commit+'/scripts/vr_feedback/README.md':'';
+  function describeProof(id){
+    const proof=vrData.tasks[id];
+    if(!proof)return id==='xr-questbox-pilot-v1'?'已记录命中振动。三次命中只作诊断，待核实原生整场结算。':'';
+    const [a,b]=proof.steps;
+    const steps=a===b?'每次 '+a+' 步':a+' 步、'+b+' 步';
+    if(proof.seconds){
+      return '固定手柄路线两次完赛，'+steps+'。游戏计时 '+proof.seconds.map(v=>v.toFixed(2)).join(' / ')+' 秒。走错路线和原地等待均未通过。关闭振动及手部位姿后，固定路线仍能完赛。';
+    }
+    return '参考程序读取内部几何信息，通过手柄两次完成原生拼图，'+steps+'（含负例）。错放与最后松手前均未判胜。';
+  }
   const names={Level:'关卡',Match:'对局',Mission:'任务链',Skill:'专项技能'};
   const points={Level:[[6,22],[29,15],[54,6]],Match:[[6,14],[30,14],[54,14]],
     Mission:[[6,14],[30,5],[30,23],[54,5],[54,23]],Skill:[[6,14],[30,14],[54,14]]};
@@ -58,9 +61,13 @@ function start(data){
       if(Object.keys(check.status).length!==count ||
         games.some(g=>Object.keys(g.nodes).some(id=>!stageNames[check.status[id]])))
         throw Error('任务与验收表不匹配');
+      const stats=vrData.counts, extra=Object.keys(vrData.tasks);
+      if(extra.some(k=>!check.status[k]||check.status[k]==='local') ||
+         extra.length!==stats['原生 VR 独立复验'] || Object.values(stats).reduce((a,b)=>a+b,0)!==count)
+        throw Error('独立复验与候选目录不一致');
       band.textContent='V5 RC1 · 已审查 '+audit+' 项，候选 '+count+' 题。'+
-        '本地四项通过 '+stages.local+' · 仅启动与复位 '+stages.startup+' · 待验收 '+stages.pending+'。未冻结，未跑模型。 ';
-      link(band,'下载逐题验收表 ↓','v5-acceptance.csv').download='v5-acceptance.csv';
+        '本地四项通过 '+(stages.local+extra.length)+'（含 VR 独立复验 '+extra.length+'） · 仅启动与复位 '+stats['启动复位']+' · 待验收 '+stats['待验收']+'。未冻结，未跑模型。 ';
+      link(band,'下载逐题验收表 ↓','v5-current-acceptance.csv').download='v5-current-acceptance.csv';
       band.append('　');
       link(band,'查看 FPS 单发测试 ↗','design.html?batch=v5&example=Skill&game=ViZDoom');
       const details=add(band,'details','');
@@ -70,12 +77,17 @@ function start(data){
         const n=nodes.filter(r=>r.ability===name).length;
         add(metrics,'span',name+'  '+(n||'未测'));
       }
-      const vr=add(details,'p','非视觉感知待验证。已在 4 款 WebXR 游戏中记录原作发出的手柄振动。万象归形已有 3 关经参考程序复验，使用了内部几何信息。接下来验证 Ape Climb VR 的完整攀登。保留双眼画面，对比有无振动和手柄位姿时的通关表现。');
-      link(vr,' 查看企鹅六片复验 ↗','design.html?batch=v5&task=p0-wanxiang-penguin-6');
+      const puzzleCount=extra.filter(t=>t.startsWith('p0-wanxiang-')).length;
+      const vr=add(details,'p','非视觉感知待验证。已在 4 款 WebXR 游戏中记录原作发出的手柄振动。万象归形已有 '+puzzleCount+' 关由参考程序复验。Ape Climb VR 在四种反馈条件下都能用固定动作完赛，保留动作控制归属。');
+      link(vr,' 查看拼图复验 ↗','design.html?batch=v5&task=p0-wanxiang-penguin-6');
+      vr.append('　');
+      link(vr,' 查看攀登复验 ↗','design.html?batch=v5&task=xr-ape-pilot-v1');
       add(details,'p','P0 已建库。P1 正核对 VR 反馈和逐题判分。P2 补任务链及薄弱能力。P3 由 AMP1 与 Qwen3.8 Flash 试跑。P4 独立复核后冻结。');
       add(details,'p',Object.entries(data.counts).map(([k,n])=>k+' '+n).join('　')+'。只统计候选归属。FPS 测动作控制，虚拟时间不计模型响应速度。');
-      add(details,'p','本地四项包括正确操作、错误操作、差一步和重开复现。参考操作已通过统一入口，不能当作模型成绩。任务卡与判据是否一致、前置任务能否被跳过仍待复核。');
-      add(details,'p',check.version+' · 代码 '+check.commit.slice(0,10)+' · 题包 '+check.suite_sha256.slice(0,12));
+      add(details,'p','本地四项包括正确操作、错误操作、差一步和重开复现。dev1 统一入口通过 '+stages.local+' 题，独立 VR 入口另通过 '+extra.length+' 题。任务卡与判据是否一致、前置任务能否被跳过仍待复核。');
+      add(details,'p',check.version+' · 代码 '+check.commit.slice(0,10)+' · 题包 '+check.suite_sha256.slice(0,12)+' · VR 复验 '+vrData.commit.slice(0,10));
+      link(details,'下载 dev1 原验收表 ↓','v5-acceptance.csv').download='v5-acceptance.csv';
+      details.append('　');
       link(details,'下载 VR 复验记录 ↓','v5-vr-checks.csv').download='v5-vr-checks.csv';
       details.append('　');
       link(details,'查看 V5 计划与原生判据 ↗',vrPlan);
@@ -143,15 +155,15 @@ function start(data){
     inspect.replaceChildren();
     const line=add(inspect,'div','','row');
     add(line,'h3',n.title);
-    add(line,'small',n.ability+' · '+n.track+(v5?' · dev1 '+stageNames[data.preflight.status[id]]:''));
+    add(line,'small',n.ability+' · '+n.track+(v5?' · '+(vrData.tasks[id]?'原生 VR 独立复验通过':stageNames[data.preflight.status[id]]):''));
     add(inspect,'p',n.goal);
     add(inspect,'p','判据 · '+n.evidence);
-    if(v5 && Object.hasOwn(vrChecks,id)){
-      const note=add(inspect,'p','反馈复验 · '+vrChecks[id]+' 仅作工程检查，未计入非视觉感知。');
+    if(v5 && describeProof(id)){
+      const note=add(inspect,'p','反馈复验 · '+describeProof(id)+' 仅作工程检查，未计入非视觉感知。');
       link(note,' 查看依据 ↗',vrPlan);
     }
     if(pilot&&n.rules)add(inspect,'p','操作 · '+n.rules);
-    if(n.note)add(inspect,'p',n.note,'warn');
+    if(n.note&&!(v5&&vrData.tasks[id]))add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');
     if(pilot){
       if(v5&&n.origin==='V4')link(links,'核对原版判据 ↗','evaluation.html?task='+encodeURIComponent(id));
@@ -311,6 +323,9 @@ fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json')
     const r=await fetch('v5-checks.json');
     if(!r.ok)throw Error(r.status);
     data.preflight=await r.json();
+    const v=await fetch('v5-vr-native.json');
+    if(!v.ok)throw Error(v.status);
+    data.vrNative=await v.json();
   }
   start(data);
 }).catch(error=>{

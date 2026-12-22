@@ -45,14 +45,29 @@ class Review(unittest.TestCase):
         with (root/'v5-vr-checks.csv').open(encoding='utf-8-sig') as f:
             rows=list(csv.DictReader(f))
         stage=json.loads((root/'v5-checks.json').read_text())['status']
-        self.assertEqual(len(rows),6)
-        for model,count,steps in [('pumpkin',2,32),('rocket',3,49),('penguin',6,115)]:
-            key=f'p0-wanxiang-{model}-{count}'
-            self.assertEqual(stage[key],'startup')
-            pair=[r for r in rows if r['任务ID']==key]
-            self.assertEqual([r['复验局次'] for r in pair],['1','2'])
-            self.assertEqual(pair[0]['布局摘要'],pair[1]['布局摘要'])
-            for r in pair:
-                self.assertEqual(int(r['参考程序动作步数']),steps)
-                self.assertEqual(r['原生通关'],'是')
-                self.assertEqual(len(r['吸附脉冲所在操作步'].split(' / ')),count)
+        checks=json.loads((root/'v5-vr-native.json').read_text())
+        with (root/'v5-current-acceptance.csv').open(encoding='utf-8-sig') as f:
+            current={r['任务ID']:r for r in csv.DictReader(f)}
+        self.assertEqual(stage.keys(),current.keys())
+        self.assertEqual(Counter(r['状态'] for r in current.values()),checks['counts'])
+        self.assertCountEqual([t for t,r in current.items() if r['状态']=='原生 VR 独立复验'],
+                              list(checks['tasks']))
+        self.assertEqual(len(checks['tasks']),13)
+        self.assertEqual(len(rows),28)
+        for key,r in current.items():
+            self.assertEqual(r['规则等价'],'待验')
+            if key not in checks['tasks']:
+                self.assertEqual(r['状态'],r['dev1状态'])
+        for key,result in checks['tasks'].items():
+            self.assertIn(stage[key],('startup','pending'))
+            pair=[r for r in rows if r['任务ID']==key and r['原生通关']=='是']
+            self.assertEqual(len(pair),2)
+            self.assertEqual(pair[0]['布局或路线摘要'],pair[1]['布局或路线摘要'])
+            self.assertEqual([int(r['参考程序动作步数']) for r in pair],result['steps'])
+            if key.startswith('p0-wanxiang-'):
+                for r in pair:
+                    self.assertEqual(len(r['吸附脉冲所在操作步'].split(' / ')),int(key.split('-')[-1]))
+            else:
+                self.assertEqual(key,'xr-ape-pilot-v1')
+                self.assertEqual([float(r['原生计时秒']) for r in pair],result['seconds'])
+        self.assertCountEqual([r['试验'] for r in rows if r['原生通关']=='否'],['原地等待','走错路线'])

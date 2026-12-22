@@ -1,0 +1,136 @@
+{
+  "commit": "9e8dbdf632e669a4f34f3751250106aed2acd600",
+  "tasks": {
+    "p0-wanxiang-pumpkin-2": {
+      "steps": [
+        32,
+        32
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-rocket-3": {
+      "steps": [
+        49,
+        49
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-penguin-6": {
+      "steps": [
+        115,
+        115
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-penguin-2": {
+      "steps": [
+        29,
+        29
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-penguin-3": {
+      "steps": [
+        50,
+        50
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-penguin-4": {
+      "steps": [
+        78,
+        78
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-pumpkin-3": {
+      "steps": [
+        48,
+        48
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-pumpkin-4": {
+      "steps": [
+        92,
+        93
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-pumpkin-6": {
+      "steps": [
+        138,
+        139
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-rocket-2": {
+      "steps": [
+        30,
+        30
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-rocket-4": {
+      "steps": [
+        91,
+        91
+      ],
+      "game": "万象归形"
+    },
+    "p0-wanxiang-rocket-6": {
+      "steps": [
+        148,
+        147
+      ],
+      "game": "万象归形"
+    },
+    "xr-ape-pilot-v1": {
+      "steps": [
+        115,
+        115
+      ],
+      "game": "Ape Climb VR",
+      "seconds": [
+        10.333333,
+        10.333333
+      ]
+    }
+  },
+  "counts": {
+    "本地四项通过": 87,
+    "原生 VR 独立复验": 13,
+    "待验收": 48,
+    "启动复位": 18
+  },
+  "modes": [
+    {
+      "mode": "full",
+      "pulses_exposed": 35,
+      "observations": 115,
+      "actions": 115,
+      "terminal": "win"
+    },
+    {
+      "mode": "no-pulses",
+      "pulses_exposed": 0,
+      "observations": 115,
+      "actions": 115,
+      "terminal": "win"
+    },
+    {
+      "mode": "no-pose",
+      "pulses_exposed": 35,
+      "observations": 115,
+      "actions": 115,
+      "terminal": "win"
+    },
+    {
+      "mode": "buttons",
+      "pulses_exposed": 0,
+      "observations": 115,
+      "actions": 115,
+      "terminal": "win"
+    }
+  ]
+}
