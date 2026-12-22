@@ -1,5 +1,5 @@
 {
-  "version": "gamebench-native-v4.0",
+  "version": "gamebench-native-v4.0.1",
   "tasks": [
     {
       "id": "hanoi-3-disks",
@@ -9,7 +9,10 @@
       "ability": "推理与规划",
       "track": "board",
       "source": "hanoi-3-disks",
-      "evidence": "三号柱集齐所有盘，移动遵守大小规则"
+      "evidence": "三号柱集齐所有盘，移动遵守大小规则",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "hanoi-4-disks",
@@ -19,7 +22,10 @@
       "ability": "推理与规划",
       "track": "board",
       "source": "hanoi-4-disks",
-      "evidence": "三号柱集齐所有盘，移动遵守大小规则"
+      "evidence": "三号柱集齐所有盘，移动遵守大小规则",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-out-3x3-0001",
@@ -29,7 +35,10 @@
       "ability": "推理与规划",
       "track": "board",
       "source": "lights-out-3x3-0001",
-      "evidence": "所有灯位均为灭"
+      "evidence": "所有灯位均为灭",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-out-5x5-0001",
@@ -39,7 +48,10 @@
       "ability": "推理与规划",
       "track": "board",
       "source": "lights-out-5x5-0001",
-      "evidence": "所有灯位均为灭"
+      "evidence": "所有灯位均为灭",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "minesweeper-beginner-0001",
@@ -49,7 +61,10 @@
       "ability": "推理与规划",
       "track": "board",
       "source": "minesweeper-beginner-0001",
-      "evidence": "所有安全格已揭开且没有触雷"
+      "evidence": "所有安全格已揭开且没有触雷",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wordle-answer-0001",
@@ -59,7 +74,10 @@
       "ability": "语言与情境",
       "track": "board",
       "source": "wordle-answer-0001",
-      "evidence": "限定回合内猜中固定目标词"
+      "evidence": "限定回合内猜中固定目标词",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "freedoom_exit_room",
@@ -69,7 +87,10 @@
       "ability": "视觉空间",
       "track": "hold",
       "source": "freedoom_exit_room",
-      "evidence": "关卡统计存在 MAP01 行；依赖启动地图保证路径约束"
+      "evidence": "关卡统计存在 MAP01 行；依赖启动地图保证路径约束",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "gw-astray-level-1",
@@ -79,7 +100,10 @@
       "ability": "视觉空间",
       "track": "main",
       "source": "gw-astray-level-1",
-      "evidence": "引擎报告 level_completed"
+      "evidence": "引擎报告 level_completed",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "gw-tetris-seed42-score-100",
@@ -89,7 +113,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "gw-tetris-seed42-score-100",
-      "evidence": "分数达标且棋盘可玩、非空"
+      "evidence": "分数达标且棋盘可玩、非空",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "gw-tetris-seed42-score-200",
@@ -99,7 +126,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "gw-tetris-seed42-score-200",
-      "evidence": "分数达标且棋盘可玩、非空"
+      "evidence": "分数达标且棋盘可玩、非空",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "helltaker_chapter1_passage",
@@ -109,7 +139,10 @@
       "ability": "视觉空间",
       "track": "hold",
       "source": "helltaker_chapter1_passage",
-      "evidence": "画面特征与目标格局部颜色阈值"
+      "evidence": "画面特征与目标格局部颜色阈值",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sliding-puzzle-3x3-0001",
@@ -119,7 +152,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sliding-puzzle-3x3-0001",
-      "evidence": "终态数组与有序目标一致"
+      "evidence": "终态数组与有序目标一致",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sliding-puzzle-4x4-0001",
@@ -129,7 +165,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sliding-puzzle-4x4-0001",
-      "evidence": "终态数组与有序目标一致"
+      "evidence": "终态数组与有序目标一致",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-lmgame-level-1",
@@ -139,7 +178,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-lmgame-level-1",
-      "evidence": "箱子覆盖目标格"
+      "evidence": "箱子覆盖目标格",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-lmgame-level-2",
@@ -149,7 +191,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-lmgame-level-2",
-      "evidence": "箱子覆盖目标格"
+      "evidence": "箱子覆盖目标格",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-lmgame-level-3",
@@ -159,7 +204,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-lmgame-level-3",
-      "evidence": "箱子覆盖目标格"
+      "evidence": "箱子覆盖目标格",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-lmgame-level-4",
@@ -169,7 +217,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-lmgame-level-4",
-      "evidence": "箱子覆盖目标格"
+      "evidence": "箱子覆盖目标格",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-lmgame-level-5",
@@ -179,7 +230,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-lmgame-level-5",
-      "evidence": "箱子覆盖目标格"
+      "evidence": "箱子覆盖目标格",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-lmgame-level-6",
@@ -189,7 +243,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-lmgame-level-6",
-      "evidence": "箱子覆盖目标格"
+      "evidence": "箱子覆盖目标格",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "teeworlds_dm1_armor",
@@ -199,7 +256,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "teeworlds_dm1_armor",
-      "evidence": "本局拾取记录按要求顺序匹配"
+      "evidence": "本局拾取记录按要求顺序匹配",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xonotic_stormkeep_armor",
@@ -209,7 +269,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "xonotic_stormkeep_armor",
-      "evidence": "核对地图起点与拾取事件"
+      "evidence": "核对地图起点与拾取事件",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xonotic_stormkeep_vortex",
@@ -219,7 +282,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "xonotic_stormkeep_vortex",
-      "evidence": "核对地图起点与拾取事件"
+      "evidence": "核对地图起点与拾取事件",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "ddnet_tutorial_descent",
@@ -229,7 +295,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "ddnet_tutorial_descent",
-      "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界"
+      "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "ddnet_tutorial_switchback",
@@ -239,7 +308,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "ddnet_tutorial_switchback",
-      "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界"
+      "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "gw-hextris-level-1-score-100",
@@ -249,7 +321,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "gw-hextris-level-1-score-100",
-      "evidence": "读取游戏内部得分并比较阈值"
+      "evidence": "读取游戏内部得分并比较阈值",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "hedgewars_crossfire",
@@ -259,7 +334,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "hedgewars_crossfire",
-      "evidence": "左右目标分别受伤，或按事件核对两侧补给和血量"
+      "evidence": "左右目标分别受伤，或按事件核对两侧补给和血量",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "hedgewars_field_medic",
@@ -269,7 +347,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "hedgewars_field_medic",
-      "evidence": "左右目标分别受伤，或按事件核对两侧补给和血量"
+      "evidence": "左右目标分别受伤，或按事件核对两侧补给和血量",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "holocure_plains_xp",
@@ -279,7 +360,10 @@
       "ability": "动作控制",
       "track": "hold",
       "source": "holocure_plains_xp",
-      "evidence": "按区域统计生命条、经验条、场景和提示像素"
+      "evidence": "按区域统计生命条、经验条、场景和提示像素",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_easy",
@@ -289,7 +373,10 @@
       "ability": "动作控制",
       "track": "main",
       "source": "neverball_easy_goal",
-      "evidence": "本局 map-easy/easy.sol 回放内通关事件与终态一致，至少 10 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/easy.sol 回放内通关事件与终态一致，至少 10 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_peasy",
@@ -299,7 +386,10 @@
       "ability": "动作控制",
       "track": "main",
       "source": "neverball_peasy_goal",
-      "evidence": "本局 map-easy/peasy.sol 回放内通关事件与终态一致，至少 10 枚，限时 120 秒。"
+      "evidence": "本局 map-easy/peasy.sol 回放内通关事件与终态一致，至少 10 枚，限时 120 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "slime_ranch_movement",
@@ -309,7 +399,10 @@
       "ability": "动作控制",
       "track": "hold",
       "source": "slime_ranch_movement",
-      "evidence": "教学画面和绿色标记的像素阈值"
+      "evidence": "教学画面和绿色标记的像素阈值",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "supertux_welcome_finish",
@@ -319,7 +412,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "supertux_welcome_finish",
-      "evidence": "日志精确匹配关卡脚本事件"
+      "evidence": "日志精确匹配关卡脚本事件",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "supertux_welcome_second_sign",
@@ -329,7 +425,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "supertux_welcome_second_sign",
-      "evidence": "日志精确匹配关卡脚本事件"
+      "evidence": "日志精确匹配关卡脚本事件",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "stk-lighthouse-180s",
@@ -339,7 +438,10 @@
       "ability": "动作控制",
       "track": "main",
       "source": "stk-lighthouse-180s",
-      "evidence": "正常退出并验本局 Lighthouse 单圈成绩 XML、赛车和时间；限时关另验 ≤180 秒"
+      "evidence": "正常退出并验本局 Lighthouse 单圈成绩 XML、赛车和时间；限时关另验 ≤180 秒",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "stk-lighthouse-finish",
@@ -349,7 +451,10 @@
       "ability": "动作控制",
       "track": "main",
       "source": "stk-lighthouse-finish",
-      "evidence": "正常退出并验本局 Lighthouse 单圈成绩 XML、赛车和时间；限时关另验 ≤180 秒"
+      "evidence": "正常退出并验本局 Lighthouse 单圈成绩 XML、赛车和时间；限时关另验 ≤180 秒",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "tmnf_a01_100m",
@@ -359,7 +464,10 @@
       "ability": "动作控制",
       "track": "hold",
       "source": "tmnf_a01_100m",
-      "evidence": "比较初始 HUD 与目标里程画面"
+      "evidence": "比较初始 HUD 与目标里程画面",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "0ad_citizens",
@@ -369,7 +477,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "0ad_citizens",
-      "evidence": "本局训练事件，按单位 ID 去重并核对兵种数量"
+      "evidence": "本局训练事件，按单位 ID 去重并核对兵种数量",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "0ad_mixed_patrol",
@@ -379,7 +490,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "0ad_mixed_patrol",
-      "evidence": "本局训练事件，按单位 ID 去重并核对兵种数量"
+      "evidence": "本局训练事件，按单位 ID 去重并核对兵种数量",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "factorio_escape_pod",
@@ -389,7 +503,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "factorio_escape_pod",
-      "evidence": "按游戏 tick 验证连续采样的物资和场景状态"
+      "evidence": "按游戏 tick 验证连续采样的物资和场景状态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "factorio_furnace_supplies",
@@ -399,7 +516,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "factorio_furnace_supplies",
-      "evidence": "按游戏 tick 验证连续采样的物资和场景状态"
+      "evidence": "按游戏 tick 验证连续采样的物资和场景状态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "freedoom_red_key_exit",
@@ -409,7 +529,10 @@
       "ability": "推理与规划",
       "track": "hold",
       "source": "freedoom_red_key_exit",
-      "evidence": "关卡统计存在 MAP01 行；依赖启动地图保证路径约束"
+      "evidence": "关卡统计存在 MAP01 行；依赖启动地图保证路径约束",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "mineclonia_collect_oak",
@@ -419,7 +542,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "mineclonia_collect_oak",
-      "evidence": "核对固定世界目标木段、采集事件和物品栏"
+      "evidence": "核对固定世界目标木段、采集事件和物品栏",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "mineclonia_craft_oak_planks",
@@ -429,7 +555,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "mineclonia_craft_oak_planks",
-      "evidence": "核对固定世界目标木段、采集事件和物品栏"
+      "evidence": "核对固定世界目标木段、采集事件和物品栏",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "openttd_first_delivery",
@@ -439,7 +568,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "openttd_first_delivery",
-      "evidence": "游戏脚本日志中车站数或累计交付量大于零"
+      "evidence": "游戏脚本日志中车站数或累计交付量大于零",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "openttd_first_rail_station",
@@ -449,7 +581,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "openttd_first_rail_station",
-      "evidence": "游戏脚本日志中车站数或累计交付量大于零"
+      "evidence": "游戏脚本日志中车站数或累计交付量大于零",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "teeworlds_dm1_armor_shotgun",
@@ -459,7 +594,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "teeworlds_dm1_armor_shotgun",
-      "evidence": "本局拾取记录按要求顺序匹配"
+      "evidence": "本局拾取记录按要求顺序匹配",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "2048-target-128",
@@ -469,7 +607,10 @@
       "ability": "推理与规划",
       "track": "milestone",
       "source": "2048-target-128",
-      "evidence": "棋盘最大格达到目标值"
+      "evidence": "棋盘最大格达到目标值",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "2048-target-256",
@@ -479,7 +620,10 @@
       "ability": "推理与规划",
       "track": "milestone",
       "source": "2048-target-256",
-      "evidence": "棋盘最大格达到目标值"
+      "evidence": "棋盘最大格达到目标值",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "2048-target-512",
@@ -489,7 +633,10 @@
       "ability": "推理与规划",
       "track": "milestone",
       "source": "2048-target-512",
-      "evidence": "棋盘最大格达到目标值"
+      "evidence": "棋盘最大格达到目标值",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "clickerheroes_cash_reserve",
@@ -499,7 +646,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "clickerheroes_cash_reserve",
-      "evidence": "从本局 WebGL 存档核对击杀、英雄与金币区间"
+      "evidence": "从本局 WebGL 存档核对击杀、英雄与金币区间",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "clickerheroes_early_investment",
@@ -509,7 +659,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "clickerheroes_early_investment",
-      "evidence": "从本局 WebGL 存档核对击杀、英雄与金币区间"
+      "evidence": "从本局 WebGL 存档核对击杀、英雄与金币区间",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "endlesssky_medical_freight",
@@ -519,7 +672,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "endlesssky_medical_freight",
-      "evidence": "校验本局存档、船舶身份、货物种类、吨位与余额"
+      "evidence": "校验本局存档、船舶身份、货物种类、吨位与余额",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "endlesssky_supply_reserve",
@@ -529,7 +685,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "endlesssky_supply_reserve",
-      "evidence": "校验本局存档、船舶身份、货物种类、吨位与余额"
+      "evidence": "校验本局存档、船舶身份、货物种类、吨位与余额",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wesnoth_recruit_patrol",
@@ -539,7 +698,10 @@
       "ability": "知识应用",
       "track": "milestone",
       "source": "wesnoth_recruit_patrol",
-      "evidence": "对比本局起始与目标事件日志"
+      "evidence": "对比本局起始与目标事件日志",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wesnoth_two_villages",
@@ -549,7 +711,10 @@
       "ability": "视觉空间",
       "track": "milestone",
       "source": "wesnoth_two_villages",
-      "evidence": "对比本局起始与目标事件日志"
+      "evidence": "对比本局起始与目标事件日志",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "ddnet_tutorial_return_ledge",
@@ -559,7 +724,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "ddnet_tutorial_return_ledge",
-      "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界"
+      "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sokoban-two-push-depot-v1",
@@ -569,7 +737,10 @@
       "ability": "视觉空间",
       "track": "board",
       "source": "sokoban-two-push-depot-v1",
-      "evidence": "箱子到位且推箱不超过两次，需核对回放"
+      "evidence": "箱子到位且推箱不超过两次，需核对回放",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "emoji-match-round1-v1",
@@ -579,7 +750,10 @@
       "ability": "语言与情境",
       "track": "milestone",
       "source": "emoji-match-round1-v1",
-      "evidence": "读取 DOM，确认进度 1/24、正分、三颗心和未重开"
+      "evidence": "读取 DOM，确认进度 1/24、正分、三颗心和未重开",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wordle-category-v1",
@@ -589,17 +763,23 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "wordle-category-v1",
-      "evidence": "回读输入后核验词表、任务约束或标准答案"
+      "evidence": "回读输入后核验词表、任务约束或标准答案",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "two-hands-easy-locks-v1",
       "game": "Two Hands",
       "title": "双手遮视开锁",
-      "domain": "Gk",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "main",
       "source": "two-hands-easy-locks-v1",
-      "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性"
+      "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性",
+      "legacy_domain": "Gk",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "计划提交 · 仅计游戏结果"
     },
     {
       "id": "chc-gq",
@@ -609,7 +789,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "chc-gq",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gc",
@@ -619,7 +802,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "chc-gc",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gkn",
@@ -629,7 +815,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "chc-gkn",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gwm",
@@ -639,7 +828,10 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "chc-gwm",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gs",
@@ -649,7 +841,10 @@
       "ability": "响应速度",
       "track": "practice",
       "source": "chc-gs",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gl",
@@ -659,7 +854,10 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "chc-gl",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gr",
@@ -669,7 +867,10 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "chc-gr",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-grw",
@@ -679,7 +880,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "chc-grw",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gei",
@@ -689,7 +893,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "chc-gei",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-gt",
@@ -699,17 +906,23 @@
       "ability": "响应速度",
       "track": "practice",
       "source": "chc-gt",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-ga",
       "game": "声呐值班",
       "title": "声呐值班",
-      "domain": "Ga",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "practice",
       "source": "chc-ga",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": "Ga",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "PCM 音高比较 · 专项分析"
     },
     {
       "id": "chc-gps",
@@ -719,17 +932,23 @@
       "ability": "响应速度",
       "track": "practice",
       "source": "chc-gps",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "chc-go",
       "game": "虚拟气味配对（代理）",
       "title": "虚拟气味配对（代理）",
-      "domain": "Go",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "practice",
       "source": "chc-go",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": "Go",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "嗅觉未测 · 仅合成向量匹配"
     },
     {
       "id": "chc-gp",
@@ -739,47 +958,62 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "chc-gp",
-      "evidence": "专项正确性，八轮至少七轮达标"
+      "evidence": "专项正确性，八轮至少七轮达标",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xr-gh",
       "game": "振动节奏",
       "title": "振动节奏",
-      "domain": "Gh",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "practice",
       "source": "xr-gh",
-      "evidence": "八轮至少七轮成功，传感器调试"
+      "evidence": "八轮至少七轮成功，传感器调试",
+      "legacy_domain": "Gh",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "模拟振动 · 仅调试"
     },
     {
       "id": "xr-gk",
       "game": "遮手对位",
       "title": "遮手对位",
-      "domain": "Gk",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "practice",
       "source": "xr-gk",
-      "evidence": "八轮至少七轮成功，传感器调试"
+      "evidence": "八轮至少七轮成功，传感器调试",
+      "legacy_domain": "Gk",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "模拟手部位置 · 仅调试"
     },
     {
       "id": "locks-far",
       "game": "Two Hands",
       "title": "远距双锁",
-      "domain": "Gk",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "main",
       "source": "locks-far",
-      "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性"
+      "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性",
+      "legacy_domain": "Gk",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "计划提交 · 仅计游戏结果"
     },
     {
       "id": "locks-high",
       "game": "Two Hands",
       "title": "高低双锁",
-      "domain": "Gk",
-      "ability": "非视觉感知",
+      "domain": null,
+      "ability": null,
       "track": "main",
       "source": "locks-high",
-      "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性"
+      "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性",
+      "legacy_domain": "Gk",
+      "legacy_ability": "非视觉感知",
+      "exclusion": "计划提交 · 仅计游戏结果"
     },
     {
       "id": "word-clues",
@@ -789,7 +1023,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "word-clues",
-      "evidence": "回读输入后核验词表、任务约束或标准答案"
+      "evidence": "回读输入后核验词表、任务约束或标准答案",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "word-read",
@@ -799,7 +1036,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "word-read",
-      "evidence": "回读输入后核验词表、任务约束或标准答案"
+      "evidence": "回读输入后核验词表、任务约束或标准答案",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "word-switch",
@@ -809,7 +1049,10 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "word-switch",
-      "evidence": "回读输入后核验词表、任务约束或标准答案"
+      "evidence": "回读输入后核验词表、任务约束或标准答案",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-memory",
@@ -819,7 +1062,10 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "lights-memory",
-      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态"
+      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-sealed",
@@ -829,7 +1075,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "lights-sealed",
-      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态"
+      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "slide-remap",
@@ -839,7 +1088,10 @@
       "ability": "学习与记忆",
       "track": "practice",
       "source": "slide-remap",
-      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态"
+      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "slide-depth",
@@ -849,7 +1101,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "slide-depth",
-      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态"
+      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "hanoi-bridge",
@@ -859,7 +1114,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "hanoi-bridge",
-      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态"
+      "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xr-wanxiang-pilot-v1",
@@ -869,7 +1127,10 @@
       "ability": "视觉空间",
       "track": "main",
       "source": "xr-wanxiang-pilot-v1",
-      "evidence": "won 且 placedCount 为 2"
+      "evidence": "won 且 placedCount 为 2",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xr-escape-pilot-v1",
@@ -879,7 +1140,10 @@
       "ability": "推理与规划",
       "track": "main",
       "source": "xr-escape-pilot-v1",
-      "evidence": "escaped 且剩余时间大于零"
+      "evidence": "escaped 且剩余时间大于零",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xr-wordloom-pilot-v1",
@@ -889,7 +1153,10 @@
       "ability": "视觉空间",
       "track": "main",
       "source": "xr-wordloom-pilot-v1",
-      "evidence": "ended 为胜利，失败另记 ended-fail"
+      "evidence": "ended 为胜利，失败另记 ended-fail",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xr-ape-pilot-v1",
@@ -899,7 +1166,10 @@
       "ability": "动作控制",
       "track": "main",
       "source": "xr-ape-pilot-v1",
-      "evidence": "finished 非空且为正"
+      "evidence": "finished 非空且为正",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "xr-questbox-pilot-v1",
@@ -909,7 +1179,10 @@
       "ability": "动作控制",
       "track": "milestone",
       "source": "xr-questbox-pilot-v1",
-      "evidence": "非演示、非 PC、有氧训练、命中至少三次"
+      "evidence": "非演示、非 PC、有氧训练、命中至少三次",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "minesweeper-logic-14-pilot-v1",
@@ -919,7 +1192,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "minesweeper-logic-14-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "minesweeper-logic-18-pilot-v1",
@@ -929,7 +1205,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "minesweeper-logic-18-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sliding-puzzle-depth-16-pilot-v1",
@@ -939,7 +1218,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "sliding-puzzle-depth-16-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sliding-puzzle-depth-24-pilot-v1",
@@ -949,7 +1231,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "sliding-puzzle-depth-24-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "sliding-puzzle-depth-32-pilot-v1",
@@ -959,7 +1244,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "sliding-puzzle-depth-32-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-out-cross-8-pilot-v1",
@@ -969,7 +1257,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "lights-out-cross-8-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-out-cross-11-pilot-v1",
@@ -979,7 +1270,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "lights-out-cross-11-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "lights-out-cross-14-pilot-v1",
@@ -989,7 +1283,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "lights-out-cross-14-pilot-v1",
-      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制"
+      "evidence": "项目网页游戏判定成功，标称难度未必是强制步数限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-tower-relay",
@@ -999,7 +1296,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-tower-relay",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-tower-ring",
@@ -1009,7 +1309,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-tower-ring",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-tower-recover",
@@ -1019,7 +1322,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-tower-recover",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-tower-detour",
@@ -1029,7 +1335,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-tower-detour",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-slide-spiral",
@@ -1039,7 +1348,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-slide-spiral",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-slide-reverse",
@@ -1049,7 +1361,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-slide-reverse",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-slide-anchor",
@@ -1059,7 +1374,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-slide-anchor",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-slide-deep",
@@ -1069,7 +1387,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-slide-deep",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-circuit-1",
@@ -1079,7 +1400,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-circuit-1",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-circuit-2",
@@ -1089,7 +1413,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-circuit-2",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-circuit-3",
@@ -1099,7 +1426,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-circuit-3",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-circuit-4",
@@ -1109,7 +1439,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-circuit-4",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-mine-1",
@@ -1119,7 +1452,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-mine-1",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-mine-2",
@@ -1129,7 +1465,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-mine-2",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-mine-3",
@@ -1139,7 +1478,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-mine-3",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-mine-4",
@@ -1149,7 +1491,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-mine-4",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-clue-1",
@@ -1159,7 +1504,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "v3-clue-1",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-clue-2",
@@ -1169,7 +1517,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "v3-clue-2",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-clue-3",
@@ -1179,7 +1530,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "v3-clue-3",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-clue-4",
@@ -1189,7 +1543,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "v3-clue-4",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-depot-fork",
@@ -1199,7 +1556,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-depot-fork",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-depot-cross",
@@ -1209,7 +1569,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-depot-cross",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-depot-gate",
@@ -1219,7 +1582,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-depot-gate",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-depot-three",
@@ -1229,7 +1595,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-depot-three",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-merge-corner",
@@ -1239,7 +1608,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-merge-corner",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-merge-pair",
@@ -1249,7 +1621,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-merge-pair",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-merge-room",
@@ -1259,7 +1634,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-merge-room",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-merge-bank",
@@ -1269,7 +1647,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-merge-bank",
-      "evidence": "布局或规则变体，按目标检查终态和操作限制"
+      "evidence": "布局或规则变体，按目标检查终态和操作限制",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-smelt",
@@ -1279,7 +1660,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-smelt",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-belts",
@@ -1289,7 +1673,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-belts",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-batches",
@@ -1299,7 +1686,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-batches",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-pick",
@@ -1309,7 +1699,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-pick",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-charcoal",
@@ -1319,7 +1712,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-charcoal",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-lantern",
@@ -1329,7 +1725,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-lantern",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-river",
@@ -1339,7 +1738,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-river",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-loan",
@@ -1349,7 +1751,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-loan",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-detour",
@@ -1359,7 +1764,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-detour",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-exception",
@@ -1369,7 +1777,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "v3-exception",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-trade",
@@ -1379,7 +1790,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-trade",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-divert",
@@ -1389,7 +1803,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-divert",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-orders",
@@ -1399,7 +1816,10 @@
       "ability": "语言与情境",
       "track": "practice",
       "source": "v3-orders",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-wage",
@@ -1409,7 +1829,10 @@
       "ability": "知识应用",
       "track": "practice",
       "source": "v3-wage",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-escort",
@@ -1419,7 +1842,10 @@
       "ability": "推理与规划",
       "track": "practice",
       "source": "v3-escort",
-      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩"
+      "evidence": "独立状态机查资源下限、精确数量和操作上限；非原版成绩",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-shelf",
@@ -1429,7 +1855,10 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "v3-xr-shelf",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-side",
@@ -1439,7 +1868,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-xr-side",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-patrol",
@@ -1449,7 +1881,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-xr-patrol",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-bay",
@@ -1459,7 +1894,10 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "v3-xr-bay",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-reaim",
@@ -1469,7 +1907,10 @@
       "ability": "视觉空间",
       "track": "practice",
       "source": "v3-xr-reaim",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-steady",
@@ -1479,7 +1920,10 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "v3-xr-steady",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-rise",
@@ -1489,7 +1933,10 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "v3-xr-rise",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-brake",
@@ -1499,7 +1946,10 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "v3-xr-brake",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-cross",
@@ -1509,7 +1959,10 @@
       "ability": "动作控制",
       "track": "practice",
       "source": "v3-xr-cross",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "v3-xr-inhibit",
@@ -1519,7 +1972,10 @@
       "ability": "响应速度",
       "track": "practice",
       "source": "v3-xr-inhibit",
-      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关"
+      "evidence": "原游戏内局部操作达标，按步骤和反馈判定；非全局通关",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_coins",
@@ -1529,7 +1985,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/coins.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。"
+      "evidence": "本局 map-easy/coins.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_fence",
@@ -1539,7 +1998,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/fence.sol 回放内通关事件与终态一致，至少 20 枚，限时 45 秒。"
+      "evidence": "本局 map-easy/fence.sol 回放内通关事件与终态一致，至少 20 枚，限时 45 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_groundbreak",
@@ -1549,7 +2011,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/groundbreak.sol 回放内通关事件与终态一致，至少 20 枚，限时 120 秒。"
+      "evidence": "本局 map-easy/groundbreak.sol 回放内通关事件与终态一致，至少 20 枚，限时 120 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_goals",
@@ -1559,7 +2024,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/goals.sol 回放内通关事件与终态一致，至少 10 枚，限时 45 秒。"
+      "evidence": "本局 map-easy/goals.sol 回放内通关事件与终态一致，至少 10 枚，限时 45 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_goslow",
@@ -1569,7 +2037,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/goslow.sol 回放内通关事件与终态一致，至少 20 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/goslow.sol 回放内通关事件与终态一致，至少 20 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_slightcurve",
@@ -1579,7 +2050,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/slightcurve.sol 回放内通关事件与终态一致，至少 40 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/slightcurve.sol 回放内通关事件与终态一致，至少 40 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_slalom",
@@ -1589,7 +2063,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/slalom.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。"
+      "evidence": "本局 map-easy/slalom.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_lollipop",
@@ -1599,7 +2076,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/lollipop.sol 回放内通关事件与终态一致，至少 50 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/lollipop.sol 回放内通关事件与终态一致，至少 50 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_bumper",
@@ -1609,7 +2089,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/bumper.sol 回放内通关事件与终态一致，至少 30 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/bumper.sol 回放内通关事件与终态一致，至少 30 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_hole",
@@ -1619,7 +2102,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/hole.sol 回放内通关事件与终态一致，至少 20 枚，限时 45 秒。"
+      "evidence": "本局 map-easy/hole.sol 回放内通关事件与终态一致，至少 20 枚，限时 45 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_speedbumps",
@@ -1629,7 +2115,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/speedbumps.sol 回放内通关事件与终态一致，至少 40 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/speedbumps.sol 回放内通关事件与终态一致，至少 40 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_roundlaby",
@@ -1639,7 +2128,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/roundlaby.sol 回放内通关事件与终态一致，至少 50 枚，限时 180 秒。"
+      "evidence": "本局 map-easy/roundlaby.sol 回放内通关事件与终态一致，至少 50 枚，限时 180 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_thwomp2",
@@ -1649,7 +2141,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/thwomp2.sol 回放内通关事件与终态一致，至少 50 枚，限时 180 秒。"
+      "evidence": "本局 map-easy/thwomp2.sol 回放内通关事件与终态一致，至少 50 枚，限时 180 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_easyhalfpipe",
@@ -1659,7 +2154,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/easyhalfpipe.sol 回放内通关事件与终态一致，至少 50 枚，限时 120 秒。"
+      "evidence": "本局 map-easy/easyhalfpipe.sol 回放内通关事件与终态一致，至少 50 枚，限时 120 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_roundcoins",
@@ -1669,7 +2167,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/roundcoins.sol 回放内通关事件与终态一致，至少 60 枚，限时 120 秒。"
+      "evidence": "本局 map-easy/roundcoins.sol 回放内通关事件与终态一致，至少 60 枚，限时 120 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_corners",
@@ -1679,7 +2180,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/corners.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。"
+      "evidence": "本局 map-easy/corners.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_greed",
@@ -1689,7 +2193,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/greed.sol 回放内通关事件与终态一致，至少 24 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/greed.sol 回放内通关事件与终态一致，至少 24 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_wakka",
@@ -1699,7 +2206,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/wakka.sol 回放内通关事件与终态一致，至少 80 枚，限时 120 秒。"
+      "evidence": "本局 map-easy/wakka.sol 回放内通关事件与终态一致，至少 80 枚，限时 120 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_maze",
@@ -1709,7 +2219,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/maze.sol 回放内通关事件与终态一致，至少 10 枚，限时 90 秒。"
+      "evidence": "本局 map-easy/maze.sol 回放内通关事件与终态一致，至少 10 枚，限时 90 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_curved",
@@ -1719,7 +2232,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/curved.sol 回放内通关事件与终态一致，至少 20 枚，限时 60 秒。"
+      "evidence": "本局 map-easy/curved.sol 回放内通关事件与终态一致，至少 20 枚，限时 60 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_mover",
@@ -1729,7 +2245,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/mover.sol 回放内通关事件与终态一致，至少 12 枚，限时 60 秒。"
+      "evidence": "本局 map-easy/mover.sol 回放内通关事件与终态一致，至少 12 枚，限时 60 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_bumps",
@@ -1739,7 +2258,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/bumps.sol 回放内通关事件与终态一致，至少 30 枚，限时 120 秒。"
+      "evidence": "本局 map-easy/bumps.sol 回放内通关事件与终态一致，至少 30 枚，限时 120 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "neverball_v4_mazebump",
@@ -1749,7 +2271,10 @@
       "ability": "动作控制",
       "track": "maps",
       "source": null,
-      "evidence": "本局 map-easy/mazebump.sol 回放内通关事件与终态一致，至少 60 枚，限时 300 秒。"
+      "evidence": "本局 map-easy/mazebump.sol 回放内通关事件与终态一致，至少 60 枚，限时 300 秒。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wordle-v4-01",
@@ -1759,7 +2284,10 @@
       "ability": "语言与情境",
       "track": "board",
       "source": null,
-      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。"
+      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wordle-v4-02",
@@ -1769,7 +2297,10 @@
       "ability": "语言与情境",
       "track": "board",
       "source": null,
-      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。"
+      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wordle-v4-03",
@@ -1779,7 +2310,10 @@
       "ability": "语言与情境",
       "track": "board",
       "source": null,
-      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。"
+      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     },
     {
       "id": "wordle-v4-04",
@@ -1789,7 +2323,10 @@
       "ability": "语言与情境",
       "track": "board",
       "source": null,
-      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。"
+      "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+      "legacy_domain": null,
+      "legacy_ability": null,
+      "exclusion": null
     }
   ],
   "budget": {
@@ -1818,6 +2355,6 @@
     "practice": 86,
     "hold": 6
   },
-  "sha256": "6f3db98ee0e9b2cd3ba89a310ed5428bc9d4ed7792b850424ceae693666c9c55",
-  "code": "17834c16a925f960f601abafc46edb5856f1350a"
+  "sha256": "14a877e6e0e1922d76d59a798cc89b3e3c40931b4274225a807c929663e097a0",
+  "code": "415a8ec9c7f58bc896dfdcccc2151e5e3c80f14f"
 }

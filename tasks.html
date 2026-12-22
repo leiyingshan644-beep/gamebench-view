@@ -46,9 +46,9 @@ nav .actions,.actions{gap:10px;font-size:13px}section{padding:12px}.tabs,.filter
 </style>
 <header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="monitor.html">实验结果</a><a href="coverage.html">任务覆盖</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="monitor.html?run=webxr-amp1">WebXR 轨迹 ↗</a></div></nav></header>
 <main><h1>18 个领域的扩展任务总表</h1>
-<p>36 款游戏、121 个游戏关卡、31 项仿真，共 152 项。13 个领域有游戏关卡，另 5 个领域由仿真覆盖。展开每行可查看任务 ID、试玩和已部署游戏的接入进度。</p>
+<p>36 款游戏、121 个游戏关卡、31 项仿真，共 152 项。这里按历史标签整理。非视觉感知 7 项仅供查阅，嗅觉未测。<a href="monitor.html?axis=18#perception">查看计分资格</a>。展开每行可查看任务 ID、试玩和已部署游戏的接入进度。</p>
 <p style="margin-top:8px">已纳入目录和已完成模型评测分别统计。<a href="vr.html">VR 关卡与设计</a>　<a href="levels.html">原版进阶试玩</a>　<a href="v3.html">V3 新增 53 项</a>　<a href="monitor.html">按能力查看原成绩</a></p><div class="stats">
-<button data-tab="tasks"><b id="total"></b>项目录任务<small>18 / 18 个领域含任务</small></button>
+<button data-tab="tasks"><b id="total"></b>项目录任务<small>按 18 个历史标签归档</small></button>
 <button data-tab="games"><b id="games"></b>款游戏<small>共 121 关 · 含独立试验</small></button>
 <button data-tab="sim"><b id="sims"></b>项仿真<small>14 项交互 + 2 项 WebXR + 15 项策略练习</small></button>
 <button data-tab="queue"><b id="pending"></b>条待接入<small>22 条记录中已接入 2 条</small></button>
@@ -74,7 +74,8 @@ const $=k=>document.getElementById(k),esc=t=>String(t).replaceAll('&','&amp;').r
 const game=t=>!['xr','chc','v3sim'].includes(t.group),proxy=t=>['Go','Gps'].includes(t.domain);
 const uniq=a=>[...new Set(a)],label=d=>d+' '+domains[d].name,txt=(id,v)=>$(id).textContent=v;
 const pill=(s,cls='')=>'<span class="pill '+cls+'">'+esc(s)+'</span>',small=s=>'<small>'+esc(s)+'</small>';
-const tag=d=>'<b class="d">'+d+'</b><b>'+domains[d].name+'</b>';
+const reason={Go:'嗅觉未测 · 合成向量',Ga:'音高比较 · 专项分析',Gk:'计划或模拟姿态 · 不计能力分',Gh:'振动调试 · 不计能力分'};
+const tag=d=>'<b class="d">'+d+'</b><b>'+domains[d].name+'</b>'+(reason[d]?small(reason[d]):'');
 const cell=(s,n)=>'<div class="stack" '+(n?'data-name="'+n+'"':'')+'>'+s+'</div>';
 const link=t=>t.group.startsWith('v3')?'<a href="v3.html#'+t.id+'">'+(t.group==='v3xr'?'查看操作题':'立即试玩')+'</a>':t.group==='practice'?'<a href="levels.html#'+t.id+'">立即试玩</a>':t.group==='xr'?'<a href="monitor.html?run=webxr-amp1&task='+t.id+'">查看传感观测</a>':t.group==='xrgame'?'<a href="monitor.html?run=webxr-checks&task='+t.id+'">逐步看双眼观测</a>　<a href="vr.html#'+t.gid+'">验收与设计</a>':t.group==='challenge'?'<a href="challenge.html">查看挑战</a>':game(t)?'':'<a href="'+(t.group==='xr'?'games.html':'practice.html')+'#'+t.domain.toLowerCase()+'">'+(t.group==='xr'?'复核轨迹':'立即试玩')+' ↗</a>';
 const record=(cells,body,cls='')=>'<details class="rec"><summary class="grid '+cls+'">'+cells+'<span class="arrow" aria-hidden="true"></span></summary><div class="body">'+body+'</div></details>';
@@ -94,10 +95,10 @@ function queueBody(r){
 }
 function domainCard(d){
  const rs=tasks.filter(t=>t.domain===d),gs=rs.filter(game),sim=rs.filter(t=>!game(t)),more=queue.filter(q=>q.domain===d);
- const desc=gs.length?esc(uniq(gs.map(r=>r.game)).join('、'))+small(gs.length+' 关'):'<span class="mute">由仿真补齐</span>';
+ const desc=reason[d]&&!gs.length?'<span class="mute">无正式游戏题</span>':gs.length?esc(uniq(gs.map(r=>r.game)).join('、'))+small(gs.length+' 关'):'<span class="mute">由仿真补齐</span>';
  const simtxt=sim.length?sim.map(t=>'<b class="purple">'+esc(t.title)+'</b>'+small(t.stage)).join(' '):'<span class="mute">沿用原关卡</span>';
  const plan=more.length?more.map(t=>esc(t.name)+small(t.priority+' · '+t.state)).join(' '):'<span class="mute">'+esc(domains[d].action)+'</span>';
- return record(cell(tag(d))+cell(pill(rs.length+' 项'))+cell(desc,'游戏关卡')+cell(simtxt,'仿真任务')+cell(plan,'后续接入'),'<div class="note"><b>下一步</b>　'+esc(domains[d].action)+'</div>'+sim.concat(gs).map(taskBody).join('')+more.map(queueBody).join(''))
+ return record(cell(tag(d))+cell(pill(reason[d]?'0 项合格':rs.length+' 项')+(reason[d]?small(rs.length+' 项历史映射'):''))+cell(desc,'游戏关卡')+cell(simtxt,'仿真任务')+cell(plan,'后续接入'),'<div class="note"><b>下一步</b>　'+esc(domains[d].action)+'</div>'+sim.concat(gs).map(taskBody).join('')+more.map(queueBody).join(''))
 }
 function render(){
  const query=$('q').value.trim().toLowerCase(),domain=$('domain').value,type=$('type').value;
@@ -109,7 +110,7 @@ function render(){
  const ds=uniq(ts.concat(qs).map(t=>t.domain)),over=tab==='domains',plan=tab==='queue';
  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===tab));
  $('head').className='grid head'+(over?'':' item');
- $('head').innerHTML=(over?['主领域','已纳入','游戏关卡','仿真任务','接入计划与进度']:plan?['领域 / 批次','游戏或工具','拟接关卡','接入状态']:['领域','游戏或仿真','关卡','验收阶段']).map(v=>'<span>'+v+'</span>').join('');
+ $('head').innerHTML=(over?['主领域','目录条目','游戏关卡','仿真任务','接入计划与进度']:plan?['领域 / 批次','游戏或工具','拟接关卡','接入状态']:['领域','游戏或仿真','关卡','验收阶段']).map(v=>'<span>'+v+'</span>').join('');
  txt('count',over?ds.length+' 个领域 · '+tasks.filter(t=>ds.includes(t.domain)).length+' 项任务':plan?qs.length+' 条接入记录':ts.length+' 项任务');
  txt('help',over?'展开查看任务和待接入来源。未接入项不计入任务数。':plan?'按批次排列。展开可查验收条件、反例、已有证据和卡点。':'每行一个独立任务 ID，展开查看来源与目标。');
  const result=over?Object.keys(domains).filter(d=>ds.includes(d)).map(domainCard):plan?qs.map(r=>record(cell(tag(r.domain)+small(r.priority))+cell(esc(r.name)+small(r.type))+cell(esc(r.target),'关卡')+cell(pill(r.state,r.task_id?'':'pending')+small(r.stage),'状态'),queueBody(r),'item')):

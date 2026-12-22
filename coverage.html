@@ -46,6 +46,7 @@ td,#versions td,#versions td:first-child,#versions td:last-child{padding:0 6px;w
 <select id="result" aria-label="模型运行状态"><option value="">全部运行状态</option><option value="ran">有模型记录</option><option value="delta">AMP1 增量</option><option value="paired">对照已跑</option><option value="both">双方均有效</option><option value="invalid">至少一路异常</option><option value="debug">仅模型调试</option><option value="pending">未见模型记录</option></select>
 <button id="clear">清空筛选</button><button id="csv" class="download">导出 CSV ↓</button>
 </div>
+<p>能力栏沿用历史标签。非视觉感知 7 项仅供查阅，嗅觉未测。<a href="monitor.html?axis=18#perception">查看计分说明</a></p>
 <div class="line"><h2 id="count" aria-live="polite"></h2><small id="coverage-note"></small></div>
 <div class="scroll" id="grid"><table><thead><tr><th>游戏与任务</th><th>题目来源</th><th>能力维度</th><th>模型记录</th><th>AMP1 v4</th><th>对照 · Freefall</th><th>查看记录</th></tr></thead><tbody id="tasks"></tbody></table>
 <p id="none" hidden>没有匹配的任务。请调整筛选条件。</p></div>
@@ -93,7 +94,7 @@ function draw(){
    .sort((x,y)=>Number(base(x))-Number(base(y)));
  $('count').textContent=visible.length+' / '+all.length+' 题';
  $('none').hidden=!!visible.length;
- $('tasks').innerHTML=visible.map(t=>'<tr><td><strong>'+esc(t.game===t.title?t.game:t.game+' · '+t.title)+'</strong><small>'+esc(t.id)+'</small></td><td><span class="tag '+(base(t)?'sub':'blue')+'">'+(base(t)?'基线':'新增')+'</span></td><td>'+esc(t.ability)+'<small>'+esc(t.domain)+'</small></td><td><span class="'+(t.status==='pending'?'gold':t.status==='debug'?'blue':'mint')+'">'+states[t.status]+'</span><small>'+esc(t.stage)+'</small></td><td>'+(t.delta?esc(t.delta.result)+'<small>增量 · '+t.delta.attempts+' 次尝试</small>':lane(t.runs.amp1))+'</td><td>'+lane(t.runs.freefall)+'</td><td>'+links(t)+'</td></tr>').join('');
+ $('tasks').innerHTML=visible.map(t=>'<tr><td><strong>'+esc(t.game===t.title?t.game:t.game+' · '+t.title)+'</strong><small>'+esc(t.id)+'</small></td><td><span class="tag '+(base(t)?'sub':'blue')+'">'+(base(t)?'基线':'新增')+'</span></td><td>'+esc(t.ability)+'<small>'+esc(t.domain)+(t.domain==='Go'?' · 嗅觉未测':t.ability==='非视觉感知'?' · 不计感知分':'')+'</small></td><td><span class="'+(t.status==='pending'?'gold':t.status==='debug'?'blue':'mint')+'">'+states[t.status]+'</span><small>'+esc(t.stage)+'</small></td><td>'+(t.delta?esc(t.delta.result)+'<small>增量 · '+t.delta.attempts+' 次尝试</small>':lane(t.runs.amp1))+'</td><td>'+lane(t.runs.freefall)+'</td><td>'+links(t)+'</td></tr>').join('');
  $('grid').scrollTop=0;
  [...$('counts').children].forEach((b,i)=>b.setAttribute('aria-pressed',s===cards[i][1]&&r===cards[i][2]));
  const params=new URLSearchParams();
@@ -101,7 +102,7 @@ function draw(){
  if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));
 }
 function exportCSV(){
- const rows=[['游戏','题目','任务 ID','来源','八维能力','CHC','模型记录','验收阶段','AMP1 v4','尝试数','Freefall','尝试数','历史档案','观测档案','目录','对照套件','对照实验 ID','对照运行提交']];
+ const rows=[['游戏','题目','任务 ID','来源','历史八维标签','历史 CHC','模型记录','验收阶段','AMP1 v4','尝试数','Freefall','尝试数','历史档案','观测档案','目录','对照套件','对照实验 ID','对照运行提交']];
  const code=data.versions.find(v=>v.id===data.pair).code;
  for(const t of visible)rows.push([t.game,t.title,t.id,base(t)?'基线':'新增',t.ability,t.domain,states[t.status],t.stage,...['amp1','freefall'].flatMap(k=>k==='amp1'&&t.delta?[t.delta.result,t.delta.attempts]:[fmt(t.runs[k]),t.runs[k]?.attempts??'']),t.history.join(' '),t.observation,data.catalog,...(base(t)?[data.suite,data.pair,code]:['','',''])]);
  const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n');

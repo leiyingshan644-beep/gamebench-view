@@ -1,4 +1,5 @@
 """Run after refreshing coverage and both replays. Rebuild the offline score index."""
+from html import escape
 import json
 import re
 from pathlib import Path
@@ -74,14 +75,65 @@ def build():
                 or (version['model'], version['harness']) != (base['model'], base['harness'])):
             raise ValueError(f'Unexpected configuration for {batch}')
         groups.append(dict(id=batch, name=name))
-    return dict(groups=groups, items=items)
+    # Keep raw historical outcomes and labels. Apply the reviewed evidence
+    # policy separately, so an excluded result can still be replayed.
+    policy = json.loads((ROOT / 'native-v4.json').read_text())
+    exclusions = {r['id']: r for r in policy['tasks'] if r.get('exclusion')}
+    primary = data['classification']['primary']
+    sensory = {k for k, v in primary.items() if v in ('Ga', 'Gh', 'Gk', 'Go')}
+    if set(exclusions) != sensory or any(
+            r['legacy_domain'] != primary[k] or r['domain'] or r['ability']
+            for k, r in exclusions.items()):
+        raise ValueError('Review nonvisual evidence before publishing new scores')
+    return dict(groups=groups, items=items, policy=policy['version'],
+                exclusions={k: r['exclusion'] for k, r in exclusions.items()})
+
+
+def vr_summary(items):
+    def summarize(title, rows):
+        valid = [t for t in rows if t['status'] in ('success','failure')]
+        passed = sum(t['status']=='success' for t in valid)
+        missing = len(rows)-len(valid)
+        caption = f"未通过 {len(valid)-passed} 项"
+        if missing:
+            caption += f" · 无有效结果 {missing} 项"
+        return (f'<div>{title}<strong>{passed} / {len(valid)} 通过</strong>'
+                f'<small>{caption}</small></div>')
+
+    items = {t['task_id']:t for t in items}
+    original = [items['xr-'+g+'-pilot-v1'] for g in ('wanxiang','escape','wordloom','ape')]
+    quest = items['xr-questbox-pilot-v1']
+    drills = [t for k,t in items.items() if k.startswith('v3-xr-')]
+    plans = [items[k] for k in ('two-hands-easy-locks-v1','locks-far','locks-high')]
+    outcome = {v:k for k,v in STATUS.items()}
+    cards, links = [], []
+    for title, rows in [('WebXR 原生通关', original), ('V3 局部操作', drills),
+                        ('Two Hands 操作计划', plans), ('QuestBox 命中目标', [quest])]:
+        if rows != [quest]:
+            cards.append(summarize(title,rows))
+        for t in rows:
+            href = t['replay']+'?task='+t['task_id']
+            links.append(f'<li>{title} · <a href="{escape(href)}">{escape(t["game_id"])} · '
+                         f'{escape(t["title"])}</a>　{outcome[t["status"]]} · {t["attempts"]} 试</li>')
+    return ('<div class="outcomes">'+''.join(cards)+'</div>'
+            '<p>万象归形的早期尝试遇到 XR 接口异常。另列 QuestBox 有氧训练，'
+            f'目标为命中三次，结果为{outcome[quest["status"]]}。</p>'
+            '<details><summary><b>逐题结果与模型回放</b></summary><ul>'+''.join(links)+'</ul></details>')
 
 
 if __name__ == '__main__':
-    payload = json.dumps(build(), ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+    result = build()
+    payload = json.dumps(result, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     text = MONITOR.read_text(encoding='utf8')
     output, count = re.subn(r'(<script type="application/json" id="current-scores">)[^<]*(</script>)',
                             lambda m: m[1] + payload + m[2], text)
     if count != 1:
         raise ValueError('Expected one current score index')
+    page = ROOT/'vr.html'
+    vr, count = re.subn('<!--vr-start-->.*?<!--vr-end-->',
+                       lambda _: '<!--vr-start-->'+vr_summary(result['items'])+'<!--vr-end-->',
+                       page.read_text(),flags=re.S)
+    if count!=1:
+        raise ValueError('Missing VR result panel')
     MONITOR.write_text(output, encoding='utf8')
+    page.write_text(vr)
