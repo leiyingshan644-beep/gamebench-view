@@ -69,14 +69,14 @@ nav{gap:clamp(11px,1.7vw,24px);flex-wrap:wrap;padding-block:12px}body{font-size:
 <header><nav class="site-nav" aria-label="主导航">
 <a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
 <a href="games.html" aria-current="page">游戏库</a>
-<a href="evaluation.html">任务与判分</a>
+<a href="design.html">任务与判分</a>
 <a href="monitor.html">实验结果</a>
 <a href="paper.html">论文全文</a>
 </nav></header>
 <main>
 <div class="line intro"><h1>游戏库与试玩</h1><div class="jump"><a href="#gallery">游戏图鉴 ↓</a><a href="#charts">任务分布 ↓</a></div></div>
 <div id="metrics" class="metrics"></div>
-<section id="demos"><div class="line"><h2>实机试玩</h2><a href="evaluation.html">查看全部任务 →</a></div>
+<section id="demos"><div class="line"><h2>实机试玩</h2></div>
 <div class="split">
 <figure class="panel"><div class="stage" id="stage"></div><figcaption class="caption"><div aria-live="polite"><h3 id="title"></h3><span id="desc"></span></div><div class="switch" id="steps"><button aria-label="上一步" id="previous">‹</button><span id="position"></span><button aria-label="下一步" id="next">›</button></div></figcaption></figure>
 <div class="panel playlist" id="playlist" aria-label="选择试玩内容"></div>
@@ -102,7 +102,6 @@ addEventListener("hashchange",openLegacyXR);
 <div class="foot"><span id="count" role="status"></span><div class="switch"><button id="prevPage">上一页</button><span id="page"></span><button id="nextPage">下一页</button></div></div></div></section>
 <section id="charts"><div class="line"><h2>任务分布</h2><div id="chartTabs" class="tabs" aria-label="选择分布图"></div></div><div class="panel"><div id="panels" class="charts"></div><div class="foot"><span id="chartNote"></span><a target="_blank" rel="noopener" id="original">查看原图 ↗</a></div></div></section>
 <section id="gallery"><div class="line"><h2>游戏图鉴</h2><input type="search" id="find-game" placeholder="搜索游戏、任务或能力" aria-label="搜索图鉴"><div class="tabs" id="gTabs" aria-label="图鉴范围"></div></div>
-<p><a href="design.html#directory">按 Level、Match、Mission、Skill 查任务 ↗</a>　卡片标注游戏主类型，点开可看每题的结构。</p>
 <p id="galleryStatus" role="status"></p><div class="cards" id="cards"></div></section>
 </main>
 <footer class="line"><span>GameBench</span><a href="#demos">返回试玩 ↑</a></footer>
@@ -231,19 +230,17 @@ function levelList(block,g){
  block.append(el("b",g.category+" · "+g.total+" 关"));
  const spec=designs.get(g.gid);
  if(spec){
-  const route=el("a",spec.primary+" · "+window.taskDesign.types[spec.primary]+"　查看任务设计 ↗");
-  route.href="design.html?example="+spec.primary+"&source="+encodeURIComponent("游戏")+"&query="+encodeURIComponent(spec.name)+"#directory";
-  block.append(route,el("p","开发方向 · "+spec.plan));
+  const route=el("a","查看任务结构 ↗");
+  route.href="design.html?example="+spec.primary+"&game="+encodeURIComponent(spec.name);
+  block.append(route);
  }
  for(const level of g.levels){
   const row=el("div",undefined,"catalogLevel");
   row.append(el("b",(structures.get(level.source||level.id)?structures.get(level.source||level.id)+" · ":"")+level.title),el("small",level.ability),el("p",level.goal));
   function jump(text,href){const a=el("a",text);a.href=href;row.append(a)}
-  jump("任务与判分","evaluation.html?task="+encodeURIComponent(level.id));
+  jump("判分","evaluation.html?task="+encodeURIComponent(level.id));
   if(level.source)jump("实验记录","monitor.html?task="+encodeURIComponent(level.source));
-  if(level.group.startsWith("v3"))jump("关卡详情","v3.html#"+level.id);
   if(level.group==="practice")jump("在线试玩","levels.html#"+level.id);
-  if(level.group==="challenge")jump("查看挑战","challenge.html");
   if(level.group==="xrgame")jump("双眼观测","monitor.html?run=webxr-checks&task="+encodeURIComponent(level.id));
   row.append(el("small",level.id));
   block.append(row);

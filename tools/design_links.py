@@ -7,12 +7,7 @@ LINK = '<a href="design.html">任务设计</a>'
 ASSET = '<script src="task-design.js"></script>'
 
 def update(name, s):
-    if 'class="site-nav"' in s:
-        if name == 'evaluation' and LINK not in s:
-            s=s.replace('<h1>任务与判分</h1>', '<h1>任务与判分</h1>'+LINK)
-        elif name=='monitor' and LINK not in s:
-            s=s.replace('<div class="views">','<div class="views">'+LINK)
-    elif LINK not in s:
+    if 'class="site-nav"' not in s and LINK not in s:
         marker='<b>判分与难度</b>' if name=='evaluation' else '<a href="evaluation.html">'
         assert marker in s, name
         s=s.replace(marker,LINK+marker,1)
@@ -29,7 +24,7 @@ if(taxonomy){
         s=s.replace('&&modes[mode](r)',"&&modes[mode](r)&&(!$('kind').value||taxonomy.tasks[r.id]?.kind===$('kind').value)")
         s=s.replace("add(title,'small',r.id);","""add(title,'small',r.id);
   const kind=taxonomy?.tasks[r.id]?.kind;
-  if(kind)link(title,kind+' · '+taxonomy.types[kind]+' ↗','design.html?example='+kind+'&query='+encodeURIComponent(r.id)+'#directory');""")
+  if(kind)link(title,kind+' · '+taxonomy.types[kind]+' ↗','design.html?task='+encodeURIComponent(r.id));""")
         s=s.replace("['family','track','design']", "['kind','family','track','design']").replace("['q','family','track','design']", "['q','kind','family','track','design']")
         assert 'taxonomy.tasks[r.id]' in s and 'id="kind"' in s
     if name in ('index','games') and ASSET not in s:
@@ -39,14 +34,13 @@ const structures=new Map(Object.entries(window.taskDesign?.tasks||{}).map(([id,t
 const byRecord=new Map""")
         s=s.replace(' for(const level of g.levels){',""" const spec=designs.get(g.gid);
  if(spec){
-  const route=el("a",spec.primary+" · "+window.taskDesign.types[spec.primary]+"　查看任务设计 ↗");
-  route.href="design.html?example="+spec.primary+"&source="+encodeURIComponent("游戏")+"&query="+encodeURIComponent(spec.name)+"#directory";
-  block.append(route,el("p","开发方向 · "+spec.plan));
+  const route=el("a","查看任务结构 ↗");
+  route.href="design.html?example="+spec.primary+"&game="+encodeURIComponent(spec.name);
+  block.append(route);
  }
  for(const level of g.levels){""")
         s=s.replace('row.append(el("b",level.title)', 'row.append(el("b",(structures.get(level.source||level.id)?structures.get(level.source||level.id)+" · ":"")+level.title)')
         s=s.replace('const heading=el("small",g.category+', 'const heading=el("small",(designs.has(g.gid)?designs.get(g.gid).primary+" · ":"")+g.category+')
-        s=s.replace('<p id="galleryStatus"', '<p><a href="design.html#directory">按 Level、Match、Mission、Skill 查任务 ↗</a>　卡片标注游戏主类型，点开可看每题的结构。</p>\n<p id="galleryStatus"')
         assert 'const designs=' in s and 'spec.primary' in s
     return s
 

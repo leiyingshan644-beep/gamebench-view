@@ -1,138 +1,241 @@
 'use strict';
-const {types, games, tasks, dimensions, examples} = window.taskDesign;
-const $ = id => document.getElementById(id);
-const entries = Object.entries(tasks);
-const params = new URLSearchParams(location.search);
-const add = (parent, tag, text, cls='') => {
-  const item = document.createElement(tag);
-  item.textContent = text;
-  item.className = cls;
-  parent.append(item);
+const $=id=>document.getElementById(id);
+const params=new URLSearchParams(location.search);
+function add(container,tag,text,cls=''){
+  const item=document.createElement(tag);
+  item.className=cls;
+  item.textContent=text;
+  container.append(item);
   return item;
-};
-const icons = {
-  Level: [[6,22],[29,15],[54,6]],
-  Match: [[6,14],[30,14],[54,14]],
-  Mission: [[6,14],[30,5],[30,23],[54,5],[54,23]],
-  Skill: [[6,14],[30,14],[54,14]]
-};
-const lines = {Level:'M6 22H18V15H42V6H54',Match:'M6 14H54',Mission:'M6 14H18V5H54M18 14V23H54',Skill:''};
-const completed = new Set();
-for (const [k,label] of Object.entries(types)) {
-  const button = add($('types'),'button','',k);
-  button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 60 28"><path fill="none" d="'+lines[k]+'"/>'+
-    icons[k].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3.7"/>').join('')+'</svg>';
-  add(button,'b',k+' · '+label);
-  add(button,'span',examples[k].label);
-  const n = Object.values(games).filter(g=>g.gid && g.primary===k).length;
-  add(button,'small','主类 '+n+' 款 · '+entries.filter(([,t])=>t.kind===k).length+' 题');
-  button.onclick = () => demo(k);
-  for (const id of ['primary','kind']) $(id).add(new Option(k+' · '+label,k));
 }
-for (const d of [...dimensions,'不计能力分']) $('ability').add(new Option(d,d));
+function link(container,text,href){
+  const a=add(container,'a',text);
+  a.href=href;
+  return a;
+}
+function download(a,obj,name){
+  if(a.href.startsWith('blob:'))URL.revokeObjectURL(a.href);
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));
+  a.download=name+'.json';
+}
+function start(data){
+  const classes=data.classes;
+  const names={Level:'关卡',Match:'对局',Mission:'任务链',Skill:'专项技能'};
+  const points={Level:[[6,22],[29,15],[54,6]],Match:[[6,14],[30,14],[54,14]],
+    Mission:[[6,14],[30,5],[30,23],[54,5],[54,23]],Skill:[[6,14],[30,14],[54,14]]};
+  const lines={Level:'M6 22H18V15H42V6H54',Match:'M6 14H54',Mission:'M6 14H18V5H54M18 14V23H54',Skill:''};
+  const games=Object.values(classes).flatMap(c=>c.games);
+  const total=g=>Object.keys(g.nodes).length;
+  const groups=Object.keys(classes);
+  let selected,task,proposal=false;
+  const completed=new Set();
+  const buttons={};
 
-function demo(k) {
-  const e = examples[k], tree = k==='Mission';
-  for (const button of $('types').children)
-    button.setAttribute('aria-pressed',button.className===k);
-  $('demo').className=k;
-  $('heading').textContent=e.game+' · '+e.label;
-  $('intro').textContent=e.intro;
-  $('rule').textContent=e.rule;
-  $('reset').hidden=!tree;
-  $('reset').onclick=()=>{completed.clear();demo(k)};
-  $('state').textContent=tree?'解锁模拟 · 已通过 '+completed.size+' / '+e.nodes.length:'目录实例';
-  $('see').onclick=()=>{clear();$('query').value=e.game;$('source').value='游戏';list()};
-  const path=$('path');
-  path.className='path '+(tree?'tree':k==='Skill'?'':'series');
-  path.replaceChildren();
-  for (const n of e.nodes) {
-    const done=completed.has(n.key), locked=n.parent && !completed.has(n.parent);
-    const node=add(path,'div','','node'+(done?' done':locked?' locked':''));
-    const top=add(node,'div','','line');
-    add(top,'b',n.key+' · '+n.ability,'mark');
-    add(top,'small',n.state);
-    add(node,'h3',n.title);
-    add(node,'p',n.test);
-    const links=add(node,'div','','links');
-    if(n.id) add(links,'a','查看判据 ↗').href='evaluation.html?task='+encodeURIComponent(n.id);
-    if(tree){
-      const b=add(links,'button',done?'✓ 已通过':locked?'需先通过 '+n.parent:'模拟通过');
+  for(const k of groups){
+    const c=classes[k],b=buttons[k]=add($('types'),'button','',k);
+    b.innerHTML='<svg aria-hidden="true" viewBox="0 0 60 28"><path fill="none" d="'+lines[k]+'"/>'+
+      points[k].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3.7"/>').join('')+'</svg>';
+    add(b,'b',k+' · '+names[k]);
+    const n=c.games.filter(g=>g.source==='游戏').length;
+    add(b,'small',n+' 款游戏'+(c.games.length>n?' + '+(c.games.length-n)+' 仿真':'')+' · '+c.games.reduce((s,g)=>s+total(g),0)+' 题');
+    b.onclick=()=>{ $('search').value=''; choose(c.games.find(g=>g.game===c.default)) };
+  }
+  function sync(){
+    const p=new URLSearchParams({example:selected.kind,game:selected.game});
+    if(proposal)p.set('view','demo');
+    else p.set('task',task);
+    history.replaceState(null,'','?'+p);
+  }
+  function list(){
+    const q=$('search').value.trim().toLowerCase();
+    const items=$('items'),mobile=$('mobile');
+    items.replaceChildren();mobile.replaceChildren();
+    const matches=[];
+    for(const g of q?games:classes[selected.kind].games){
+      const id=Object.keys(g.nodes).find(i=>[i,g.nodes[i].title].join(' ').toLowerCase().includes(q));
+      if(!q||g.game.toLowerCase().includes(q)||id)matches.push({g,id:q?id:null});
+    }
+    const labels=new Set(matches.map(({g})=>q?g.kind:g.source));
+    for(const label of labels){
+      const section=matches.filter(({g})=>(q?g.kind:g.source)===label);
+      add(items,'h3',label+' · '+section.length);
+      const opt=add(mobile,'optgroup','');
+      opt.label=label;
+      for(const {g,id} of section){
+        const b=add(items,'button',g.game);
+        add(b,'small',total(g));
+        b.setAttribute('aria-pressed',selected===g);
+        b.onclick=()=>choose(g,id);
+        opt.append(new Option(g.game+' · '+total(g),games.indexOf(g),false,selected===g));
+      }
+    }
+    mobile.disabled=!matches.length;
+    mobile.onchange=()=>{
+      const choice=matches.find(({g})=>g===games[Number(mobile.value)]);
+      choose(choice.g,choice.id);
+    };
+    $('blank').hidden=Boolean(matches.length);
+    $('selected').hidden=!matches.length;
+    return matches;
+  }
+  function selectNode(id){
+    task=id;
+    const n=selected.nodes[id], inspect=$('inspect');
+    for(const b of $('graph').querySelectorAll('[data-task]'))
+      b.setAttribute('aria-pressed',b.dataset.task===id);
+    inspect.replaceChildren();
+    const line=add(inspect,'div','','row');
+    add(line,'h3',n.title);
+    add(line,'small',n.ability+' · '+n.track);
+    add(inspect,'p',n.goal);
+    add(inspect,'p','判据 · '+n.evidence);
+    if(n.note)add(inspect,'p',n.note,'warn');
+    const links=add(inspect,'div','','links');
+    link(links,'查看判分与实验 ↗','evaluation.html?task='+encodeURIComponent(id));
+    add(links,'code',id);
+    sync();
+  }
+  function draw(){
+    const graph=$('graph');
+    graph.className=''; graph.replaceChildren();
+    for(const group of selected.groups){
+      const box=add(graph,'div','','group'+(group.ids.length>12?' dense':''));
+      const ordered=['sequence','tiers'].includes(group.mode);
+      const paths=group.mode==='paths';
+      add(box,'h3',group.label+' · '+group.ids.length+' 题');
+      const grid=add(box,'div','',paths?'paths':'grid');
+      group.ids.forEach((id,index)=>{
+        const n=selected.nodes[id];
+        const b=add(grid,'button','',paths?'path':'tile');
+        b.dataset.task=id;
+        b.title=n.title+' · '+n.ability;
+        if(paths){
+          add(b,'b',n.title);
+          n.steps.forEach((text,i)=>{
+            if(i)add(b,'i','→');
+            add(b,'span',text);
+          });
+        }else{
+          const num=String(index+1).padStart(2,'0');
+          if(ordered)add(b,'em',num);
+          add(b,'span',n.title.replace(/^Easy \d+ · /,''));
+          if(ordered&&index<group.ids.length-1)add(b,'span','→','next');
+        }
+        b.onclick=()=>{
+          selectNode(id);
+          if(innerWidth<=820 && $('inspect').getBoundingClientRect().top>innerHeight-90)
+            $('inspect').scrollIntoView({block:'center'});
+        };
+      });
+    }
+    selectNode(task);
+  }
+  function tree(){
+    const graph=$('graph');
+    graph.className='tree';graph.replaceChildren();
+    for(const n of selected.proposal.nodes){
+      const done=completed.has(n.key),locked=Boolean(n.parent&&!completed.has(n.parent));
+      const node=add(graph,'div','','branch'+(done?' done':locked?' locked':''));
+      add(node,'small',n.key+' · '+n.ability+' · '+n.state);
+      add(node,'h3',n.title);
+      add(node,'p',n.test);
+      const b=add(node,'button',done?'✓ 已通过':locked?'需先通过 '+n.parent:'模拟通过');
+      b.disabled=locked||done;
       b.dataset.key=n.key;
-      b.disabled=Boolean(done||locked);
       b.onclick=()=>{
-        if(n.parent&&!completed.has(n.parent)) return;
-        completed.add(n.key);
-        demo(k);
-        ($('path').querySelector('button:enabled')||$('reset')).focus({preventScroll:true});
+        if(n.parent&&!completed.has(n.parent))return;
+        completed.add(n.key); tree();
+        (graph.querySelector('button:enabled')||$('reset')).focus({preventScroll:true});
       };
     }
+    const inspect=$('inspect');
+    inspect.replaceChildren();
+    add(inspect,'b','模拟通过 '+completed.size+' / '+selected.proposal.nodes.length);
+    add(inspect,'p','两个分支从相同的父状态开始。已有两题独立运行，另外三题及跨题解锁均为提案，不写入实验。');
+    sync();
   }
-  const skills=$('skills');
-  skills.replaceChildren();
-  if(k==='Skill'){
-    add(skills,'p','按八维查看 Skill 题量 · 含未验收条目，数量不代表有效成绩。');
-    for(const d of [...dimensions,'不计能力分']){
-      const count=entries.filter(([,t])=>t.kind===k&&t.ability===d).length;
-      const link=add(skills,'a',d+' '+count);
-      link.href='#directory';
-      link.onclick=()=>{clear();$('kind').value=k;$('ability').value=d;list()};
+  function choose(g,id,showDemo=false){
+    const changed=selected!==g;
+    selected=g;
+    proposal=Boolean(g.proposal&&showDemo);
+    task=Object.hasOwn(g.nodes,id)?id:g.groups[0].ids[0];
+    if(changed)completed.clear();
+    const c=classes[g.kind];
+    document.querySelector('.workspace').className='workspace '+g.kind;
+    for(const k of groups)buttons[k].setAttribute('aria-pressed',k===g.kind);
+    list();
+    const active=$('items').querySelector('[aria-pressed=true]');
+    if(active){
+      const y=active.getBoundingClientRect().top-$('items').getBoundingClientRect().top;
+      if(y<0||y+active.offsetHeight>$('items').clientHeight)$('items').scrollTop+=y-60;
     }
-    add(skills,'p','优先补充规则变化后的单步推断，以及去掉视觉提示后的声音定位。两项均为设计建议。');
-  }
-  updateURL(k);
-}
-const filters=['query','source','primary','kind','ability'];
-function updateURL(k){
-  const url=new URL(location.href);
-  url.searchParams.set('example',k||$('demo').className);
-  for(const id of filters){
-    if($(id).value) url.searchParams.set(id,$(id).value);
-    else url.searchParams.delete(id);
-  }
-  history.replaceState(null,'',url);
-}
-function list(){
-  const query=$('query').value.toLowerCase().trim();
-  const matched=entries.filter(([id,t])=>{
-    const g=games[t.game];
-    return (!$('source').value||g.source===$('source').value) &&
-      (!$('primary').value||g.primary===$('primary').value) &&
-      (!$('kind').value||t.kind===$('kind').value) &&
-      (!$('ability').value||t.ability===$('ability').value) &&
-      [id,t.legacy,t.game,t.title].join(' ').toLowerCase().includes(query);
-  });
-  $('rows').replaceChildren();
-  let count=0;
-  for(const [game,g] of Object.entries(games)){
-    const items=matched.filter(([,t])=>t.game===game);
-    if(!items.length)continue;
-    count++;
-    const row=add($('rows'),'tr',''), name=add(row,'td','');
-    add(name,'b',game);
-    add(name,'small',g.source+' · '+items.length+' 项');
-    const label=add(row,'td',g.primary+' · '+types[g.primary],g.primary+' tag');
-    label.dataset.name='主类型';
-    const cell=add(row,'td','');
-    for(const [id,t] of items){
-      const group=add(cell,'div','');
-      add(group,'span',t.kind+'　',t.kind+' tag');
-      const a=add(group,'a',t.title);
-      a.href='evaluation.html?task='+encodeURIComponent(id);
-      a.title=id+' · '+t.ability+' · '+t.track;
-      add(group,'small',t.ability+' · '+t.track).style.marginBottom='7px';
+    $('name').textContent=g.game;
+    $('meta').textContent=g.source+' · '+g.kind+' · '+total(g)+' 题'+(g.primary!==g.kind?'　开发主类 '+g.primary:'');
+    $('rule').textContent=c.label+' · '+c.description;
+    $('fields').textContent='本类关注'+c.fields+'。groups 定义分组与顺序，nodes 按任务 ID 存放目标、能力和判据。requires 为空表示可独立运行。steps 是题内阶段，proposal 仅供演示。';
+    const planned=$('planned');
+    planned.replaceChildren();
+    const missing=games.filter(o=>o.source==='游戏'&&o.primary===g.kind&&
+      !c.games.some(v=>v.game===o.game));
+    if(missing.length){
+      add(planned,'p','以下游戏计划开发 '+g.kind+'，点击查看现有题型。');
+      const links=add(planned,'div','','links');
+      for(const o of missing)link(links,o.game+' · '+o.kind,'design.html?example='+o.kind+'&game='+encodeURIComponent(o.game));
     }
-    add(row,'td',g.plan).dataset.name='建议';
+    $('all').textContent='下载 '+g.kind+' 全类 JSON ↓';
+    download($('all'),{version:data.version,catalog:data.catalog,kind:g.kind,...c},g.kind);
+    const record={version:data.version,catalog:data.catalog,...g};
+    $('code').textContent=JSON.stringify(record,null,2);
+    $('code').scrollTop=0;
+    download($('save'),record,g.kind+'-'+g.game);
+    const picker=$('picker');
+    picker.replaceChildren();
+    if(g.proposal){
+      add(picker,'span',proposal?'设计演示 · 不计入题库':'现有题目各自从开局开始');
+      if(proposal){
+        const reset=add(picker,'button','重置演示');
+        reset.id='reset';reset.onclick=()=>{completed.clear();tree()};
+      }
+      add(picker,'button',proposal?'返回现有题目':'模拟分支解锁 →').onclick=()=>choose(g,task,!proposal);
+    }
+    if(proposal)tree();else draw();
+    const other=$('other');
+    other.replaceChildren();
+    const more=games.filter(o=>o.game===g.game&&o!==g);
+    link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
+    if(more.length)add(other,'span','其他题型');
+    for(const o of more)add(other,'button',o.kind+' · '+total(o)+' 题').onclick=()=>{$('search').value='';choose(o)};
   }
-  $('count').textContent=count+' 个条目 · '+matched.length+' / '+entries.length+' 项任务';
-  $('empty').hidden=matched.length>0;
-  updateURL();
+  $('json').onclick=()=>{
+    $('raw').hidden=!$('raw').hidden;
+    $('json').setAttribute('aria-expanded',!$('raw').hidden);
+    $('json').textContent=$('raw').hidden?'查看 JSON':'收起 JSON';
+  };
+  $('search').oninput=()=>{
+    const matches=list();
+    if(!matches.length)return;
+    const {g,id}=matches[0];
+    if($('search').value.trim())choose(g,id);
+    else choose(selected,task);
+  };
+  $('clear').onclick=()=>{$('search').value='';choose(selected,task);$('search').focus()};
+  const kind=[params.get('kind'),params.get('example'),params.get('primary')].find(k=>groups.includes(k))||'Level';
+  const q=params.get('query')||'';
+  const id=params.get('task')||q;
+  const name=params.get('game')||q;
+  const c=classes[kind];
+  const g=games.find(g=>Object.hasOwn(g.nodes,id))||c.games.find(g=>g.game===name)||
+    games.find(g=>g.game===name)||c.games.find(g=>g.game===c.default);
+  $('loading').hidden=true;
+  document.querySelector('.workspace').hidden=false;
+  choose(g,id,params.get('view')==='demo');
 }
-function clear(){for(const id of filters)$(id).value=''}
-for(const id of filters){
-  $(id).value=params.get(id)||'';
-  $(id).addEventListener(id==='query'?'input':'change',list);
-}
-$('clear').onclick=()=>{clear();list()};
-demo(Object.hasOwn(types,params.get('example'))?params.get('example'):'Level');
-list();
+fetch('task-structures.json').then(r=>{
+  if(!r.ok)throw Error(r.status);
+  return r.json();
+}).then(start).catch(error=>{
+  $('loading').hidden=false;
+  $('loading').textContent='未能加载结构，刷新后重试。';
+  link($('loading'),'打开逐题表 →','evaluation.html');
+  console.error(error);
+});

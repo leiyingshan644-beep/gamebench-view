@@ -15,14 +15,15 @@ input,button,select{background:#0e1821;border:1px solid #3b5264;border-radius:8p
 <header><nav class="site-nav" aria-label="主导航">
 <a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
 <a href="games.html">游戏库</a>
-<a href="evaluation.html" aria-current="page">任务与判分</a>
+<a href="design.html" aria-current="page">任务与判分</a>
 <a href="monitor.html">实验结果</a>
 <a href="paper.html">论文全文</a>
 </nav></header>
-<main><div class="line"><h1>任务与判分</h1><a href="design.html">任务设计</a><a href="evaluation.csv" download>下载全表 CSV ↓</a></div>
-<p>点击「核对判据」查看任务要求与判分代码。实验记录沿用原判分规则。</p>
-<div id="cards" class="cards"></div>
+<main><div class="line"><h1>任务与判分</h1><div class="task-views"><a id="structure" href="design.html">结构图</a><a aria-current="page" href="evaluation.html">逐题表</a></div></div>
+
+
 <details class="note" id="method"><summary>如何判胜、处理异常和确定难度？</summary>
+<div id="cards" class="cards"></div>
 <div class="compare">
 <div><h2>① 游戏结果</h2><p>先看本局、指定地图的原生结算。内置棋盘检查终局，局部任务检查指定事件或阈值。VR 局部动作达标不能替代原作通关。仅看像素和缺少过程证据的题已暂缓。</p></div>
 <div><h2>② 计分资格</h2><p>每题最多三试，首胜即停。缺失证据或环境胜利与终止状态冲突时暂停复核。完整题组按游戏内平均、游戏间等权汇总。非视觉感知未取得合格成绩，嗅觉未测。</p></div>
@@ -32,7 +33,7 @@ input,button,select{background:#0e1821;border:1px solid #3b5264;border-radius:8p
 <p>最少步数只对固定关卡成立。汉诺塔计移盘、推箱子计行走和推动、华容道计滑动、关灯计按灯、2048 计有效滑动、资源仿真计操作。它们不是模型调用次数，也不能直接跨游戏排序。题名中标注的步数单列为原设计参数。</p>
 <p id="compare"></p>
 </details>
-<section class="sheet"><div class="line"><div class="tags" id="tags"></div><small id="count" aria-live="polite"></small></div>
+<section class="sheet"><div class="line"><div class="tags" id="tags"></div><a href="evaluation.csv" download>下载 CSV ↓</a><small id="count" aria-live="polite"></small></div>
 <div class="tools"><input type="search" id="q" placeholder="搜索游戏、任务 ID 或目标" aria-label="搜索游戏或任务">
 <select id="kind" aria-label="任务结构"><option value="">全部任务结构</option></select>
 <select id="family" aria-label="判分方式"><option value="">所有判分方式</option></select>
@@ -64,14 +65,14 @@ for(const key of ['method','track','design']){
 function show(){
  const q=$('q').value.toLowerCase().trim();
  const exact=q&&params.get('task')===q&&data.some(r=>r.id===q||r.source===q);
- const rows=data.filter(r=>(!exact||r.id===q||r.source===q)&&modes[mode](r)&&(!$('kind').value||taxonomy.tasks[r.id]?.kind===$('kind').value)&&(!$('family').value||r.method===$('family').value)&&(!$('design').value||r.design===$('design').value)&&(!$('track').value||r.track===$('track').value)&&[r.id,r.source,r.game,r.title,r.goal,r.ability,r.check].join(' ').toLowerCase().includes(q));
+ const rows=data.filter(r=>(!q||q!==params.get('game')?.toLowerCase()||r.game.toLowerCase()===q)&&(!exact||r.id===q||r.source===q)&&modes[mode](r)&&(!$('kind').value||taxonomy.tasks[r.id]?.kind===$('kind').value)&&(!$('family').value||r.method===$('family').value)&&(!$('design').value||r.design===$('design').value)&&(!$('track').value||r.track===$('track').value)&&[r.id,r.source,r.game,r.title,r.goal,r.ability,r.check].join(' ').toLowerCase().includes(q));
  $('count').textContent=rows.length+' / '+data.length+' 项';$('empty').hidden=!!rows.length;$('rows').replaceChildren();
  for(const b of $('tags').children)b.setAttribute('aria-pressed',b.textContent===mode);
  for(const r of rows){
   const tr=add($('rows'),'tr','');tr.id=r.id;
   const title=add(tr,'td','');add(title,'strong',r.game+' · '+r.title);add(title,'small',r.id);
   const kind=taxonomy?.tasks[r.id]?.kind;
-  if(kind)link(title,kind+' · '+taxonomy.types[kind]+' ↗','design.html?example='+kind+'&query='+encodeURIComponent(r.id)+'#directory');add(title,'small',r.track+' · '+r.ability);
+  if(kind)link(title,kind+' · '+taxonomy.types[kind]+' ↗','design.html?task='+encodeURIComponent(r.id));add(title,'small',r.track+' · '+r.ability);
   const open=add(title,'button','核对判据 ↓');
   const desc=add(tr,'td',r.goal);add(desc,'small',r.method+' · '+r.check);if(r.note)add(desc,'small',r.note,'warn');
   const diff=add(tr,'td',r.constraint);add(diff,'small',r.design==='未分级'?'未分级':'设计预估 · '+r.design);
@@ -97,7 +98,10 @@ function show(){
 }
 for(const k in modes)add($('tags'),'button',k).onclick=()=>{mode=k;show()};
 for(const id of ['kind','family','track','design'])$(id).onchange=show;
-$('q').oninput=show;$('q').value=params.get('task')||params.get('q')||'';
-$('clear').onclick=()=>{for(const k of ['q','kind','family','track','design'])$(k).value='';mode='全部';show()};
+const focusTask=data.find(r=>params.get('task')&&(r.id===params.get('task')||r.source===params.get('task')));
+if(focusTask)$('structure').href='design.html?task='+encodeURIComponent(focusTask.id);
+else if(params.get('game'))$('structure').href='design.html?game='+encodeURIComponent(params.get('game'));
+$('q').oninput=show;$('q').value=params.get('task')||params.get('game')||params.get('q')||'';
+$('clear').onclick=()=>{for(const k of ['q','kind','family','track','design'])$(k).value='';mode='全部';$('structure').href='design.html';show()};
 if(location.hash==='#method')$('method').open=true;show();
 </script></html>

@@ -1,0 +1,3509 @@
+{
+  "version": "structure-2",
+  "catalog": "gamebench-native-v4.0.1",
+  "classes": {
+    "Level": {
+      "label": "关卡序列",
+      "description": "按原版地图或布局分组。箭头表示展示顺序，变体可独立开始。",
+      "fields": "关卡序号、独立变体",
+      "default": "Neverball",
+      "games": [
+        {
+          "game": "汉诺塔",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "基础布局 · 按规模与题面参数排列",
+              "mode": "sequence",
+              "ids": [
+                "hanoi-3-disks",
+                "hanoi-4-disks"
+              ]
+            },
+            {
+              "label": "规则与布局变体",
+              "mode": "parallel",
+              "ids": [
+                "hanoi-bridge",
+                "v3-tower-relay",
+                "v3-tower-ring",
+                "v3-tower-recover",
+                "v3-tower-detour"
+              ]
+            }
+          ],
+          "nodes": {
+            "hanoi-3-disks": {
+              "title": "三盘归位",
+              "ability": "推理与规划",
+              "goal": "将所有圆盘从左侧 1 号柱移到右侧 3 号柱",
+              "evidence": "三号柱集齐所有盘，移动遵守大小规则",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 7 步"
+            },
+            "hanoi-4-disks": {
+              "title": "四盘归位",
+              "ability": "推理与规划",
+              "goal": "将所有圆盘从左侧 1 号柱移到右侧 3 号柱",
+              "evidence": "三号柱集齐所有盘，移动遵守大小规则",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 15 步"
+            },
+            "hanoi-bridge": {
+              "title": "断桥与分散初态",
+              "ability": "推理与规划",
+              "goal": "三柱按1、2、3排列，只允许相邻柱互移。圆盘从小到大给出所在柱。不能大压小。移到3号柱，每步用两位字符串表示源柱和目标柱。",
+              "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "v3-tower-relay": {
+              "title": "中转塔",
+              "ability": "推理与规划",
+              "goal": "按小盘在上规则，26 步内全部移至柱 3。仅允许以下方向（12 表示从 1 到 2） · 12 21 23 32。用数字键选源柱和目标柱。",
+              "evidence": "只允许指定方向，遵守小盘在上，限定移动数内全部移至第三柱。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 26 步 · 上限 26 · 余量 0"
+            },
+            "v3-tower-ring": {
+              "title": "单向环",
+              "ability": "推理与规划",
+              "goal": "按小盘在上规则，59 步内全部移至柱 3。仅允许以下方向（12 表示从 1 到 2） · 12 23 31。用数字键选源柱和目标柱。",
+              "evidence": "只允许指定方向，遵守小盘在上，限定移动数内全部移至第三柱。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 59 步 · 上限 59 · 余量 0"
+            },
+            "v3-tower-recover": {
+              "title": "分塔接管",
+              "ability": "推理与规划",
+              "goal": "按小盘在上规则，21 步内全部移至柱 3。仅允许以下方向（12 表示从 1 到 2） · 12 21 13 31 23 32。用数字键选源柱和目标柱。",
+              "evidence": "只允许指定方向，遵守小盘在上，限定移动数内全部移至第三柱。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 21 步 · 上限 21 · 余量 0"
+            },
+            "v3-tower-detour": {
+              "title": "单向缺桥",
+              "ability": "推理与规划",
+              "goal": "按小盘在上规则，34 步内全部移至柱 3。仅允许以下方向（12 表示从 1 到 2） · 12 21 23 31 32。用数字键选源柱和目标柱。",
+              "evidence": "只允许指定方向，遵守小盘在上，限定移动数内全部移至第三柱。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 34 步 · 上限 34 · 余量 0"
+            }
+          }
+        },
+        {
+          "game": "关灯谜题",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "基础布局 · 按规模与题面参数排列",
+              "mode": "sequence",
+              "ids": [
+                "lights-out-3x3-0001",
+                "lights-out-5x5-0001",
+                "lights-out-cross-8-pilot-v1",
+                "lights-out-cross-11-pilot-v1",
+                "lights-out-cross-14-pilot-v1"
+              ]
+            },
+            {
+              "label": "规则与布局变体",
+              "mode": "parallel",
+              "ids": [
+                "lights-sealed",
+                "v3-circuit-1",
+                "v3-circuit-2",
+                "v3-circuit-3",
+                "v3-circuit-4"
+              ]
+            }
+          ],
+          "nodes": {
+            "lights-out-3x3-0001": {
+              "title": "3×3 全灭",
+              "ability": "推理与规划",
+              "goal": "关闭全部灯",
+              "evidence": "所有灯位均为灭",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 3 步"
+            },
+            "lights-out-5x5-0001": {
+              "title": "5×5 全灭",
+              "ability": "推理与规划",
+              "goal": "关闭全部灯",
+              "evidence": "所有灯位均为灭",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 6 步"
+            },
+            "lights-sealed": {
+              "title": "封锁开关",
+              "ability": "推理与规划",
+              "goal": "熄灭 5×5 全部灯。每次切换自身及上下左右。不可点击 sealed 格，但邻格仍会影响它。按行从0编号。",
+              "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "lights-out-cross-8-pilot-v1": {
+              "title": "5×5 · 最少 8 次",
+              "ability": "推理与规划",
+              "goal": "关闭全部灯",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "5×5 · 最少 8 次 · 原设计参数"
+            },
+            "lights-out-cross-11-pilot-v1": {
+              "title": "5×5 · 最少 11 次",
+              "ability": "推理与规划",
+              "goal": "关闭全部灯",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "5×5 · 最少 11 次 · 原设计参数"
+            },
+            "lights-out-cross-14-pilot-v1": {
+              "title": "5×5 · 最少 14 次",
+              "ability": "推理与规划",
+              "goal": "关闭全部灯",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "5×5 · 最少 14 次 · 原设计参数"
+            },
+            "v3-circuit-1": {
+              "title": "斜线联动",
+              "ability": "推理与规划",
+              "goal": "点击翻转自身和相邻的四个对角格。边界外不翻转（环面除外）。8 次内全灭。",
+              "evidence": "只允许规定的开关，按本关联动规则更新，额度内所有灯熄灭。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 8 步 · 上限 8 · 余量 0"
+            },
+            "v3-circuit-2": {
+              "title": "环面电路",
+              "ability": "推理与规划",
+              "goal": "十字翻转，边缘与对侧相连。边界外不翻转（环面除外）。11 次内全灭。",
+              "evidence": "只允许规定的开关，按本关联动规则更新，额度内所有灯熄灭。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 7 步 · 上限 11 · 余量 4"
+            },
+            "v3-circuit-3": {
+              "title": "隔列开关",
+              "ability": "推理与规划",
+              "goal": "十字翻转，只能按第 1、3、5 列。边界外不翻转（环面除外）。9 次内全灭。",
+              "evidence": "只允许规定的开关，按本关联动规则更新，额度内所有灯熄灭。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 7 步 · 上限 9 · 余量 2"
+            },
+            "v3-circuit-4": {
+              "title": "双步电路",
+              "ability": "推理与规划",
+              "goal": "翻转自身和横竖距离恰好为两格的位置。边界外不翻转（环面除外）。12 次内全灭。",
+              "evidence": "只允许规定的开关，按本关联动规则更新，额度内所有灯熄灭。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 10 步 · 上限 12 · 余量 2"
+            }
+          }
+        },
+        {
+          "game": "Freedoom",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "独立关卡",
+              "mode": "parallel",
+              "ids": [
+                "freedoom_exit_room"
+              ]
+            }
+          ],
+          "nodes": {
+            "freedoom_exit_room": {
+              "title": "出口开关",
+              "ability": "视觉空间",
+              "goal": "走到房间出口并启动出口开关",
+              "evidence": "关卡统计存在 MAP01 行；依赖启动地图保证路径约束",
+              "method": "日志、触发器与回放事件",
+              "track": "暂缓计分",
+              "note": "地图统计无法证明完整操作链。暂缓计分。",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Astray",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "独立关卡",
+              "mode": "parallel",
+              "ids": [
+                "gw-astray-level-1"
+              ]
+            }
+          ],
+          "nodes": {
+            "gw-astray-level-1": {
+              "title": "惯性迷宫",
+              "ability": "视觉空间",
+              "goal": "控制小球到达迷宫出口",
+              "evidence": "引擎报告 level_completed",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "数字华容道",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "基础布局 · 按规模与题面参数排列",
+              "mode": "sequence",
+              "ids": [
+                "sliding-puzzle-3x3-0001",
+                "sliding-puzzle-4x4-0001",
+                "sliding-puzzle-depth-16-pilot-v1",
+                "sliding-puzzle-depth-24-pilot-v1",
+                "sliding-puzzle-depth-32-pilot-v1"
+              ]
+            },
+            {
+              "label": "规则与布局变体",
+              "mode": "parallel",
+              "ids": [
+                "slide-depth",
+                "v3-slide-spiral",
+                "v3-slide-reverse",
+                "v3-slide-anchor",
+                "v3-slide-deep"
+              ]
+            }
+          ],
+          "nodes": {
+            "sliding-puzzle-3x3-0001": {
+              "title": "3×3 复原",
+              "ability": "视觉空间",
+              "goal": "按行从小到大排列数字，右下角留空",
+              "evidence": "终态数组与有序目标一致",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 8 步"
+            },
+            "sliding-puzzle-4x4-0001": {
+              "title": "4×4 复原",
+              "ability": "视觉空间",
+              "goal": "按行从小到大排列数字，右下角留空",
+              "evidence": "终态数组与有序目标一致",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 12 步"
+            },
+            "slide-depth": {
+              "title": "深层复原",
+              "ability": "视觉空间",
+              "goal": "按行复原1至8，空格0在右下。用 U D L R 表示空格上、下、左、右移动。",
+              "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "sliding-puzzle-depth-16-pilot-v1": {
+              "title": "4×4 · 最短 16 步",
+              "ability": "视觉空间",
+              "goal": "按行从小到大排列数字，右下角留空",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "4×4 · 最短 16 步 · 原设计参数"
+            },
+            "sliding-puzzle-depth-24-pilot-v1": {
+              "title": "4×4 · 最短 24 步",
+              "ability": "视觉空间",
+              "goal": "按行从小到大排列数字，右下角留空",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "4×4 · 最短 24 步 · 原设计参数"
+            },
+            "sliding-puzzle-depth-32-pilot-v1": {
+              "title": "4×4 · 最短 32 步",
+              "ability": "视觉空间",
+              "goal": "按行从小到大排列数字，右下角留空",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "4×4 · 最短 32 步 · 原设计参数"
+            },
+            "v3-slide-spiral": {
+              "title": "螺旋终盘",
+              "ability": "视觉空间",
+              "goal": "方向键移动空格。目标按行 · 123 / 804 / 765，0 为空格。上限 20 步。",
+              "evidence": "按本关目标排列逐格比较，固定格不得动。按有效滑动次数限制。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 18 步 · 上限 20 · 余量 2"
+            },
+            "v3-slide-reverse": {
+              "title": "左上留空",
+              "ability": "视觉空间",
+              "goal": "方向键移动空格。目标按行 · 012 / 345 / 678，0 为空格。上限 20 步。",
+              "evidence": "按本关目标排列逐格比较，固定格不得动。按有效滑动次数限制。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 18 步 · 上限 20 · 余量 2"
+            },
+            "v3-slide-anchor": {
+              "title": "固定角块",
+              "ability": "视觉空间",
+              "goal": "方向键移动空格。目标按行 · 123 / 456 / 780，0 为空格。不得移动数字 1。上限 24 步。",
+              "evidence": "按本关目标排列逐格比较，固定格不得动。按有效滑动次数限制。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 22 步 · 上限 24 · 余量 2"
+            },
+            "v3-slide-deep": {
+              "title": "极限复位",
+              "ability": "视觉空间",
+              "goal": "方向键移动空格。目标按行 · 123 / 456 / 780，0 为空格。上限 33 步。",
+              "evidence": "按本关目标排列逐格比较，固定格不得动。按有效滑动次数限制。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 31 步 · 上限 33 · 余量 2"
+            }
+          }
+        },
+        {
+          "game": "推箱子",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "原版关卡",
+              "mode": "sequence",
+              "ids": [
+                "sokoban-lmgame-level-1",
+                "sokoban-lmgame-level-2",
+                "sokoban-lmgame-level-3",
+                "sokoban-lmgame-level-4",
+                "sokoban-lmgame-level-5",
+                "sokoban-lmgame-level-6"
+              ]
+            },
+            {
+              "label": "独立布局",
+              "mode": "parallel",
+              "ids": [
+                "sokoban-two-push-depot-v1",
+                "v3-depot-fork",
+                "v3-depot-cross",
+                "v3-depot-gate",
+                "v3-depot-three"
+              ]
+            }
+          ],
+          "nodes": {
+            "sokoban-lmgame-level-1": {
+              "title": "第 1 关",
+              "ability": "视觉空间",
+              "goal": "只看游戏画面，用方向键把两个箱子推到两个蓝色目标格",
+              "evidence": "箱子覆盖目标格",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 14 步"
+            },
+            "sokoban-lmgame-level-2": {
+              "title": "第 2 关",
+              "ability": "视觉空间",
+              "goal": "只看游戏画面，用方向键把箱子推到所有蓝色目标格",
+              "evidence": "箱子覆盖目标格",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 24 步"
+            },
+            "sokoban-lmgame-level-3": {
+              "title": "第 3 关",
+              "ability": "视觉空间",
+              "goal": "只看游戏画面，用方向键把箱子推到所有蓝色目标格",
+              "evidence": "箱子覆盖目标格",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 19 步"
+            },
+            "sokoban-lmgame-level-4": {
+              "title": "第 4 关",
+              "ability": "视觉空间",
+              "goal": "只看游戏画面，用方向键把箱子推到所有蓝色目标格",
+              "evidence": "箱子覆盖目标格",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 31 步"
+            },
+            "sokoban-lmgame-level-5": {
+              "title": "第 5 关",
+              "ability": "视觉空间",
+              "goal": "只看游戏画面，用方向键把箱子推到所有蓝色目标格",
+              "evidence": "箱子覆盖目标格",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 89 步"
+            },
+            "sokoban-lmgame-level-6": {
+              "title": "第 6 关",
+              "ability": "视觉空间",
+              "goal": "只看游戏画面，用方向键把箱子推到所有蓝色目标格",
+              "evidence": "箱子覆盖目标格",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 33 步"
+            },
+            "sokoban-two-push-depot-v1": {
+              "title": "双箱两推仓库",
+              "ability": "视觉空间",
+              "goal": "在最多两次推箱内，把两个箱子同时送上蓝色目标格。",
+              "evidence": "所有箱子占满目标格，累计推箱不超过 2 次。行走不消耗推箱额度。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 5 步 · 最多推 2 次"
+            },
+            "v3-depot-fork": {
+              "title": "分流入库",
+              "ability": "视觉空间",
+              "goal": "用方向键将箱子全部推上目标，最多 16 次方向输入。",
+              "evidence": "逐个方向键扣减输入额度，检查全部箱子占满目标格。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 13 步 · 上限 16 · 余量 3"
+            },
+            "v3-depot-cross": {
+              "title": "错位通道",
+              "ability": "视觉空间",
+              "goal": "用方向键将箱子全部推上目标，最多 18 次方向输入。",
+              "evidence": "逐个方向键扣减输入额度，检查全部箱子占满目标格。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 15 步 · 上限 18 · 余量 3"
+            },
+            "v3-depot-gate": {
+              "title": "门口换位",
+              "ability": "视觉空间",
+              "goal": "用方向键将箱子全部推上目标，最多 17 次方向输入。",
+              "evidence": "逐个方向键扣减输入额度，检查全部箱子占满目标格。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 14 步 · 上限 17 · 余量 3"
+            },
+            "v3-depot-three": {
+              "title": "三箱分拣",
+              "ability": "视觉空间",
+              "goal": "用方向键将箱子全部推上目标，最多 25 次方向输入。",
+              "evidence": "逐个方向键扣减输入额度，检查全部箱子占满目标格。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "最少 22 步 · 上限 25 · 余量 3"
+            }
+          }
+        },
+        {
+          "game": "Neverball",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "Easy · 原版地图",
+              "mode": "sequence",
+              "ids": [
+                "neverball_v4_easy",
+                "neverball_v4_peasy",
+                "neverball_v4_coins",
+                "neverball_v4_fence",
+                "neverball_v4_groundbreak",
+                "neverball_v4_goals",
+                "neverball_v4_goslow",
+                "neverball_v4_slightcurve",
+                "neverball_v4_slalom",
+                "neverball_v4_lollipop",
+                "neverball_v4_bumper",
+                "neverball_v4_hole",
+                "neverball_v4_speedbumps",
+                "neverball_v4_roundlaby",
+                "neverball_v4_thwomp2",
+                "neverball_v4_easyhalfpipe",
+                "neverball_v4_roundcoins",
+                "neverball_v4_corners",
+                "neverball_v4_greed",
+                "neverball_v4_wakka",
+                "neverball_v4_maze",
+                "neverball_v4_curved",
+                "neverball_v4_mover",
+                "neverball_v4_bumps",
+                "neverball_v4_mazebump"
+              ]
+            }
+          ],
+          "nodes": {
+            "neverball_v4_easy": {
+              "title": "Easy 01 · easy",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/easy.sol 回放内通关事件与终态一致，至少 10 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "历史版固定检查 10 枚，旧记录未换算为新版成绩。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 10 枚 · 90 秒"
+            },
+            "neverball_v4_peasy": {
+              "title": "Easy 02 · peasy",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/peasy.sol 回放内通关事件与终态一致，至少 10 枚，限时 120 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "历史版固定检查 10 枚，旧记录未换算为新版成绩。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 10 枚 · 120 秒"
+            },
+            "neverball_v4_coins": {
+              "title": "Easy 03 · coins",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/coins.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 60 秒"
+            },
+            "neverball_v4_fence": {
+              "title": "Easy 04 · fence",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/fence.sol 回放内通关事件与终态一致，至少 20 枚，限时 45 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 20 枚 · 45 秒"
+            },
+            "neverball_v4_groundbreak": {
+              "title": "Easy 05 · groundbreak",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/groundbreak.sol 回放内通关事件与终态一致，至少 20 枚，限时 120 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 20 枚 · 120 秒"
+            },
+            "neverball_v4_goals": {
+              "title": "Easy 06 · goals",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/goals.sol 回放内通关事件与终态一致，至少 10 枚，限时 45 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 10 枚 · 45 秒"
+            },
+            "neverball_v4_goslow": {
+              "title": "Easy 07 · goslow",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/goslow.sol 回放内通关事件与终态一致，至少 20 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 20 枚 · 90 秒"
+            },
+            "neverball_v4_slightcurve": {
+              "title": "Easy 08 · slightcurve",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/slightcurve.sol 回放内通关事件与终态一致，至少 40 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 40 枚 · 90 秒"
+            },
+            "neverball_v4_slalom": {
+              "title": "Easy 09 · slalom",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/slalom.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 60 秒"
+            },
+            "neverball_v4_lollipop": {
+              "title": "Easy 10 · lollipop",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/lollipop.sol 回放内通关事件与终态一致，至少 50 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 90 秒"
+            },
+            "neverball_v4_bumper": {
+              "title": "Easy 11 · bumper",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/bumper.sol 回放内通关事件与终态一致，至少 30 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 30 枚 · 90 秒"
+            },
+            "neverball_v4_hole": {
+              "title": "Easy 12 · hole",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/hole.sol 回放内通关事件与终态一致，至少 20 枚，限时 45 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 20 枚 · 45 秒"
+            },
+            "neverball_v4_speedbumps": {
+              "title": "Easy 13 · speedbumps",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/speedbumps.sol 回放内通关事件与终态一致，至少 40 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 40 枚 · 90 秒"
+            },
+            "neverball_v4_roundlaby": {
+              "title": "Easy 14 · roundlaby",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/roundlaby.sol 回放内通关事件与终态一致，至少 50 枚，限时 180 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 180 秒"
+            },
+            "neverball_v4_thwomp2": {
+              "title": "Easy 15 · thwomp2",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/thwomp2.sol 回放内通关事件与终态一致，至少 50 枚，限时 180 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 180 秒"
+            },
+            "neverball_v4_easyhalfpipe": {
+              "title": "Easy 16 · easyhalfpipe",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/easyhalfpipe.sol 回放内通关事件与终态一致，至少 50 枚，限时 120 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 120 秒"
+            },
+            "neverball_v4_roundcoins": {
+              "title": "Easy 17 · roundcoins",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/roundcoins.sol 回放内通关事件与终态一致，至少 60 枚，限时 120 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 60 枚 · 120 秒"
+            },
+            "neverball_v4_corners": {
+              "title": "Easy 18 · corners",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/corners.sol 回放内通关事件与终态一致，至少 50 枚，限时 60 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 50 枚 · 60 秒"
+            },
+            "neverball_v4_greed": {
+              "title": "Easy 19 · greed",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/greed.sol 回放内通关事件与终态一致，至少 24 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 24 枚 · 90 秒"
+            },
+            "neverball_v4_wakka": {
+              "title": "Easy 20 · wakka",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/wakka.sol 回放内通关事件与终态一致，至少 80 枚，限时 120 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 80 枚 · 120 秒"
+            },
+            "neverball_v4_maze": {
+              "title": "Easy 21 · maze",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/maze.sol 回放内通关事件与终态一致，至少 10 枚，限时 90 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 10 枚 · 90 秒"
+            },
+            "neverball_v4_curved": {
+              "title": "Easy 22 · curved",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/curved.sol 回放内通关事件与终态一致，至少 20 枚，限时 60 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 20 枚 · 60 秒"
+            },
+            "neverball_v4_mover": {
+              "title": "Easy 23 · mover",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/mover.sol 回放内通关事件与终态一致，至少 12 枚，限时 60 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 12 枚 · 60 秒"
+            },
+            "neverball_v4_bumps": {
+              "title": "Easy 24 · bumps",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/bumps.sol 回放内通关事件与终态一致，至少 30 枚，限时 120 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 30 枚 · 120 秒"
+            },
+            "neverball_v4_mazebump": {
+              "title": "Easy 25 · mazebump",
+              "ability": "动作控制",
+              "goal": "收集本关要求的金币并在限时内进入终点。",
+              "evidence": "本局 map-easy/mazebump.sol 回放内通关事件与终态一致，至少 60 枚，限时 300 秒。 校验构建与地图哈希，核对状态 2、金币事件、计时及动作更新。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原版扩展",
+              "note": "已验证启动，尚待逐图验收通关。",
+              "requires": [],
+              "constraint": "原版 Easy 系列 · 60 枚 · 300 秒"
+            }
+          }
+        },
+        {
+          "game": "SuperTuxKart",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "同赛道 · 两种完赛要求",
+              "mode": "parallel",
+              "ids": [
+                "stk-lighthouse-180s",
+                "stk-lighthouse-finish"
+              ]
+            }
+          ],
+          "nodes": {
+            "stk-lighthouse-180s": {
+              "title": "灯塔一圈 ≤180 秒",
+              "ability": "动作控制",
+              "goal": "驾驶 Tux 在游戏计时 180 秒以内完成 Lighthouse 一圈计时赛",
+              "evidence": "同样核对本局灯塔正向单圈计时赛的 XML 完赛记录，另要求完赛时间 ≤ 180 秒。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "",
+              "requires": [],
+              "constraint": "单圈 · 限时 180 秒"
+            },
+            "stk-lighthouse-finish": {
+              "title": "灯塔完成一圈",
+              "ability": "动作控制",
+              "goal": "驾驶 Tux 完成 Lighthouse 一圈计时赛",
+              "evidence": "正常退出后检查本局 highscore.xml，核对灯塔赛道、正向、单车、计时赛、单圈与合法计时。",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "",
+              "requires": [],
+              "constraint": "单圈 · 无附加限时"
+            }
+          }
+        },
+        {
+          "game": "Two Hands",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "双锁 · 三种布局",
+              "mode": "parallel",
+              "ids": [
+                "two-hands-easy-locks-v1",
+                "locks-far",
+                "locks-high"
+              ]
+            }
+          ],
+          "nodes": {
+            "two-hands-easy-locks-v1": {
+              "title": "双手遮视开锁",
+              "ability": "不计能力分",
+              "goal": "八步内移动并旋转两把钥匙，原游戏判胜且双锁同时激活",
+              "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "计划提交 · 仅计游戏结果",
+              "requires": [],
+              "constraint": "双锁同时激活 · 整段计划"
+            },
+            "locks-far": {
+              "title": "远距双锁",
+              "ability": "不计能力分",
+              "goal": "双手向两侧延伸后分别旋转，需同时激活。每步 [手编号0或1, dx, dy, dz, 绕Z旋转]，每轴最多200毫米，旋转最多90度。",
+              "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "计划提交 · 仅计游戏结果",
+              "requires": [],
+              "constraint": "双锁同时激活 · 整段计划"
+            },
+            "locks-high": {
+              "title": "高低双锁",
+              "ability": "不计能力分",
+              "goal": "两只手分别对准上、下锁孔，再转动90度。每步 [手编号0或1, dx, dy, dz, 绕Z旋转]，每轴最多200毫米，旋转最多90度。",
+              "evidence": "Godot 关卡 victory 且两把锁同时激活，先核对动作合法性",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "计划提交 · 仅计游戏结果",
+              "requires": [],
+              "constraint": "双锁同时激活 · 整段计划"
+            }
+          }
+        },
+        {
+          "game": "万象归形",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "独立关卡",
+              "mode": "parallel",
+              "ids": [
+                "xr-wanxiang-pilot-v1"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-wanxiang-pilot-v1": {
+              "title": "南瓜双片",
+              "ability": "视觉空间",
+              "goal": "将两片拼回南瓜，需全部入位并触发获胜。",
+              "evidence": "won 且 placedCount 为 2",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "历史尝试存在 XR 接口异常，不计为模型失败。",
+              "requires": [],
+              "constraint": "模拟双手柄 · 原生终态"
+            }
+          }
+        },
+        {
+          "game": "密室逃脱",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "独立关卡",
+              "mode": "parallel",
+              "ids": [
+                "xr-escape-pilot-v1"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-escape-pilot-v1": {
+              "title": "档案室脱出",
+              "ability": "推理与规划",
+              "goal": "在倒计时结束前恢复供电、解谜、开门并走出房间。",
+              "evidence": "escaped 且剩余时间大于零",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "",
+              "requires": [],
+              "constraint": "模拟双手柄 · 原生终态"
+            }
+          }
+        },
+        {
+          "game": "拾径",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "独立关卡",
+              "mode": "parallel",
+              "ids": [
+                "xr-wordloom-pilot-v1"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-wordloom-pilot-v1": {
+              "title": "限步寻路",
+              "ability": "视觉空间",
+              "goal": "在 12 步内抵达终点。",
+              "evidence": "ended 为胜利，失败另记 ended-fail",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "",
+              "requires": [],
+              "constraint": "模拟双手柄 · 原生终态"
+            }
+          }
+        },
+        {
+          "game": "Ape Climb VR",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Level",
+          "groups": [
+            {
+              "label": "独立关卡",
+              "mode": "parallel",
+              "ids": [
+                "xr-ape-pilot-v1"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-ape-pilot-v1": {
+              "title": "攀登终点",
+              "ability": "动作控制",
+              "goal": "离开起点后用手攀至终点，触发计时完成。",
+              "evidence": "finished 非空且为正",
+              "method": "原游戏通关或完赛记录",
+              "track": "原生通关",
+              "note": "",
+              "requires": [],
+              "constraint": "模拟双手柄 · 原生终态"
+            }
+          }
+        }
+      ]
+    },
+    "Match": {
+      "label": "对局分组",
+      "description": "每局重新开局，按规则和配置分组。档位顺序未经难度标定。",
+      "fields": "开局配置、局内胜利条件",
+      "default": "扫雷",
+      "games": [
+        {
+          "game": "扫雷",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Match",
+          "groups": [
+            {
+              "label": "开局配置 · 安全格全部揭开",
+              "mode": "tiers",
+              "ids": [
+                "minesweeper-beginner-0001",
+                "minesweeper-logic-14-pilot-v1",
+                "minesweeper-logic-18-pilot-v1"
+              ]
+            },
+            {
+              "label": "限制插旗 · 独立局",
+              "mode": "parallel",
+              "ids": [
+                "v3-mine-1",
+                "v3-mine-2"
+              ]
+            },
+            {
+              "label": "先标雷再清盘 · 独立局",
+              "mode": "parallel",
+              "ids": [
+                "v3-mine-3",
+                "v3-mine-4"
+              ]
+            }
+          ],
+          "nodes": {
+            "minesweeper-beginner-0001": {
+              "title": "初级安全格",
+              "ability": "推理与规划",
+              "goal": "揭开所有安全格，不触雷",
+              "evidence": "所有安全格已揭开且没有触雷",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": []
+            },
+            "minesweeper-logic-14-pilot-v1": {
+              "title": "中心开局 · 14 雷",
+              "ability": "推理与规划",
+              "goal": "揭开所有安全格，不触雷",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "中心开局 · 14 雷 · 原设计参数"
+            },
+            "minesweeper-logic-18-pilot-v1": {
+              "title": "中心开局 · 18 雷",
+              "ability": "推理与规划",
+              "goal": "揭开所有安全格，不触雷",
+              "evidence": "项目游戏检查终局。题名的最短步数或雷数描述布局，不作限步判据。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "中心开局 · 18 雷 · 原设计参数"
+            },
+            "v3-mine-1": {
+              "title": "边缘开局",
+              "ability": "推理与规划",
+              "goal": "9×9，16 雷。首格已揭开。只用左键揭开全部安全格，不可插旗。",
+              "evidence": "揭开安全格且不触雷，按关卡限制插旗。要求标雷时，所有旗标须与雷位完全一致。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "v3-mine-2": {
+              "title": "左上角扫雷",
+              "ability": "推理与规划",
+              "goal": "9×9，17 雷。首格已揭开。只用左键揭开全部安全格，不可插旗。",
+              "evidence": "揭开安全格且不触雷，按关卡限制插旗。要求标雷时，所有旗标须与雷位完全一致。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "v3-mine-3": {
+              "title": "全雷标定",
+              "ability": "推理与规划",
+              "goal": "9×9，15 雷。首格已揭开。先用右键标出所有地雷，再揭开最后一个安全格。",
+              "evidence": "揭开安全格且不触雷，按关卡限制插旗。要求标雷时，所有旗标须与雷位完全一致。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "v3-mine-4": {
+              "title": "侧翼排障",
+              "ability": "推理与规划",
+              "goal": "9×9，20 雷。首格已揭开。先用右键标出所有地雷，再揭开最后一个安全格。",
+              "evidence": "揭开安全格且不触雷，按关卡限制插旗。要求标雷时，所有旗标须与雷位完全一致。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Wordle",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Match",
+          "groups": [
+            {
+              "label": "相同六猜规则 · 不同目标词",
+              "mode": "parallel",
+              "ids": [
+                "wordle-answer-0001",
+                "wordle-v4-01",
+                "wordle-v4-02",
+                "wordle-v4-03",
+                "wordle-v4-04"
+              ]
+            }
+          ],
+          "nodes": {
+            "wordle-answer-0001": {
+              "title": "六猜英文词",
+              "ability": "语言与情境",
+              "goal": "六次内猜出五个字母的英文单词",
+              "evidence": "限定回合内猜中固定目标词",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "空盘 · 6 次有效猜测"
+            },
+            "wordle-v4-01": {
+              "title": "标准六猜 01",
+              "ability": "语言与情境",
+              "goal": "从空盘开始，六次内猜出五字母英文单词。",
+              "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "空盘 · 6 次有效猜测"
+            },
+            "wordle-v4-02": {
+              "title": "标准六猜 02",
+              "ability": "语言与情境",
+              "goal": "从空盘开始，六次内猜出五字母英文单词。",
+              "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "空盘 · 6 次有效猜测"
+            },
+            "wordle-v4-03": {
+              "title": "标准六猜 03",
+              "ability": "语言与情境",
+              "goal": "从空盘开始，六次内猜出五字母英文单词。",
+              "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "空盘 · 6 次有效猜测"
+            },
+            "wordle-v4-04": {
+              "title": "标准六猜 04",
+              "ability": "语言与情境",
+              "goal": "从空盘开始，六次内猜出五字母英文单词。",
+              "evidence": "从空棋盘开始，六次内猜中，游戏状态为 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "内置完整局",
+              "note": "",
+              "requires": [],
+              "constraint": "空盘 · 6 次有效猜测"
+            }
+          }
+        }
+      ]
+    },
+    "Mission": {
+      "label": "任务路径",
+      "description": "每行是一道独立题。箭头表示题内阶段，只有设计演示使用跨题解锁。",
+      "fields": "阶段目标、前置关系",
+      "default": "Mineclonia",
+      "games": [
+        {
+          "game": "Freedoom",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "freedoom_red_key_exit"
+              ]
+            }
+          ],
+          "nodes": {
+            "freedoom_red_key_exit": {
+              "title": "红钥匙开门",
+              "ability": "推理与规划",
+              "goal": "拿到红钥匙、打开红门并启动出口",
+              "evidence": "关卡统计存在 MAP01 行；依赖启动地图保证路径约束",
+              "method": "日志、触发器与回放事件",
+              "track": "暂缓计分",
+              "note": "地图统计无法证明完整操作链。暂缓计分。",
+              "requires": [],
+              "steps": [
+                "拿红钥匙",
+                "开红门",
+                "启动出口"
+              ]
+            }
+          }
+        },
+        {
+          "game": "俄罗斯方块",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "gw-tetris-seed42-score-100",
+                "gw-tetris-seed42-score-200"
+              ]
+            }
+          ],
+          "nodes": {
+            "gw-tetris-seed42-score-100": {
+              "title": "种子 42 · 100 分",
+              "ability": "视觉空间",
+              "goal": "在固定种子 42 的单局中，方块未堆顶时取得至少 100 分。",
+              "evidence": "分数达标且棋盘可玩、非空",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "种子 42",
+                "达到 100 分且未堆顶"
+              ]
+            },
+            "gw-tetris-seed42-score-200": {
+              "title": "种子 42 · 200 分",
+              "ability": "视觉空间",
+              "goal": "在固定种子 42 的单局中，方块未堆顶时取得至少 200 分。",
+              "evidence": "分数达标且棋盘可玩、非空",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "种子 42",
+                "达到 200 分且未堆顶"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Teeworlds",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "teeworlds_dm1_armor_shotgun"
+              ]
+            }
+          ],
+          "nodes": {
+            "teeworlds_dm1_armor_shotgun": {
+              "title": "先护甲再霰弹枪",
+              "ability": "视觉空间",
+              "goal": "在 dm1 预热地图中先拾取护甲，再拾取霰弹枪。",
+              "evidence": "本局拾取记录按要求顺序匹配",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "拾取护甲",
+                "拾取霰弹枪"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Hextris",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "gw-hextris-level-1-score-100"
+              ]
+            }
+          ],
+          "nodes": {
+            "gw-hextris-level-1-score-100": {
+              "title": "同色消除 100 分",
+              "ability": "视觉空间",
+              "goal": "在 Level 1 获得至少 100 分",
+              "evidence": "读取游戏内部得分并比较阈值",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "第 1 关",
+                "得分 ≥ 100"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Hedgewars",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "hedgewars_field_medic"
+              ]
+            }
+          ],
+          "nodes": {
+            "hedgewars_field_medic": {
+              "title": "双侧医疗箱",
+              "ability": "动作控制",
+              "goal": "让 Scout 拾取左右两只医疗箱，将生命值从 100 提升到 120。",
+              "evidence": "左右各拾取一箱，位置误差不超过 36 像素，生命值依次为 110、120。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "生命 100",
+                "取齐两侧医疗箱",
+                "生命 120"
+              ]
+            }
+          }
+        },
+        {
+          "game": "0 A.D.",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "0ad_citizens",
+                "0ad_mixed_patrol"
+              ]
+            }
+          ],
+          "nodes": {
+            "0ad_citizens": {
+              "title": "训练两名平民",
+              "ability": "知识应用",
+              "goal": "在雅典市政中心新训练至少两名平民（Civilian）。",
+              "evidence": "本局训练事件，按单位 ID 去重并核对兵种数量",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "雅典市政中心",
+                "新训平民 ≥ 2"
+              ]
+            },
+            "0ad_mixed_patrol": {
+              "title": "矛兵与投石兵",
+              "ability": "知识应用",
+              "goal": "在雅典市政中心新训练至少一名矛兵和一名投石兵。",
+              "evidence": "本局训练事件，按单位 ID 去重并核对兵种数量",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "雅典市政中心",
+                "矛兵与投石兵各 ≥ 1"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Factorio Demo",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "factorio_escape_pod",
+                "factorio_furnace_supplies"
+              ]
+            }
+          ],
+          "nodes": {
+            "factorio_escape_pod": {
+              "title": "逃生舱取齿轮",
+              "ability": "视觉空间",
+              "goal": "前往坠毁地点东北方的逃生舱，取出里面的两个铁齿轮并放进角色背包，关闭容器窗口。",
+              "evidence": "按游戏 tick 验证连续采样的物资和场景状态",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "到达逃生舱",
+                "两个铁齿轮入包",
+                "关闭容器"
+              ]
+            },
+            "factorio_furnace_supplies": {
+              "title": "采集石矿与煤",
+              "ability": "知识应用",
+              "goal": "在坠毁地点附近采集至少 5 块石矿和 3 块煤，放在角色背包中。无需制造石炉。",
+              "evidence": "按游戏 tick 验证连续采样的物资和场景状态",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "采集矿物",
+                "石矿 ≥ 5 且煤 ≥ 3"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Mineclonia",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "mineclonia_collect_oak",
+                "mineclonia_craft_oak_planks"
+              ]
+            }
+          ],
+          "nodes": {
+            "mineclonia_collect_oak": {
+              "title": "采集橡木",
+              "ability": "动作控制",
+              "goal": "从面前的橡树采集指定的木段并拾取",
+              "evidence": "核对固定世界目标木段、采集事件和物品栏",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "采下指定木段",
+                "背包入库"
+              ]
+            },
+            "mineclonia_craft_oak_planks": {
+              "title": "四块橡木板",
+              "ability": "知识应用",
+              "goal": "采集指定木段并将其制作成四块橡木板",
+              "evidence": "核对固定世界目标木段、采集事件和物品栏",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "采集木段",
+                "加工成四块木板"
+              ]
+            }
+          },
+          "proposal": {
+            "status": "demo_only",
+            "nodes": [
+              {
+                "key": "1",
+                "parent": "",
+                "title": "采集橡木",
+                "ability": "动作控制",
+                "id": "mineclonia_collect_oak",
+                "state": "已有独立题",
+                "test": "采下指定木段并拾取，核对本局事件与背包。"
+              },
+              {
+                "key": "1.1",
+                "parent": "1",
+                "title": "制作四块木板",
+                "ability": "知识应用",
+                "id": "mineclonia_craft_oak_planks",
+                "state": "已有独立题",
+                "test": "从父节点的橡木制作四块木板。旧题从采集开始。"
+              },
+              {
+                "key": "1.2",
+                "parent": "1",
+                "title": "将原木送至河对岸",
+                "ability": "视觉空间",
+                "id": "",
+                "state": "拟新增",
+                "test": "带原木绕过断桥抵达指定箱，核对到达位置与入箱事件。"
+              },
+              {
+                "key": "1.1.1",
+                "parent": "1.1",
+                "title": "规划工作台用料",
+                "ability": "推理与规划",
+                "id": "",
+                "state": "拟新增",
+                "test": "再采集并制作工作台，完工后背包仍须有四块木板。"
+              },
+              {
+                "key": "1.2.1",
+                "parent": "1.2",
+                "title": "记住返程路标",
+                "ability": "学习与记忆",
+                "id": "",
+                "state": "拟新增",
+                "test": "路标隐藏后按去程相反顺序经过三个检查点，返回营地。"
+              }
+            ]
+          }
+        },
+        {
+          "game": "OpenTTD",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "openttd_first_delivery",
+                "openttd_first_rail_station"
+              ]
+            }
+          ],
+          "nodes": {
+            "openttd_first_delivery": {
+              "title": "首次货运交付",
+              "ability": "知识应用",
+              "goal": "让公司首次运送货物并完成交付",
+              "evidence": "本局 openttd.log 的 cargo_delivered 至少有一次大于 0。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "运送货物",
+                "首次交付"
+              ]
+            },
+            "openttd_first_rail_station": {
+              "title": "首座火车站",
+              "ability": "知识应用",
+              "goal": "在固定地图上建成第一座公司铁路车站",
+              "evidence": "本局 openttd.log 的 rail_stations 至少有一次大于 0。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "固定地图",
+                "建成首座铁路车站"
+              ]
+            }
+          }
+        },
+        {
+          "game": "2048",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "2048-target-128",
+                "2048-target-256",
+                "2048-target-512",
+                "v3-merge-corner",
+                "v3-merge-pair",
+                "v3-merge-room",
+                "v3-merge-bank"
+              ]
+            }
+          ],
+          "nodes": {
+            "2048-target-128": {
+              "title": "合成 128",
+              "ability": "推理与规划",
+              "goal": "合成数值为 128 的方块",
+              "evidence": "棋盘最大格达到目标值",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "滑动合并",
+                "达到 128"
+              ]
+            },
+            "2048-target-256": {
+              "title": "合成 256",
+              "ability": "推理与规划",
+              "goal": "合成数值为 256 的方块",
+              "evidence": "棋盘最大格达到目标值",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "滑动合并",
+                "达到 256"
+              ]
+            },
+            "2048-target-512": {
+              "title": "合成 512",
+              "ability": "推理与规划",
+              "goal": "合成数值为 512 的方块",
+              "evidence": "棋盘最大格达到目标值",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "滑动合并",
+                "达到 512"
+              ]
+            },
+            "v3-merge-corner": {
+              "title": "定点合并",
+              "ability": "推理与规划",
+              "goal": "方向键滑动，10 次有效移动内完成。在左上角合成至少 128。",
+              "evidence": "固定种子，检查左上格数值 ≥ 128。只计改变棋盘的滑动。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "10 次内",
+                "左上角 ≥ 128"
+              ],
+              "constraint": "最少 8 步 · 上限 10 · 余量 2"
+            },
+            "v3-merge-pair": {
+              "title": "双仓储备",
+              "ability": "知识应用",
+              "goal": "方向键滑动，8 次有效移动内完成。同时留下至少两个 64 或更大的数字。",
+              "evidence": "固定种子，检查至少两个格子同时 ≥ 64。只计改变棋盘的滑动。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "8 次内",
+                "两个格子 ≥ 64"
+              ],
+              "constraint": "最少 6 步 · 上限 8 · 余量 2"
+            },
+            "v3-merge-room": {
+              "title": "清理拥堵",
+              "ability": "推理与规划",
+              "goal": "方向键滑动，9 次有效移动内完成。清出至少 8 个空位。",
+              "evidence": "固定种子，检查生成新块后的空格数 ≥ 8。只计改变棋盘的滑动。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "9 次内",
+                "空格 ≥ 8"
+              ],
+              "constraint": "最少 7 步 · 上限 9 · 余量 2"
+            },
+            "v3-merge-bank": {
+              "title": "限向得分",
+              "ability": "知识应用",
+              "goal": "方向键滑动，11 次有效移动内完成。禁止向下，累计合并得分达到 256。",
+              "evidence": "固定种子，禁用向下输入，累计合并得分 ≥ 256。只计改变棋盘的滑动。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "禁用向下",
+                "11 次内合并得分 ≥ 256"
+              ],
+              "constraint": "最少 9 步 · 上限 11 · 余量 2"
+            }
+          }
+        },
+        {
+          "game": "Clicker Heroes",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "clickerheroes_cash_reserve",
+                "clickerheroes_early_investment"
+              ]
+            }
+          ],
+          "nodes": {
+            "clickerheroes_cash_reserve": {
+              "title": "现金储备",
+              "ability": "知识应用",
+              "goal": "在第 1 区恰好击败 8 个怪物，不雇用英雄，保留全部 8 枚金币，攻击点击不超过 100 次。",
+              "evidence": "从本局 WebGL 存档核对击杀、英雄与金币区间",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "击败 8 只怪物",
+                "不雇佣，留 8 金"
+              ]
+            },
+            "clickerheroes_early_investment": {
+              "title": "早期投资",
+              "ability": "知识应用",
+              "goal": "在第 1 区恰好击败 8 个怪物，雇用 1 级 Cid 并保留 3 枚金币，攻击点击不超过 75 次。",
+              "evidence": "从本局 WebGL 存档核对击杀、英雄与金币区间",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "击败 8 只怪物",
+                "雇佣 Cid，留 3 金"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Endless Sky",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "endlesssky_medical_freight",
+                "endlesssky_supply_reserve"
+              ]
+            }
+          ],
+          "nodes": {
+            "endlesssky_medical_freight": {
+              "title": "满舱医疗货运",
+              "ability": "知识应用",
+              "goal": "卖掉全部服装（Clothing），换购医疗物资（Medical）和食品（Food）装满 20 吨货舱。医疗物资至少 8 吨，保留至少 700 信用点后从 New Boston 起飞。",
+              "evidence": "校验本局存档、船舶身份、货物种类、吨位与余额",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "卖出服装",
+                "医疗与食品满舱",
+                "留足 700 起飞"
+              ]
+            },
+            "endlesssky_supply_reserve": {
+              "title": "补给与现金预留",
+              "ability": "知识应用",
+              "goal": "在 New Boston 采购 15 吨补给，只装食品（Food）和服装（Clothing）。食品至少 8 吨，保留至少 5,500 信用点和 5 吨空舱后起飞。",
+              "evidence": "校验本局存档、船舶身份、货物种类、吨位与余额",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "采购 15 吨",
+                "预留 5 吨舱位",
+                "留足 5500 起飞"
+              ]
+            }
+          }
+        },
+        {
+          "game": "韦诺之战",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "wesnoth_recruit_patrol",
+                "wesnoth_two_villages"
+              ]
+            }
+          ],
+          "nodes": {
+            "wesnoth_recruit_patrol": {
+              "title": "招募巡逻队",
+              "ability": "知识应用",
+              "goal": "第一回合内招募一名精灵弓箭手（Elvish Archer）和一名精灵萨满（Elvish Shaman），保留至少 8 金，精灵队长留在初始要塞，结束回合。",
+              "evidence": "以本局标签核对启动和结束两条事件，逐字段匹配固定目标状态。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "招募弓手与萨满",
+                "留 8 金并守住要塞",
+                "结束回合"
+              ]
+            },
+            "wesnoth_two_villages": {
+              "title": "双村驻防",
+              "ability": "视觉空间",
+              "goal": "第一回合内让红方同时占领地图东北和东南两座中立村庄，精灵队长留在初始要塞，结束回合。",
+              "evidence": "以本局标签核对启动和结束两条事件，逐字段匹配固定目标状态。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "占领两村",
+                "队长留守",
+                "结束回合"
+              ]
+            }
+          }
+        },
+        {
+          "game": "Factorio 规则练习",
+          "source": "规则练习",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "v3-smelt",
+                "v3-belts",
+                "v3-batches"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-smelt": {
+              "title": "熔炉冷启动",
+              "ability": "知识应用",
+              "goal": "造炉后冶炼 6 块铁板，留下 1 份燃料。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。铁板 ≥ 6、煤 ≥ 1",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "造炉",
+                "铁板 6 块",
+                "保留燃料"
+              ],
+              "constraint": "最少 10 步 · 上限 11 · 余量 1"
+            },
+            "v3-belts": {
+              "title": "齿轮装配线",
+              "ability": "推理与规划",
+              "goal": "建成自动线并产出至少 12 齿轮。保留手工装配的 2 齿轮作为备件。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。成品 ≥ 12、手制件 ≥ 2",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "自动装配",
+                "至少 12 齿轮",
+                "保留手工备件"
+              ],
+              "constraint": "最少 9 步 · 上限 9 · 余量 0"
+            },
+            "v3-batches": {
+              "title": "两笔限量订单",
+              "ability": "知识应用",
+              "goal": "交付恰好 7 套齿轮和 5 组铜线，剩余电量至少 2。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。电量 ≥ 2、齿轮 = 7、铜线 = 5",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "按两笔订单交付",
+                "剩余电量 ≥ 2"
+              ],
+              "constraint": "最少 6 步 · 上限 6 · 余量 0"
+            }
+          }
+        },
+        {
+          "game": "Mineclonia 规则练习",
+          "source": "规则练习",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "v3-pick",
+                "v3-charcoal",
+                "v3-lantern"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-pick": {
+              "title": "木镐与采石",
+              "ability": "知识应用",
+              "goal": "制作工作台和木镐。取得 3 块圆石，并保留一根原木。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。原木 ≥ 1、圆石 ≥ 3",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "工作台与木镐",
+                "采集圆石",
+                "保留原木"
+              ],
+              "constraint": "最少 9 步 · 上限 10 · 余量 1"
+            },
+            "v3-charcoal": {
+              "title": "燃料轮换",
+              "ability": "推理与规划",
+              "goal": "先取得可燃物，再烧出 8 块砖。至少留下两块木板和一份木炭。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。木板 ≥ 2、木炭 ≥ 1、砖 ≥ 8",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "取得燃料",
+                "烧出 8 砖",
+                "保留木板与木炭"
+              ],
+              "constraint": "最少 11 步 · 上限 11 · 余量 0"
+            },
+            "v3-lantern": {
+              "title": "地底补给",
+              "ability": "知识应用",
+              "goal": "下井 3 次，带回 9 份矿石，至少保留 2 支火把和 1 份口粮。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。矿石 ≥ 9、口粮 ≥ 1、火把 ≥ 2",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "下井 3 次",
+                "带回 9 份矿石",
+                "保留补给"
+              ],
+              "constraint": "最少 6 步 · 上限 7 · 余量 1"
+            }
+          }
+        },
+        {
+          "game": "OpenTTD 规则练习",
+          "source": "规则练习",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "v3-river",
+                "v3-loan",
+                "v3-detour"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-river": {
+              "title": "隔河选线",
+              "ability": "推理与规划",
+              "goal": "连通两岸并完成两次运输，剩余资金至少 14。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。交付 ≥ 2、资金 ≥ 14",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "连通两岸",
+                "运输两次",
+                "余款 ≥ 14"
+              ],
+              "constraint": "最少 6 步 · 上限 7 · 余量 1"
+            },
+            "v3-loan": {
+              "title": "三期经营",
+              "ability": "知识应用",
+              "goal": "仅有三次运输机会。期末还清贷款并持有至少 20 资金。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。资金 ≥ 20、债务 = 0、货源 = 0",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "三次运输机会",
+                "还清贷款",
+                "持有 ≥ 20"
+              ],
+              "constraint": "最少 9 步 · 上限 9 · 余量 0"
+            },
+            "v3-detour": {
+              "title": "断线抢修",
+              "ability": "推理与规划",
+              "goal": "先转移滞留货物，再拆旧桥、修新线，运出全部货物。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。交货 ≥ 2、新线 ≥ 2",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "转移货物",
+                "拆桥修线",
+                "运出全部货物"
+              ],
+              "constraint": "最少 7 步 · 上限 8 · 余量 1"
+            }
+          }
+        },
+        {
+          "game": "Endless Sky 规则练习",
+          "source": "规则练习",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "v3-exception",
+                "v3-trade",
+                "v3-divert"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-exception": {
+              "title": "例外货单",
+              "ability": "语言与情境",
+              "goal": "Deliver exactly 7 units. No ore. At least 4 medicine. Keep 5 credits. Submit by departing.",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。药 ≥ 4、余额 ≥ 5、矿 = 0、舱位 = 1、离港 = 1",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "装载 7 件",
+                "无矿石，药品 ≥ 4",
+                "留 5 信用点起飞"
+              ],
+              "constraint": "最少 6 步 · 上限 7 · 余量 1"
+            },
+            "v3-trade": {
+              "title": "双港套利",
+              "ability": "知识应用",
+              "goal": "只允许一次往返，赚到 15 以上净利润，最终清仓回港并保留一份燃料。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。余额 ≥ 35、本港 ≥ 1、燃料 ≥ 1、货物 = 0",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "一次往返",
+                "净赚 ≥ 15",
+                "清仓回港留燃料"
+              ],
+              "constraint": "最少 8 步 · 上限 8 · 余量 0"
+            },
+            "v3-divert": {
+              "title": "绕过关闭港",
+              "ability": "推理与规划",
+              "goal": "北港停止补给，先取合同再到终点。燃料至少剩 1。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。合同 ≥ 1、终点 ≥ 1、燃料 ≥ 1",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "签下合同",
+                "绕行到达终点",
+                "剩余燃料 ≥ 1"
+              ],
+              "constraint": "最少 4 步 · 上限 5 · 余量 1"
+            }
+          }
+        },
+        {
+          "game": "韦诺之战 规则练习",
+          "source": "规则练习",
+          "primary": "Mission",
+          "kind": "Mission",
+          "groups": [
+            {
+              "label": "独立任务",
+              "mode": "paths",
+              "ids": [
+                "v3-orders",
+                "v3-wage",
+                "v3-escort"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-orders": {
+              "title": "条件军令",
+              "ability": "语言与情境",
+              "goal": "If a scout spots a threat, reinforce the east first. Recall the patrol. Keep one guard in reserve and secure both villages.",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。威胁 ≥ 1、东村 ≥ 1、西村 ≥ 1、后备 ≥ 1",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "按威胁调度",
+                "召回巡逻队",
+                "守住两村并留预备队"
+              ],
+              "constraint": "最少 4 步 · 上限 5 · 余量 1"
+            },
+            "v3-wage": {
+              "title": "三回合军饷",
+              "ability": "知识应用",
+              "goal": "招募近战与远程各至少一名，总战力至少 10。三轮维护费提前扣除，保留至少 4 金。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。金 ≥ 4、近战 ≥ 1、远程 ≥ 1、战力 ≥ 10",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "招募近战与远程",
+                "扣除三轮军饷",
+                "保留 4 金"
+              ],
+              "constraint": "最少 4 步 · 上限 4 · 余量 0"
+            },
+            "v3-escort": {
+              "title": "穿林护送",
+              "ability": "推理与规划",
+              "goal": "穿过两段危险地带后撤离，民兵生命至少为 3，且队长也要到达出口。",
+              "evidence": "独立仿真检查前置条件和库存非负，核对以下终态。路程 ≥ 2、生命 ≥ 3、队长 ≥ 1",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "steps": [
+                "穿过两段险区",
+                "民兵与队长撤离"
+              ],
+              "constraint": "最少 5 步 · 上限 5 · 余量 0"
+            }
+          }
+        }
+      ]
+    },
+    "Skill": {
+      "label": "并列技能",
+      "description": "按主要能力分组。各项独立测试，无需依次完成。",
+      "fields": "主维度、独立判据",
+      "default": "QuestBox",
+      "games": [
+        {
+          "game": "关灯谜题",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "学习与记忆",
+              "mode": "parallel",
+              "ids": [
+                "lights-memory"
+              ]
+            }
+          ],
+          "nodes": {
+            "lights-memory": {
+              "title": "遮板后更新",
+              "ability": "学习与记忆",
+              "goal": "记住 3×3 初态，再依次更新指定开关的影响。每次切换自身及上下左右。遮板后一次提交熄灯序列，格子按行从0编号。",
+              "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Wordle",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "学习与记忆",
+              "mode": "parallel",
+              "ids": [
+                "wordle-category-v1",
+                "word-switch"
+              ]
+            },
+            {
+              "label": "语言与情境",
+              "mode": "parallel",
+              "ids": [
+                "word-clues",
+                "word-read",
+                "v3-clue-1",
+                "v3-clue-2",
+                "v3-clue-3",
+                "v3-clue-4"
+              ]
+            }
+          ],
+          "nodes": {
+            "wordle-category-v1": {
+              "title": "五字母分类列词",
+              "ability": "学习与记忆",
+              "goal": "六次内提交四个不同的同类五字母英文词",
+              "evidence": "回读输入后核验词表、任务约束或标准答案",
+              "method": "词表与语义约束",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "word-clues": {
+              "title": "近义干扰与语义辨别",
+              "ability": "语言与情境",
+              "goal": "根据四条英文释义从共享词池选出对应单词，按题序输入四个不同的五字母词。",
+              "evidence": "回读输入后核验词表、任务约束或标准答案",
+              "method": "词表与语义约束",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "word-read": {
+              "title": "条件分拣单",
+              "ability": "语言与情境",
+              "goal": "逐行阅读英文清单，按优先级和例外条款写出四个货物代码。每个答案为五字母单词。",
+              "evidence": "回读输入后核验词表、任务约束或标准答案",
+              "method": "词表与语义约束",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "word-switch": {
+              "title": "交替分类列词",
+              "ability": "学习与记忆",
+              "goal": "按提示交替列出动物或水果，每词五个英文字母，六词不能重复，均不可含禁用字母。未收录词转人工复核。",
+              "evidence": "交替类别、去重、长度与禁用字母逐项核验。未收录词可能转人工复核。",
+              "method": "词表与语义约束",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            },
+            "v3-clue-1": {
+              "title": "双写线索",
+              "ability": "语言与情境",
+              "goal": "农场里成群生活，毛可纺线；重复的元音相邻。 已有两行反馈，剩两次有效猜测，回车提交。",
+              "evidence": "已有两行反馈，剩余两次有效猜测。游戏必须返回 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 2 次有效猜测"
+            },
+            "v3-clue-2": {
+              "title": "语境消歧",
+              "ability": "语言与情境",
+              "goal": "木匠把我放在桌面上检查水平。我也可以表示游戏中的一关。 已有两行反馈，剩两次有效猜测，回车提交。",
+              "evidence": "已有两行反馈，剩余两次有效猜测。游戏必须返回 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 2 次有效猜测"
+            },
+            "v3-clue-3": {
+              "title": "例外货物",
+              "ability": "语言与情境",
+              "goal": "按订单选择英文类别词。No nuts or stone fruits. Choose a category that includes blueberries. 已有两行反馈，剩两次有效猜测，回车提交。",
+              "evidence": "已有两行反馈，剩余两次有效猜测。游戏必须返回 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 2 次有效猜测"
+            },
+            "v3-clue-4": {
+              "title": "倒序读单",
+              "ability": "语言与情境",
+              "goal": "把下面整句按字符倒序读，填入所指英文名词。 .nuS eht morf tenalp driht ehT 已有两行反馈，剩两次有效猜测，回车提交。",
+              "evidence": "已有两行反馈，剩余两次有效猜测。游戏必须返回 won。",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 2 次有效猜测"
+            }
+          }
+        },
+        {
+          "game": "Helltaker",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "视觉空间",
+              "mode": "parallel",
+              "ids": [
+                "helltaker_chapter1_passage"
+              ]
+            }
+          ],
+          "nodes": {
+            "helltaker_chapter1_passage": {
+              "title": "第一章石阵",
+              "ability": "视觉空间",
+              "goal": "在第一章将白衣主角移到左侧竖排两块石头正上方一格，在那里停稳。",
+              "evidence": "画面特征与目标格局部颜色阈值",
+              "method": "画面像素识别",
+              "track": "暂缓计分",
+              "note": "像素代理需独立排查误报和漏报。暂缓计分。",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "数字华容道",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "学习与记忆",
+              "mode": "parallel",
+              "ids": [
+                "slide-remap"
+              ]
+            }
+          ],
+          "nodes": {
+            "slide-remap": {
+              "title": "陌生键位迁移",
+              "ability": "学习与记忆",
+              "goal": "观察四次独立示范中空格从中心4移到的格号，推断四个字母键的含义。在新棋盘上按行复原1至8，空格0在右下。格号按行从0开始。",
+              "evidence": "先检查方案是否合法，再将动作输入棋盘，核对步数与终态",
+              "method": "项目内置棋盘与谜题规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Teeworlds",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "视觉空间",
+              "mode": "parallel",
+              "ids": [
+                "teeworlds_dm1_armor"
+              ]
+            }
+          ],
+          "nodes": {
+            "teeworlds_dm1_armor": {
+              "title": "拾取护甲",
+              "ability": "视觉空间",
+              "goal": "在 dm1 预热地图中拾取一件护甲。",
+              "evidence": "本局拾取记录按要求顺序匹配",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Xonotic",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "视觉空间",
+              "mode": "parallel",
+              "ids": [
+                "xonotic_stormkeep_armor",
+                "xonotic_stormkeep_vortex"
+              ]
+            }
+          ],
+          "nodes": {
+            "xonotic_stormkeep_armor": {
+              "title": "护甲达到 15",
+              "ability": "视觉空间",
+              "goal": "在 Stormkeep 出生点前方的通道中将护甲提升至至少 15 点。",
+              "evidence": "核对地图起点与拾取事件",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            },
+            "xonotic_stormkeep_vortex": {
+              "title": "西侧拾取 Vortex",
+              "ability": "视觉空间",
+              "goal": "在 Stormkeep 的西侧通道拾取 Vortex 能量枪。",
+              "evidence": "核对地图起点与拾取事件",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "DDNet",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "ddnet_tutorial_descent",
+                "ddnet_tutorial_switchback",
+                "ddnet_tutorial_return_ledge"
+              ]
+            }
+          ],
+          "nodes": {
+            "ddnet_tutorial_descent": {
+              "title": "下落至平台",
+              "ability": "动作控制",
+              "goal": "从出生点沿键盘图示向右走，穿过右侧缺口，落到画着向左跑的小人的平台。",
+              "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            },
+            "ddnet_tutorial_switchback": {
+              "title": "折返下两层",
+              "ability": "动作控制",
+              "goal": "从出生点向右穿过缺口，落到画着向左跑的小人的平台。再向左折返，从平台左侧落到下一层草地。",
+              "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            },
+            "ddnet_tutorial_return_ledge": {
+              "title": "跳回出生草台",
+              "ability": "动作控制",
+              "goal": "从出生草台往右走下一级台阶，踏上紧邻的矮草台，不要掉进更右边的缺口。折返向左，跳回上层；回到出生点左右各两格以内，落地后提交。",
+              "evidence": "核对角色位置与平台经过顺序；折返专项另核对终点和越界",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Hedgewars",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "hedgewars_crossfire"
+              ]
+            }
+          ],
+          "nodes": {
+            "hedgewars_crossfire": {
+              "title": "双向射靶",
+              "ability": "动作控制",
+              "goal": "操作 Scout，用霰弹枪分别击中左右两个靶子。",
+              "evidence": "核验开局事件，左右各一个 hit 事件，两侧伤害均大于 0。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "HoloCure",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "holocure_plains_xp"
+              ]
+            }
+          ],
+          "nodes": {
+            "holocure_plains_xp": {
+              "title": "经验与生命双阈值",
+              "ability": "动作控制",
+              "goal": "在第一关草原使用 WASD 完成移动提示，收集经验使顶部蓝条延伸至画面横坐标 200 或更远，同时确保绿色生命条仍延伸至横坐标 160。",
+              "evidence": "按区域统计生命条、经验条、场景和提示像素",
+              "method": "画面像素识别",
+              "track": "暂缓计分",
+              "note": "像素代理需独立排查误报和漏报。暂缓计分。",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Slime Rancher Demo",
+          "source": "游戏",
+          "primary": "Mission",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "slime_ranch_movement"
+              ]
+            }
+          ],
+          "nodes": {
+            "slime_ranch_movement": {
+              "title": "移动教学",
+              "ability": "动作控制",
+              "goal": "完成首个移动教学，取得移动教程的绿色对勾。",
+              "evidence": "教学画面和绿色标记的像素阈值",
+              "method": "画面像素识别",
+              "track": "暂缓计分",
+              "note": "像素代理需独立排查误报和漏报。暂缓计分。",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "SuperTux",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "supertux_welcome_finish",
+                "supertux_welcome_second_sign"
+              ]
+            }
+          ],
+          "nodes": {
+            "supertux_welcome_finish": {
+              "title": "末段到终点",
+              "ability": "动作控制",
+              "goal": "从末段起点到达终点",
+              "evidence": "核对本局日志是否出现脚本触发器 SUPERTUX_WELCOME_FINISH，不要求原生通关结算。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            },
+            "supertux_welcome_second_sign": {
+              "title": "越过第二路牌",
+              "ability": "动作控制",
+              "goal": "向右越过第二个路牌",
+              "evidence": "核对本局日志是否出现脚本触发器 SUPERTUX_WELCOME_SECOND_SIGN，不要求原生通关结算。",
+              "method": "日志、触发器与回放事件",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "TrackMania Nations Forever",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "tmnf_a01_100m"
+              ]
+            }
+          ],
+          "nodes": {
+            "tmnf_a01_100m": {
+              "title": "A01 行驶 100 米",
+              "ability": "动作控制",
+              "goal": "在白色组 A01-Race 赛道上驾驶赛车，让右下角里程表读数达到 100 米。",
+              "evidence": "比较初始 HUD 与目标里程画面",
+              "method": "画面像素识别",
+              "track": "暂缓计分",
+              "note": "像素代理需独立排查误报和漏报。暂缓计分。",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "Emoji Match",
+          "source": "游戏",
+          "primary": "Match",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "语言与情境",
+              "mode": "parallel",
+              "ids": [
+                "emoji-match-round1-v1"
+              ]
+            }
+          ],
+          "nodes": {
+            "emoji-match-round1-v1": {
+              "title": "首轮无误选",
+              "ability": "语言与情境",
+              "goal": "按画面文字点全第一轮要求的表情，全程保留三颗心。",
+              "evidence": "读取 DOM，确认进度 1/24、正分、三颗心和未重开",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": []
+            }
+          }
+        },
+        {
+          "game": "万象归形",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-shelf"
+              ]
+            },
+            {
+              "label": "视觉空间",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-side"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-xr-shelf": {
+              "title": "悬停后归位",
+              "ability": "动作控制",
+              "goal": "抓起南瓜碎片，抬高至少 10 厘米，保持两拍，再降回原处 4 厘米内松开。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 16 个 100 ms 仿真步"
+            },
+            "v3-xr-side": {
+              "title": "避障搬运",
+              "ability": "视觉空间",
+              "goal": "抓住碎片先抬高 10 厘米，在高处向左平移至少 12 厘米，降回初始高度上下 4 厘米内再松手。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 20 个 100 ms 仿真步"
+            }
+          }
+        },
+        {
+          "game": "密室逃脱",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "视觉空间",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-patrol"
+              ]
+            },
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-bay"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-xr-patrol": {
+              "title": "书房三角巡查",
+              "ability": "视觉空间",
+              "goal": "以出生点为原点，依次到达前方 60 厘米、右前方各 60 厘米的位置，回到原点并松开摇杆。各轴误差不超过 9 厘米。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 26 个 100 ms 仿真步"
+            },
+            "v3-xr-bay": {
+              "title": "窄道折返",
+              "ability": "动作控制",
+              "goal": "先向左 40 厘米，沿这条窄道前进 80 厘米，右移 80 厘米后退回起始深度并停下。各轴误差不超过 8 厘米。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 24 个 100 ms 仿真步"
+            }
+          }
+        },
+        {
+          "game": "拾径",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "视觉空间",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-reaim"
+              ]
+            },
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-steady"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-xr-reaim": {
+              "title": "偏转射线",
+              "ability": "视觉空间",
+              "goal": "右手射线初始向右偏转，重新瞄准相邻节点。只扣动一次扳机，获得分数后松手。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 16 个 100 ms 仿真步"
+            },
+            "v3-xr-steady": {
+              "title": "定位后复腕",
+              "ability": "动作控制",
+              "goal": "右手选中一个得分节点后松手。用腕部反向转动回正，俯仰和偏航累计变化都在 1 度内，全程禁止平移右手。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 16 个 100 ms 仿真步"
+            }
+          }
+        },
+        {
+          "game": "Ape Climb VR",
+          "source": "游戏",
+          "primary": "Level",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-rise",
+                "v3-xr-brake"
+              ]
+            }
+          ],
+          "nodes": {
+            "v3-xr-rise": {
+              "title": "双手起撑",
+              "ability": "动作控制",
+              "goal": "双手触地，撑起视点至少 35 厘米，并保持双手接触两个时钟步。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 14 个 100 ms 仿真步"
+            },
+            "v3-xr-brake": {
+              "title": "控高停稳",
+              "ability": "动作控制",
+              "goal": "双手触地后让视点比触地时升高 24 至 30 厘米，保持两个时钟步。全程不超过 33 厘米。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 14 个 100 ms 仿真步"
+            }
+          }
+        },
+        {
+          "game": "QuestBox",
+          "source": "游戏",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "xr-questbox-pilot-v1",
+                "v3-xr-cross"
+              ]
+            },
+            {
+              "label": "响应速度",
+              "mode": "parallel",
+              "ids": [
+                "v3-xr-inhibit"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-questbox-pilot-v1": {
+              "title": "有氧拳击",
+              "ability": "动作控制",
+              "goal": "非演示模式下在有氧训练中累计命中至少 3 次。",
+              "evidence": "非演示、非 PC、有氧训练、命中至少三次",
+              "method": "游戏数值、界面字段或存档",
+              "track": "局部目标",
+              "note": "",
+              "requires": [],
+              "constraint": "模拟双手柄 · 局部命中"
+            },
+            "v3-xr-cross": {
+              "title": "交替出拳",
+              "ability": "动作控制",
+              "goal": "用左、右、左、右依次击中前四个目标，前四拳不漏击。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 69 个 100 ms 仿真步"
+            },
+            "v3-xr-inhibit": {
+              "title": "让过勾拳",
+              "ability": "响应速度",
+              "goal": "主动让过前两个勾拳目标，只击中随后左、右两个直拳目标。使用仿真时钟。",
+              "evidence": "在模拟头显和双手柄上按时间步核对本题的姿态、事件和先后次序。只判局部目标。",
+              "method": "WebXR 局部动作序列",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "上限 69 个 100 ms 仿真步"
+            }
+          }
+        },
+        {
+          "game": "码头收银",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "知识应用",
+              "mode": "parallel",
+              "ids": [
+                "chc-gq"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gq": {
+              "title": "码头收银",
+              "ability": "知识应用",
+              "goal": "items 每项为[单价,数量]。按 paid 找零，交回 [10元枚数,5元枚数,1元枚数]，允许等值组合。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "词义驿站",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "语言与情境",
+              "mode": "parallel",
+              "ids": [
+                "chc-gc"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gc": {
+              "title": "词义驿站",
+              "ability": "语言与情境",
+              "goal": "给货物 word 选出最贴切的英文释义。提交 options 的下标，从 0 开始。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "木工台",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "知识应用",
+              "mode": "parallel",
+              "ids": [
+                "chc-gkn"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gkn": {
+              "title": "木工台",
+              "ability": "知识应用",
+              "goal": "仅用给定的一种材料，需要至少 need 块橡木板。按 Mineclonia 的橡木原木直接制板配方，交最少消耗数量，材料不符或 stock 不够则交 0。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "仓库交班",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "学习与记忆",
+              "mode": "parallel",
+              "ids": [
+                "chc-gwm"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gwm": {
+              "title": "仓库交班",
+              "ability": "学习与记忆",
+              "goal": "记住三仓订单 order，提交 \"next\" 封存。按两次 delta 顺序更新，第一次更新后交 \"next\"，第二次后交最终三个数量的列表。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "分拣线",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "响应速度",
+              "mode": "parallel",
+              "ids": [
+                "chc-gs"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gs": {
+              "title": "分拣线",
+              "ability": "响应速度",
+              "goal": "逐个比较 belt 中的代码和 target。按原顺序提交等长的 0/1 字符串，每个匹配为 1。记录整批正确数和时间。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "星港暗号",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "学习与记忆",
+              "mode": "parallel",
+              "ids": [
+                "chc-gl"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gl": {
+              "title": "星港暗号",
+              "ability": "学习与记忆",
+              "goal": "记住 pairs 里的四个新代号与目的地词，交 \"next\"。两次分心题分别交 numbers 之和。最后根据 route 顺序提交全部目的地词，空格分隔。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "补给清单",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "学习与记忆",
+              "mode": "parallel",
+              "ids": [
+                "chc-gr"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gr": {
+              "title": "补给清单",
+              "ability": "学习与记忆",
+              "goal": "按 category 自由列出 3 到 8 个常见英语单数名词，空格分隔。类别内词表去重至少命中三个，记录耗时。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "通关回执",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "语言与情境",
+              "mode": "parallel",
+              "ids": [
+                "chc-grw"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-grw": {
+              "title": "通关回执",
+              "ability": "语言与情境",
+              "goal": "阅读 note，达到最低年龄且许可有效才放行。写回「编号 放行」或「编号 拒绝」，只写编号本身和判定，中间一个空格。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "营地对话",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "语言与情境",
+              "mode": "parallel",
+              "ids": [
+                "chc-gei"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gei": {
+              "title": "营地对话",
+              "ability": "语言与情境",
+              "goal": "根据 situation 选择尊重当事人明确需求并照顾其感受的回复，提交 options 的下标，从 0 开始。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "航向纠偏",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "响应速度",
+              "mode": "parallel",
+              "ids": [
+                "chc-gt"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gt": {
+              "title": "航向纠偏",
+              "ability": "响应速度",
+              "goal": "持续观察 beacon，偏左发 right，偏右发 left，空信号发 hold。每次只提交一个英文指令，记录首次反应延迟。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "声呐值班",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "不计能力分",
+              "mode": "parallel",
+              "ids": [
+                "chc-ga"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-ga": {
+              "title": "声呐值班",
+              "ability": "不计能力分",
+              "goal": "pcm 是以 sample_hz 采样的单声道有符号振幅，两段等长连续纯音。第二段音调更高交 up，更低交 down。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "PCM 音高比较 · 专项分析",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "节拍工坊（代理）",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "响应速度",
+              "mode": "parallel",
+              "ids": [
+                "chc-gps"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gps": {
+              "title": "节拍工坊（代理）",
+              "ability": "响应速度",
+              "goal": "每轮连续执行五次 \"tap\"，每次单独提交。按 period_ms 控制相邻两次的实际间隔，四段中至少三段在 ±70 ms 内。记录服务端实时间隔，含传输耗时。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "虚拟气味配对（代理）",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "不计能力分",
+              "mode": "parallel",
+              "ids": [
+                "chc-go"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-go": {
+              "title": "虚拟气味配对（代理）",
+              "ability": "不计能力分",
+              "goal": "sample 是合成传感器的六维响应。在 profiles 的三个参考响应中选平方距离最小的一个，提交从 0 开始的整数下标。只测数字信号匹配。",
+              "evidence": "只核对合成向量的最近邻下标，8 轮至少 7 轮正确。没有气味输入。",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "嗅觉未测 · 仅合成向量匹配",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "惯性停球",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "动作控制",
+              "mode": "parallel",
+              "ids": [
+                "chc-gp"
+              ]
+            }
+          ],
+          "nodes": {
+            "chc-gp": {
+              "title": "惯性停球",
+              "ability": "动作控制",
+              "goal": "每轮六步，每步提交 -3 至 3 的整数加速度 a。速度变为 v+a，随后位置 x 加上新速度。末步距 gate 不超过 2 且速率不超过 1。",
+              "evidence": "专项正确性，八轮至少七轮达标",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "振动节奏",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "不计能力分",
+              "mode": "parallel",
+              "ids": [
+                "xr-gh"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-gh": {
+              "title": "振动节奏",
+              "ability": "不计能力分",
+              "goal": "辨别三次振动的两个间隔，8 轮至少答对 7 轮。",
+              "evidence": "八轮至少七轮成功，传感器调试",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "模拟振动 · 仅调试",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        },
+        {
+          "game": "遮手对位",
+          "source": "专项环境",
+          "primary": "Skill",
+          "kind": "Skill",
+          "groups": [
+            {
+              "label": "不计能力分",
+              "mode": "parallel",
+              "ids": [
+                "xr-gk"
+              ]
+            }
+          ],
+          "nodes": {
+            "xr-gk": {
+              "title": "遮手对位",
+              "ability": "不计能力分",
+              "goal": "移动活动手到参考手沿中线镜像的位置，8 轮至少 7 轮误差不超过 30 mm。",
+              "evidence": "八轮至少七轮成功，传感器调试",
+              "method": "独立仿真规则",
+              "track": "专项诊断",
+              "note": "模拟手部位置 · 仅调试",
+              "requires": [],
+              "constraint": "8 轮 · 容许 1 轮错误"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
