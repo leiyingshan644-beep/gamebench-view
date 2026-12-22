@@ -19,26 +19,26 @@ main{display:grid;grid-template-columns:255px minmax(0,1fr);gap:24px;padding:18p
 </style></head>
 <body>
 <header><nav aria-label="主导航"><a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a><a href="games.html">游戏库</a><a href="tasks.html">任务总表</a><a href="monitor.html">实验结果</a><strong>论文全文</strong></nav></header>
-<main><aside><div class="tag">ICML 2027　/　V0.2.5</div>
+<main><aside><div class="tag">ICML 2027　/　V0.2.6</div>
 <h1>GUA-Bench</h1><p class="subject">在游戏中评测视觉语言智能体的类人感知与行动能力</p>
 <div class="status">讨论稿 · 9 页 · 人类对照待测</div>
 <div class="label">按页阅读</div><div id="toc">
 <a href="#p1"><span>01</span>摘要与八维主图</a>
 <a href="#p2"><span>02</span>17 项基准对比</a>
-<a href="#p3"><span>03</span>任务分布与难度</a>
-<a href="#p4"><span>04</span>实验协议与任务覆盖</a>
-<a href="#p5"><span>05</span>模型结果与人类对照</a>
-<a href="#p6"><span>06</span>八维实验设计与结论</a>
-<a href="#p7"><span>07</span>影响声明与参考文献</a>
+<a href="#p3"><span>03</span>早期任务分布与难度</a>
+<a href="#p4"><span>04</span>AMP1 八维实验主表</a>
+<a href="#p5"><span>05</span>结果分析与早期对照</a>
+<a href="#p6"><span>06</span>八维实验与人类研究设计</a>
+<a href="#p7"><span>07</span>结论、影响与参考文献</a>
 <a href="#p8"><span>08</span>参考文献（续）</a>
 <a href="#p9"><span>09</span>任务示例与数据审计</a>
 </div>
-<div class="label">数据范围</div><p class="detail">表 1 按 <a href="https://github.com/leiyingshan644-beep/gamebench-view/blob/202db59687cff361aa24caed1f05055b4f8b10f8/chc-expanded-v3.1.json">v3.1 目录</a>统计，36 款游戏共 121 关，另有 31 项仿真。其中 <a href="vr.html">5 款 WebXR 游戏</a>共 15 关，使用虚拟手柄。实验沿用 76 项快照，57 项进入基线，21 项配对有效。</p>
-<div class="actions"><a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/71459ed4a13f27c59569ef028837624d5d5ca8a9">实验快照 ↗</a><a href="paper.pdf?v=025" download="GUA-Bench-v0.2.5.pdf">下载 PDF ↓</a></div></aside>
+<div class="label">数据范围</div><p class="detail">表 2 汇总 <a href="monitor.html?run=amp1-current&amp;axis=8">AMP1 v4 × Qwen3.8-Flash</a> 的 152 项记录，141 项纳入维度计分，非视觉感知暂无合格成绩。表 3、4 沿用<a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/71459ed4a13f27c59569ef028837624d5d5ca8a9">早期配对实验</a>。</p>
+<div class="actions"><a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/854805c9dbed170ed6fd233c5819297360ead5fa">主表数据 ↗</a><a href="paper.pdf?v=026" download="GUA-Bench-v0.2.6.pdf">下载 PDF ↓</a></div></aside>
 <section class="viewer" aria-label="论文阅读器"><div class="bar"><div class="modes"><button id="pages" aria-pressed="true">逐页阅读</button><button id="pdf" aria-pressed="false">内嵌 PDF</button></div>
 <div class="tools"><button id="prev" aria-label="上一页">←</button><span id="pageNo" aria-live="polite">1 / 9</span><button id="next" aria-label="下一页">→</button></div>
-<a class="file" target="_blank" rel="noopener" href="paper.pdf?v=025">打开 PDF ↗</a></div>
-<div id="reader" tabindex="0"><img class="sheet" src="paper-pages/p-1.png?v=025" alt="GUA-Bench 论文第 1 页，摘要与八维主图"></div>
+<a class="file" target="_blank" rel="noopener" href="paper.pdf?v=026">打开 PDF ↗</a></div>
+<div id="reader" tabindex="0"><img class="sheet" src="paper-pages/p-1.png?v=026" alt="GUA-Bench 论文第 1 页，摘要与八维主图"></div>
 <div class="bottom">页面由 LaTeX 编译的 PDF 生成。点击页面可放大，切换到内嵌 PDF 可选取文字。</div>
 </section></main>
 <script>
@@ -50,12 +50,12 @@ function draw(){
  const t=links[current-1];if(innerWidth<=760)$('toc').scrollLeft=t.offsetLeft-16;
  $('pageNo').textContent=current+' / '+links.length;$('prev').disabled=current===1;$('next').disabled=current===links.length;
  $('pages').setAttribute('aria-pressed',String(mode==='pages'));$('pdf').setAttribute('aria-pressed',String(mode==='pdf'));
- const url='paper.pdf?v=025#page='+current+'&zoom=page-width';
+ const url='paper.pdf?v=026#page='+current+'&zoom=page-width';
  document.querySelector('.file').href=url;
  if(mode==='pdf'){
  const iframe=document.createElement('iframe');iframe.title='GUA-Bench 完整 PDF';iframe.src=url;reader.replaceChildren(iframe);
  }else{
- const img=new Image();img.className='sheet';img.alt='第 '+current+' 页 '+t.innerText;img.src='paper-pages/p-'+current+'.png?v=025';
+ const img=new Image();img.className='sheet';img.alt='第 '+current+' 页 '+t.innerText;img.src='paper-pages/p-'+current+'.png?v=026';
  img.onclick=e=>{const box=img.getBoundingClientRect(),x=(e.clientX-box.left)/box.width,y=(e.clientY-box.top)/box.height;img.classList.toggle('large');reader.scrollTo(img.clientWidth*x-reader.clientWidth/2,img.clientHeight*y-reader.clientHeight/2)};
  reader.replaceChildren(img);reader.scrollTo(0,0);
  }
