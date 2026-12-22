@@ -44,7 +44,7 @@ nav .actions,.actions{gap:10px;font-size:13px}section{padding:12px}.tabs,.filter
 #planbar[hidden]{display:none}#planbar select{font-size:14px}
 #planbar a{margin-left:auto}.body code{overflow-wrap:anywhere}.box{overflow-wrap:anywhere}
 </style>
-<header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="monitor.html">实验结果</a><a href="coverage.html">任务覆盖</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="monitor.html?run=webxr-amp1">WebXR 轨迹 ↗</a></div></nav></header>
+<header><nav><b>GAMEBENCH　/　CHC</b><div class="actions"><a href="evaluation.html">判分与难度</a><a href="monitor.html">实验结果</a><a href="coverage.html">任务覆盖</a><a href="challenge.html">进阶关卡 ↗</a><a href="games.html">游戏库 ↗</a><a href="practice.html">仿真试玩 ↗</a><a href="monitor.html?run=webxr-amp1">WebXR 轨迹 ↗</a></div></nav></header>
 <main><h1>18 个领域的扩展任务总表</h1>
 <p>36 款游戏、121 个游戏关卡、31 项仿真，共 152 项。这里按历史标签整理。非视觉感知 7 项仅供查阅，嗅觉未测。<a href="monitor.html?axis=18#perception">查看计分资格</a>。展开每行可查看任务 ID、试玩和已部署游戏的接入进度。</p>
 <p style="margin-top:8px">已纳入目录和已完成模型评测分别统计。<a href="vr.html">VR 关卡与设计</a>　<a href="levels.html">原版进阶试玩</a>　<a href="v3.html">V3 新增 53 项</a>　<a href="monitor.html">按能力查看原成绩</a></p><div class="stats">
@@ -88,7 +88,7 @@ if(params.has('q')){tab='tasks';$('q').value=params.get('q')}
 if(params.has('domain')){tab='tasks';$('domain').value=params.get('domain')}
 const tests=r=>'<div class="checks">'+[['验收条件',r.pass_test],['反例与对照',r.control],['需留证据',r.proof],['当前限制',r.blocker]].map(([a,b])=>'<p><b>'+a+'</b>　'+esc(b)+'</p>').join('')+'</div>';
 function taskBody(t){
- return '<div class="box"><div class="row"><b>'+esc(game(t)?t.game+' · '+t.title:t.title)+'</b>'+link(t)+'</div><p>'+pill(t.ability)+'　'+esc(groups[t.group])+' · '+esc(t.stage)+'</p><p>'+esc(t.goal)+'</p><p>'+esc(t.detail)+' '+esc(t.limit)+'</p>'+(t.plan?tests(t.plan):'')+'<code>'+t.id+'　/　'+esc(t.gateway)+'</code></div>'
+ return '<div class="box"><div class="row"><b>'+esc(game(t)?t.game+' · '+t.title:t.title)+'</b>'+link(t)+'<a href="evaluation.html?task='+encodeURIComponent(t.id)+'">判分与难度 ↗</a></div><p>'+pill(t.ability)+'　'+esc(groups[t.group])+' · '+esc(t.stage)+'</p><p>'+esc(t.goal)+'</p><p>'+esc(t.detail)+' '+esc(t.limit)+'</p>'+(t.plan?tests(t.plan):'')+'<code>'+t.id+'　/　'+esc(t.gateway)+'</code></div>'
 }
 function queueBody(r){
  return '<div class="box"><div class="row"><b>'+esc(r.name)+'</b><a href="intake.csv" download>接入记录</a></div><p>'+pill(r.priority+' · '+r.state,r.task_id?'':'pending')+'　'+esc(r.type)+' · '+esc(r.stage)+(r.bytes?' · '+(r.bytes/1e6).toFixed(1)+' MB':'')+'</p><p>'+esc(r.evidence)+'</p>'+tests(r)+(r.task_id?'<code>'+esc(r.task_id)+'　/　'+esc(tasks.find(t=>t.id===r.task_id).gateway)+'</code>':'<p>下一步　'+esc(r.next)+'</p>')+'</div>'

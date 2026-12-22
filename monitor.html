@@ -109,7 +109,7 @@ nav{max-width:1580px;padding:0 28px;gap:19px}
 </aside>
 <div style="min-width:0">
 <div class="line"><h1>实验结果</h1><small id="asof"></small></div>
-<div class="views"><a href="native-v4.html">V4 原生评测</a><a href="v3.html">V3 试玩</a><a aria-current="page" href="monitor.html">实验分数</a><a href="coverage.html">任务覆盖</a><a href="coverage.html?view=versions">版本对应</a></div>
+<div class="views"><a href="evaluation.html">判分与难度</a><a href="native-v4.html">V4 原生评测</a><a href="v3.html">V3 试玩</a><a aria-current="page" href="monitor.html">实验分数</a><a href="coverage.html">任务覆盖</a><a href="coverage.html?view=versions">版本对应</a></div>
 <div class="switch" id="presets" role="group" aria-label="成绩范围"></div>
 <div class="line"><label>实验档案　<select id="source"></select></label><a class="btn" href="replay.html">AMP1 · 99 项设备回放</a>　<a class="btn" style="color:#86e4c1" href="v3-replay.html">V3 · 53 项回放</a><a id="chc" class="btn" href="chc.html">查看当时的 CHC 映射</a></div>
 <p class="muted" id="desc"></p><a id="revision"></a>
@@ -133,7 +133,7 @@ nav{max-width:1580px;padding:0 28px;gap:19px}
 <div class="filters"><input id="query" type="search" placeholder="搜索游戏或任务 ID" aria-label="搜索游戏或任务 ID"><select id="type" aria-label="任务类型"></select><select id="state" aria-label="结果筛选"></select><button id="reset">清除筛选</button><small id="count" aria-live="polite"></small></div>
 <div class="scroll" id="tasks"><table aria-label="任务明细" id="rows"></table><p id="empty" hidden>没有匹配的任务。可清除筛选或切换实验档案。</p></div>
 </section>
-<section class="panel" id="attempts" hidden><div class="line"><h2 id="attempt-title"></h2><a class="btn" id="link">本题分享链接</a></div>
+<section class="panel" id="attempts" hidden><div class="line"><h2 id="attempt-title"></h2><a class="btn" id="scorer" hidden>本题判分与难度 ↗</a><a class="btn" id="link">本题分享链接</a></div>
 <div id="attempt-rows"></div>
 <div id="xr" hidden><div class="xr-head">
       <label>本题记录　<select id="xr-run"></select></label>
@@ -621,6 +621,8 @@ function focusTask(t,scroll=true,params=new URLSearchParams()){
    content.append(div);
  });
  for(const row of $("rows").tBodies[0].rows)row.classList.toggle("selected",filtered[row.sectionRowIndex]===t);
+ $("scorer").hidden=!allTasks.some(r=>r.task_id===t.id);
+ $("scorer").href="evaluation.html?task="+encodeURIComponent(t.id);
  $("link").href=attemptLink(t);$("link").textContent="本题分享链接";
  if(location.protocol!=="file:")history.replaceState(null,"",attemptLink(t));
  if(active().xr){
