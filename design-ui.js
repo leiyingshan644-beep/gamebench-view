@@ -18,6 +18,7 @@ function download(a,obj,name){
   a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));
   a.download=name+'.json';
 }
+const pilot=params.get('batch')==='p0';
 function start(data){
   const classes=data.classes;
   const names={Level:'关卡',Match:'对局',Mission:'任务链',Skill:'专项技能'};
@@ -27,6 +28,18 @@ function start(data){
   const games=Object.values(classes).flatMap(c=>c.games);
   const total=g=>Object.keys(g.nodes).length;
   const groups=Object.keys(classes);
+  if(pilot){
+    document.body.classList.add('pilot');
+    document.querySelector('footer').hidden=true;
+    document.querySelector('.task-views [aria-current]').removeAttribute('aria-current');
+    $('pilot').setAttribute('aria-current','page');
+    const count=games.reduce((n,g)=>n+total(g),0);
+    $('batch').hidden=false;
+    $('batch').textContent='P0 试验 · '+games.length+' 款游戏 / '+count+' 个配置，含旧任务改版。独立验收，不计入原版 179 题或实验得分。';
+    document.querySelector('.task-views a').textContent='原版结构图';
+    document.querySelector('.task-views a:nth-child(2)').textContent='原版逐题表';
+    document.title='P0 试验 · GameBench';
+  }
   let selected,task,proposal=false;
   const completed=new Set();
   const buttons={};
@@ -42,6 +55,7 @@ function start(data){
   }
   function sync(){
     const p=new URLSearchParams({example:selected.kind,game:selected.game});
+    if(pilot)p.set('batch','p0');
     if(proposal)p.set('view','demo');
     else p.set('task',task);
     history.replaceState(null,'','?'+p);
@@ -89,15 +103,21 @@ function start(data){
     add(line,'small',n.ability+' · '+n.track);
     add(inspect,'p',n.goal);
     add(inspect,'p','判据 · '+n.evidence);
+    if(pilot)add(inspect,'p','操作 · '+n.rules);
     if(n.note)add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');
-    link(links,'查看判分与实验 ↗','evaluation.html?task='+encodeURIComponent(id));
+    if(pilot){
+      for(const parent of n.requires){
+        add(links,'button','前置 · '+selected.nodes[parent].title).onclick=()=>selectNode(parent);
+      }
+    }else link(links,'查看判分与实验 ↗','evaluation.html?task='+encodeURIComponent(id));
     add(links,'code',id);
     sync();
   }
   function draw(){
     const graph=$('graph');
     graph.className=''; graph.replaceChildren();
+    if(pilot&&Object.values(selected.nodes).some(n=>n.requires.length))graph.className='fork';
     for(const group of selected.groups){
       const box=add(graph,'div','','group'+(group.ids.length>12?' dense':''));
       const ordered=['sequence','tiers'].includes(group.mode);
@@ -202,7 +222,8 @@ function start(data){
     const other=$('other');
     other.replaceChildren();
     const more=games.filter(o=>o.game===g.game&&o!==g);
-    link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
+    if(pilot)link(other,'下载试验目录 ↓','p0-structures.json').download='p0-structures.json';
+    else link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
     if(more.length)add(other,'span','其他题型');
     for(const o of more)add(other,'button',o.kind+' · '+total(o)+' 题').onclick=()=>{$('search').value='';choose(o)};
   }
@@ -230,7 +251,7 @@ function start(data){
   document.querySelector('.workspace').hidden=false;
   choose(g,id,params.get('view')==='demo');
 }
-fetch('task-structures.json').then(r=>{
+fetch(pilot?'p0-structures.json':'task-structures.json').then(r=>{
   if(!r.ok)throw Error(r.status);
   return r.json();
 }).then(start).catch(error=>{
