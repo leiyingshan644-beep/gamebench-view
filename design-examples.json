@@ -1,0 +1,160 @@
+{
+  "Level": {
+    "game": "Neverball",
+    "label": "按原关推进",
+    "intro": "关卡顺序沿用游戏地图。每一关都要从起点走到游戏认可的终点。",
+    "rule": "顺序表示原作进度。第 2 关比第 1 关多 30 秒，序号不能直接换成难度分。完整目录收录 Easy 01–25。",
+    "nodes": [
+      {
+        "key": "L1",
+        "parent": "",
+        "title": "Easy 01",
+        "ability": "动作控制",
+        "id": "neverball_v4_easy",
+        "state": "原生通关",
+        "test": "90 秒内收集至少 10 枚金币并进入终点。"
+      },
+      {
+        "key": "L2",
+        "parent": "",
+        "title": "Easy 02",
+        "ability": "动作控制",
+        "id": "neverball_v4_peasy",
+        "state": "原生通关",
+        "test": "120 秒内收集至少 10 枚金币并进入终点。"
+      },
+      {
+        "key": "L3",
+        "parent": "",
+        "title": "Easy 03",
+        "ability": "动作控制",
+        "id": "neverball_v4_coins",
+        "state": "待验收",
+        "test": "60 秒内收集至少 50 枚金币并进入终点。"
+      }
+    ]
+  },
+  "Match": {
+    "game": "扫雷",
+    "label": "逐档开新局",
+    "intro": "每档开一局，胜利条件保持一致。可调整原生难度、对手强度或布雷密度。",
+    "rule": "中心开局的两局只展示设计顺序，实际难度还需多布局复测。长对局若拆分为阶段目标，就按 Mission 记录，不能宣称整局获胜。",
+    "nodes": [
+      {
+        "key": "M1",
+        "parent": "",
+        "title": "初级开局",
+        "ability": "推理与规划",
+        "id": "minesweeper-beginner-0001",
+        "state": "内置完整局",
+        "test": "不触雷，揭开所有安全格。"
+      },
+      {
+        "key": "M2",
+        "parent": "",
+        "title": "中心开局 · 14 雷",
+        "ability": "推理与规划",
+        "id": "minesweeper-logic-14-pilot-v1",
+        "state": "专项诊断",
+        "test": "固定中心开局，揭开所有安全格。"
+      },
+      {
+        "key": "M3",
+        "parent": "",
+        "title": "中心开局 · 18 雷",
+        "ability": "推理与规划",
+        "id": "minesweeper-logic-18-pilot-v1",
+        "state": "专项诊断",
+        "test": "提高雷数，仍以安全格全部揭开为胜。"
+      }
+    ]
+  },
+  "Mission": {
+    "game": "Mineclonia",
+    "label": "过关后解锁分支",
+    "intro": "先采集，再从同一份存档分别尝试制作和交付。每条路线都要完成自己的前置节点，兄弟分支互不消耗资源。",
+    "rule": "点击可用节点模拟通过。前两项已有独立题目，串联、存档继承和另外三项均为设计方案。未解锁单列，父任务只计一次。",
+    "nodes": [
+      {
+        "key": "1",
+        "parent": "",
+        "title": "采集橡木",
+        "ability": "动作控制",
+        "id": "mineclonia_collect_oak",
+        "state": "已有独立题",
+        "test": "采下指定木段并拾取，核对本局事件与背包。"
+      },
+      {
+        "key": "1.1",
+        "parent": "1",
+        "title": "制作四块木板",
+        "ability": "知识应用",
+        "id": "mineclonia_craft_oak_planks",
+        "state": "已有独立题",
+        "test": "从父节点的橡木制作四块木板。旧题从采集开始。"
+      },
+      {
+        "key": "1.2",
+        "parent": "1",
+        "title": "将原木送至河对岸",
+        "ability": "视觉空间",
+        "id": "",
+        "state": "拟新增",
+        "test": "带原木绕过断桥抵达指定箱，核对到达位置与入箱事件。"
+      },
+      {
+        "key": "1.1.1",
+        "parent": "1.1",
+        "title": "规划工作台用料",
+        "ability": "推理与规划",
+        "id": "",
+        "state": "拟新增",
+        "test": "再采集并制作工作台，完工后背包仍须有四块木板。"
+      },
+      {
+        "key": "1.2.1",
+        "parent": "1.2",
+        "title": "记住返程路标",
+        "ability": "学习与记忆",
+        "id": "",
+        "state": "拟新增",
+        "test": "路标隐藏后按去程相反顺序经过三个检查点，返回营地。"
+      }
+    ]
+  },
+  "Skill": {
+    "game": "QuestBox",
+    "label": "并列测不同动作",
+    "intro": "同一款游戏可测多种技能。三题独立开放，分别检查命中、双手协调和选择性反应。",
+    "rule": "合格结果直接归入对应的八维能力。选择性反应使用仿真时钟，不能解释成模型的真实毫秒延迟。",
+    "nodes": [
+      {
+        "key": "S1",
+        "parent": "",
+        "title": "有氧拳击",
+        "ability": "动作控制",
+        "id": "xr-questbox-pilot-v1",
+        "state": "局部目标",
+        "test": "在非演示模式下累计命中至少 3 次。"
+      },
+      {
+        "key": "S2",
+        "parent": "",
+        "title": "交替出拳",
+        "ability": "动作控制",
+        "id": "v3-xr-cross",
+        "state": "专项诊断",
+        "test": "左右手交替击中前四个目标，不可漏击。"
+      },
+      {
+        "key": "S3",
+        "parent": "",
+        "title": "让过勾拳",
+        "ability": "响应速度",
+        "id": "v3-xr-inhibit",
+        "state": "专项诊断",
+        "test": "先让过两个勾拳，再击中左右直拳。"
+      }
+    ]
+  }
+}
