@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>任务设计 · GameBench</title>
+<style>
+*{box-sizing:border-box}body{--fg:#edf5fc;--sub:#a8becf;--mint:#8be5c4;--bg:#0d151d;--panel:#15212c;--line:#304252;background:var(--bg);color:var(--fg);margin:0;font:15px/1.6 system-ui,sans-serif;color-scheme:dark}
+nav,main{width:min(1200px,92%);margin:auto}header{border-bottom:1px solid var(--line)}nav,.line,.links,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}nav{padding:15px 0}nav strong{font-size:21px}nav a{color:var(--sub)}main{padding:28px 0 70px}a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,38px)}h2{font-size:22px}p,small,summary{color:var(--sub)}small{font-size:13px}
+.line{justify-content:space-between}.links{gap:14px;font-size:14px}button,input,select{font:inherit;color:inherit;border:1px solid #3a5266;border-radius:9px;background:var(--bg);padding:8px 12px;min-width:0}button,summary,select{cursor:pointer}button:hover:not(:disabled),select:hover{border-color:var(--c,var(--mint))}:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.Level{--c:#85e4c0}.Match{--c:#88bfff}.Mission{--c:#efbc78}.Skill{--c:#c3a9ff}
+#types{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 14px}#types button{position:relative;text-align:left;padding:14px 18px;border-radius:13px;background:var(--panel)}
+#types button[aria-pressed=true]{background:color-mix(in srgb,var(--c) 11%,var(--bg));border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+#types b{font-size:19px;color:var(--c)}#types span{display:block;margin-top:5px}#types svg{float:right;width:62px;height:28px;stroke:var(--c);fill:var(--bg);stroke-width:1.8}
+section,details{background:var(--panel);border-radius:15px;border:1px solid var(--line);padding:20px 23px}#demo h2,#demo .mark,.tag{color:var(--c)}#intro{margin-top:4px}.tag{font-weight:650;font-size:14px}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:18px 0}
+.node{position:relative;background:#0e1821;border:1px solid #395062;border-radius:11px;padding:13px 15px;display:flex;flex-direction:column;gap:6px}
+.node h3{font-size:17px}.node p{font-size:14px;flex:1}.node .links{justify-content:space-between;gap:8px}.node button{padding:4px 10px;color:var(--c);font-size:14px}.node button:disabled{cursor:default;color:var(--sub);border-color:var(--line)}
+.node.done{border-color:var(--mint)}.node.done button{color:var(--mint)}.node.locked{border-style:dashed}
+.path.series .node+.node:before,.tree .node:not(:first-child):before{content:"→";position:absolute;left:-27px;top:calc(50% - 16px);color:var(--c);font-size:22px}
+.tree{grid-template-rows:auto auto;gap:16px 40px}.tree .node:first-child{grid-row:1/3;align-self:center}
+.tree .node:nth-child(3){grid-area:2/2}.tree .node:nth-child(2):before,.tree .node:nth-child(3):before{content:"";width:30px;height:calc(50% + 10px);border-left:1.5px solid var(--c);left:-30px}
+.tree .node:nth-child(2):before{top:50%;border-top:1.5px solid var(--c);border-top-left-radius:10px}
+.tree .node:nth-child(3):before{top:auto;bottom:50%;border-bottom:1.5px solid var(--c);border-bottom-left-radius:10px}
+.tree .node:first-child:after{content:"";width:12px;position:absolute;left:100%;top:50%;border-top:1.5px solid var(--c)}
+#skills{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}#skills:empty{display:none}#skills a{font-size:14px;border-radius:7px;padding:4px 9px;background:#0e1821;color:var(--c)}#skills p{width:100%;font-size:14px}#rule{font-size:14px;border-top:1px solid var(--line);padding-top:12px}#reset{padding:5px 10px;font-size:14px}
+details{margin:14px 0 26px;padding:14px 22px}summary{font-weight:600;color:var(--fg)}details p{margin-top:10px}details strong{color:var(--fg)}
+#directory{scroll-margin-top:15px}.tools{margin:16px 0;gap:9px}.tools input{flex:1;min-width:160px}.tools select{max-width:100%}#count{font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}th{background:#0f1923;color:var(--sub);font-size:14px}td small{display:block;margin-top:2px}td a{display:inline-block;margin:0 12px 4px 0}#empty{padding:18px 0}#hint{margin-top:6px}
+@media(max-width:960px){#types svg{display:none}#types button{padding:12px}.path{gap:25px}.tree{column-gap:40px}.node{padding:10px}.path.series .node+.node:before{left:-24px}}
+@media(max-width:760px){#types{grid-template-columns:1fr 1fr;gap:8px}#types b{font-size:16px}#types span{font-size:14px}main{padding-top:18px}section,details{padding:15px}nav{gap:8px 15px;font-size:14px}.path{grid-template-columns:1fr;gap:26px}.path.series .node+.node:before{content:"↓";left:50%;top:-31px}.Skill .path{gap:10px}.tree{display:flex;flex-direction:column;gap:12px}.tree .node{align-self:stretch!important}.tree .node:nth-child(2){order:2}.tree .node:nth-child(3){order:4}.tree .node:nth-child(4){order:3}.tree .node:nth-child(5){order:5}.tree .node:nth-child(n+2){margin-left:16px}.tree .node:nth-child(n+4){margin-left:32px}.tree .node:before,.tree .node:after{display:none}.tools{display:grid;grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}.tools>*{width:100%}table,tbody,td,tr{display:block}thead{display:none}td{border:0;padding:3px 0}tr{padding:12px 0;border-top:1px solid var(--line)}td:first-child{font-size:17px}td[data-name]:before{content:attr(data-name)"　";font-size:13px;color:var(--sub)}}
+</style>
+<link rel="stylesheet" href="site-nav.css">
+<header><nav class="site-nav" aria-label="主导航">
+<a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
+<a href="games.html">游戏库</a>
+<a href="evaluation.html" aria-current="location">任务与判分</a>
+<a href="monitor.html">实验结果</a>
+<a href="paper.html">论文全文</a>
+</nav></header>
+<main>
+<div class="line"><h1>四种任务结构</h1><div class="links"><a href="#directory">按游戏查任务 ↓</a><a href="task-design.csv" download>下载分类表 ↓</a></div></div>
+<p>结构决定怎样出题，八维能力决定怎样计分。选择一种结构，查看游戏实例。</p>
+<div id="types" role="group" aria-label="任务结构示例"></div>
+<section id="demo" aria-label="游戏示例">
+<div class="line"><h2 id="heading"></h2><div class="links"><small id="state" aria-live="polite"></small><button id="reset">重置演示</button><a id="see" href="#directory">查看该游戏全部题目 ↓</a></div></div>
+<p id="intro"></p><div id="path" class="path"></div><p id="rule"></p><div id="skills"></div>
+</section>
+<details><summary>八维计分规则 · Skill 归入对应能力，未解锁单列</summary>
+<p><strong>每题一个主维度。</strong> 视觉空间、非视觉感知、语言与情境、学习与记忆、推理与规划、知识应用、动作控制、响应速度。四类共用一套计分方式。合格题在维度内先按游戏求均值，再按游戏等权汇总。Skill 不另算总分，也不重复计入多个维度。</p>
+<p><strong>按证据归类。</strong> 例如记住封存订单考学习与记忆，交替出拳考动作控制。只有完成任务确实依赖声音、振动或姿态信号，且通过信号遮蔽对照与判据验收，才考虑计入非视觉感知。当前该维度未测，嗅觉无可用测量，调试题与代理向量不能填分。</p>
+<p><strong>新链的计分约定。</strong> Mission 必须通过父题才开放子题。继承同一份已验证的父状态，失败只阻断自己的后续分支。父题只计一次，未解锁不记零，保留在计划数中。展示有效题数、计划数和未解锁数，覆盖不全不发布整套正式总分。关卡序号、对局档位与树深均不作分数权重。</p>
+<p>此页展示工程设计与现有目录的对应关系。模拟解锁只在本页生效，旧实验仍按各自版本独立运行与计分。<a href="design-examples.json">查看四例的节点定义 ↗</a></p>
+</details>
+<section id="directory">
+<div class="line"><h2>游戏与任务目录</h2><small id="count" aria-live="polite"></small></div>
+<p id="hint">游戏主类型表示推荐开发方向，单题类型按现有目标划分。36 款游戏、5 组规则练习与 16 个专项环境分列。点击题名查看判据和实验。</p>
+<div class="tools">
+<input id="query" type="search" placeholder="搜索游戏、任务名或 ID" aria-label="搜索目录">
+<select id="source" aria-label="来源"><option value="">全部来源</option><option>游戏</option><option>规则练习</option><option>专项环境</option></select>
+<select id="primary" aria-label="游戏主类型"><option value="">游戏主类型</option></select>
+<select id="kind" aria-label="单题类型"><option value="">单题类型</option></select>
+<select id="ability" aria-label="八维能力"><option value="">八维归属</option></select>
+<button id="clear">清除筛选</button>
+</div>
+<table><thead><tr><th style="width:19%">游戏或环境</th><th style="width:15%">主类型</th><th style="width:34%">现有题目 · 单题类型</th><th>后续方向 · 设计建议</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="empty" hidden>当前条件没有对应题目。可以清除筛选，或查看暂不计能力分的条目。</p>
+</section>
+</main>
+<script src="task-design.js"></script>
+<script src="design-ui.js"></script>
+</html>

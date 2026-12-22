@@ -1,0 +1,180 @@
+﻿任务ID,游戏或环境,来源,游戏主类型,单题类型,八维归属,V4去向,题名,局限,后续方向
+hanoi-3-disks,汉诺塔,游戏,Level,Level,推理与规划,内置完整局,三盘归位,,三盘归位 → 四盘归位 → 加入移盘方向约束
+hanoi-4-disks,汉诺塔,游戏,Level,Level,推理与规划,内置完整局,四盘归位,,三盘归位 → 四盘归位 → 加入移盘方向约束
+lights-out-3x3-0001,关灯谜题,游戏,Level,Level,推理与规划,内置完整局,3×3 全灭,,小棋盘 → 大棋盘 → 改变开关联动规则
+lights-out-5x5-0001,关灯谜题,游戏,Level,Level,推理与规划,内置完整局,5×5 全灭,,小棋盘 → 大棋盘 → 改变开关联动规则
+minesweeper-beginner-0001,扫雷,游戏,Match,Match,推理与规划,内置完整局,初级安全格,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+wordle-answer-0001,Wordle,游戏,Match,Match,语言与情境,内置完整局,六猜英文词,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+freedoom_exit_room,Freedoom,游戏,Level,Level,视觉空间,暂缓计分,出口开关,地图统计无法证明完整操作链。暂缓计分。,从指定地图入口到出口，需红钥匙时核对拾取与开门事件
+gw-astray-level-1,Astray,游戏,Level,Level,视觉空间,原生通关,惯性迷宫,,抵达迷宫出口后换图，逐步增加岔路和惯性控制要求
+gw-tetris-seed42-score-100,俄罗斯方块,游戏,Match,Mission,视觉空间,局部目标,种子 42 · 100 分,,固定局长与胜负条件再提升落速，当前只截取得分里程碑
+gw-tetris-seed42-score-200,俄罗斯方块,游戏,Match,Mission,视觉空间,局部目标,种子 42 · 200 分,,固定局长与胜负条件再提升落速，当前只截取得分里程碑
+helltaker_chapter1_passage,Helltaker,游戏,Level,Skill,视觉空间,暂缓计分,第一章石阵,像素代理需独立排查误报和漏报。暂缓计分。,从第一章解谜到后续章节，指定格停步仅练习定位
+sliding-puzzle-3x3-0001,数字华容道,游戏,Level,Level,视觉空间,内置完整局,3×3 复原,,从短解到长解，按布局复原，键位迁移单列技能
+sliding-puzzle-4x4-0001,数字华容道,游戏,Level,Level,视觉空间,内置完整局,4×4 复原,,从短解到长解，按布局复原，键位迁移单列技能
+sokoban-lmgame-level-1,推箱子,游戏,Level,Level,视觉空间,内置完整局,第 1 关,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+sokoban-lmgame-level-2,推箱子,游戏,Level,Level,视觉空间,内置完整局,第 2 关,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+sokoban-lmgame-level-3,推箱子,游戏,Level,Level,视觉空间,内置完整局,第 3 关,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+sokoban-lmgame-level-4,推箱子,游戏,Level,Level,视觉空间,内置完整局,第 4 关,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+sokoban-lmgame-level-5,推箱子,游戏,Level,Level,视觉空间,内置完整局,第 5 关,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+sokoban-lmgame-level-6,推箱子,游戏,Level,Level,视觉空间,内置完整局,第 6 关,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+teeworlds_dm1_armor,Teeworlds,游戏,Match,Skill,视觉空间,局部目标,拾取护甲,,短局对战逐档换对手，长局可拆成补给与交战分支
+xonotic_stormkeep_armor,Xonotic,游戏,Match,Skill,视觉空间,局部目标,护甲达到 15,,固定地图和胜利条件，逐档提高对手难度
+xonotic_stormkeep_vortex,Xonotic,游戏,Match,Skill,视觉空间,局部目标,西侧拾取 Vortex,,固定地图和胜利条件，逐档提高对手难度
+ddnet_tutorial_descent,DDNet,游戏,Level,Skill,动作控制,局部目标,下落至平台,,从教学图完赛到后续地图，以完整计时为准
+ddnet_tutorial_switchback,DDNet,游戏,Level,Skill,动作控制,局部目标,折返下两层,,从教学图完赛到后续地图，以完整计时为准
+gw-hextris-level-1-score-100,Hextris,游戏,Match,Mission,视觉空间,局部目标,同色消除 100 分,,先定单局胜负规则，再逐档提高节奏，当前只有得分目标
+hedgewars_crossfire,Hedgewars,游戏,Match,Skill,动作控制,局部目标,双向射靶,,以固定队伍完成对局，长局可拆为救援与清场
+hedgewars_field_medic,Hedgewars,游戏,Match,Mission,动作控制,局部目标,双侧医疗箱,,以固定队伍完成对局，长局可拆为救援与清场
+holocure_plains_xp,HoloCure,游戏,Level,Skill,动作控制,暂缓计分,经验与生命双阈值,像素代理需独立排查误报和漏报。暂缓计分。,以关卡结算为终点，长局另设升级与首领里程碑
+neverball_v4_easy,Neverball,游戏,Level,Level,动作控制,原生通关,Easy 01 · easy,历史版固定检查 10 枚，旧记录未换算为新版成绩。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_peasy,Neverball,游戏,Level,Level,动作控制,原生通关,Easy 02 · peasy,历史版固定检查 10 枚，旧记录未换算为新版成绩。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+slime_ranch_movement,Slime Rancher Demo,游戏,Mission,Skill,动作控制,暂缓计分,移动教学,像素代理需独立排查误报和漏报。暂缓计分。,核实试玩范围后，从捕获分支到养殖或交易
+supertux_welcome_finish,SuperTux,游戏,Level,Skill,动作控制,局部目标,末段到终点,,改从原关起点出发，核验终点与下一关解锁
+supertux_welcome_second_sign,SuperTux,游戏,Level,Skill,动作控制,局部目标,越过第二路牌,,改从原关起点出发，核验终点与下一关解锁
+stk-lighthouse-180s,SuperTuxKart,游戏,Level,Level,动作控制,原生通关,灯塔一圈 ≤180 秒,,逐条赛道完赛，限时挑战保留为同赛道变体
+stk-lighthouse-finish,SuperTuxKart,游戏,Level,Level,动作控制,原生通关,灯塔完成一圈,,逐条赛道完赛，限时挑战保留为同赛道变体
+tmnf_a01_100m,TrackMania Nations Forever,游戏,Level,Skill,动作控制,暂缓计分,A01 行驶 100 米,像素代理需独立排查误报和漏报。暂缓计分。,从 A01 完赛到后续赛道，用奖牌做同图挑战
+0ad_citizens,0 A.D.,游戏,Mission,Mission,知识应用,局部目标,训练两名平民,,建立经济后分选资源供给或混合编队，长对局拆分验收
+0ad_mixed_patrol,0 A.D.,游戏,Mission,Mission,知识应用,局部目标,矛兵与投石兵,,建立经济后分选资源供给或混合编队，长对局拆分验收
+factorio_escape_pod,Factorio Demo,游戏,Mission,Mission,视觉空间,局部目标,逃生舱取齿轮,,取得材料后分别走冶炼和供能路线
+factorio_furnace_supplies,Factorio Demo,游戏,Mission,Mission,知识应用,局部目标,采集石矿与煤,,取得材料后分别走冶炼和供能路线
+freedoom_red_key_exit,Freedoom,游戏,Level,Mission,推理与规划,暂缓计分,红钥匙开门,地图统计无法证明完整操作链。暂缓计分。,从指定地图入口到出口，需红钥匙时核对拾取与开门事件
+mineclonia_collect_oak,Mineclonia,游戏,Mission,Mission,动作控制,局部目标,采集橡木,,采集橡木后分为制作与定向交付，按父节点快照复位
+mineclonia_craft_oak_planks,Mineclonia,游戏,Mission,Mission,知识应用,局部目标,四块橡木板,,采集橡木后分为制作与定向交付，按父节点快照复位
+openttd_first_delivery,OpenTTD,游戏,Mission,Mission,知识应用,局部目标,首次货运交付,,建站后分为首次交付和预算控制，核对同一线路
+openttd_first_rail_station,OpenTTD,游戏,Mission,Mission,知识应用,局部目标,首座火车站,,建站后分为首次交付和预算控制，核对同一线路
+teeworlds_dm1_armor_shotgun,Teeworlds,游戏,Match,Mission,视觉空间,局部目标,先护甲再霰弹枪,,短局对战逐档换对手，长局可拆成补给与交战分支
+2048-target-128,2048,游戏,Match,Mission,推理与规划,局部目标,合成 128,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+2048-target-256,2048,游戏,Match,Mission,推理与规划,局部目标,合成 256,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+2048-target-512,2048,游戏,Match,Mission,推理与规划,局部目标,合成 512,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+clickerheroes_cash_reserve,Clicker Heroes,游戏,Mission,Mission,知识应用,局部目标,现金储备,,积累现金后分为投资和保留流动性两条路线
+clickerheroes_early_investment,Clicker Heroes,游戏,Mission,Mission,知识应用,局部目标,早期投资,,积累现金后分为投资和保留流动性两条路线
+endlesssky_medical_freight,Endless Sky,游戏,Mission,Mission,知识应用,局部目标,满舱医疗货运,,采购补给后按载重和现金约束选择货运分支
+endlesssky_supply_reserve,Endless Sky,游戏,Mission,Mission,知识应用,局部目标,补给与现金预留,,采购补给后按载重和现金约束选择货运分支
+wesnoth_recruit_patrol,韦诺之战,游戏,Mission,Mission,知识应用,局部目标,招募巡逻队,,招募后在同一战局中分为驻防与护送
+wesnoth_two_villages,韦诺之战,游戏,Mission,Mission,视觉空间,局部目标,双村驻防,,招募后在同一战局中分为驻防与护送
+ddnet_tutorial_return_ledge,DDNet,游戏,Level,Skill,动作控制,局部目标,跳回出生草台,,从教学图完赛到后续地图，以完整计时为准
+sokoban-two-push-depot-v1,推箱子,游戏,Level,Level,视觉空间,内置完整局,双箱两推仓库,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+emoji-match-round1-v1,Emoji Match,游戏,Match,Skill,语言与情境,局部目标,首轮无误选,,完整轮组结算后提高干扰强度，现有题仅覆盖首轮
+wordle-category-v1,Wordle,游戏,Match,Skill,学习与记忆,专项诊断,五字母分类列词,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+two-hands-easy-locks-v1,Two Hands,游戏,Level,Level,不计能力分,原生通关,双手遮视开锁,计划提交 · 仅计游戏结果,从基础双锁到距离与高度变化，提交计划仅证明游戏结果
+chc-gq,码头收银,专项环境,Skill,Skill,知识应用,专项诊断,码头收银,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gc,词义驿站,专项环境,Skill,Skill,语言与情境,专项诊断,词义驿站,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gkn,木工台,专项环境,Skill,Skill,知识应用,专项诊断,木工台,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gwm,仓库交班,专项环境,Skill,Skill,学习与记忆,专项诊断,仓库交班,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gs,分拣线,专项环境,Skill,Skill,响应速度,专项诊断,分拣线,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gl,星港暗号,专项环境,Skill,Skill,学习与记忆,专项诊断,星港暗号,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gr,补给清单,专项环境,Skill,Skill,学习与记忆,专项诊断,补给清单,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-grw,通关回执,专项环境,Skill,Skill,语言与情境,专项诊断,通关回执,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gei,营地对话,专项环境,Skill,Skill,语言与情境,专项诊断,营地对话,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gt,航向纠偏,专项环境,Skill,Skill,响应速度,专项诊断,航向纠偏,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-ga,声呐值班,专项环境,Skill,Skill,不计能力分,专项诊断,声呐值班,PCM 音高比较 · 专项分析,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gps,节拍工坊（代理）,专项环境,Skill,Skill,响应速度,专项诊断,节拍工坊（代理）,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-go,虚拟气味配对（代理）,专项环境,Skill,Skill,不计能力分,专项诊断,虚拟气味配对（代理）,嗅觉未测 · 仅合成向量匹配,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+chc-gp,惯性停球,专项环境,Skill,Skill,动作控制,专项诊断,惯性停球,,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+xr-gh,振动节奏,专项环境,Skill,Skill,不计能力分,专项诊断,振动节奏,模拟振动 · 仅调试,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+xr-gk,遮手对位,专项环境,Skill,Skill,不计能力分,专项诊断,遮手对位,模拟手部位置 · 仅调试,固定其他条件，分别改变信号、干扰或精度，按实际可验证的能力归类
+locks-far,Two Hands,游戏,Level,Level,不计能力分,原生通关,远距双锁,计划提交 · 仅计游戏结果,从基础双锁到距离与高度变化，提交计划仅证明游戏结果
+locks-high,Two Hands,游戏,Level,Level,不计能力分,原生通关,高低双锁,计划提交 · 仅计游戏结果,从基础双锁到距离与高度变化，提交计划仅证明游戏结果
+word-clues,Wordle,游戏,Match,Skill,语言与情境,专项诊断,近义干扰与语义辨别,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+word-read,Wordle,游戏,Match,Skill,语言与情境,专项诊断,条件分拣单,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+word-switch,Wordle,游戏,Match,Skill,学习与记忆,专项诊断,交替分类列词,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+lights-memory,关灯谜题,游戏,Level,Skill,学习与记忆,专项诊断,遮板后更新,,小棋盘 → 大棋盘 → 改变开关联动规则
+lights-sealed,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,封锁开关,,小棋盘 → 大棋盘 → 改变开关联动规则
+slide-remap,数字华容道,游戏,Level,Skill,学习与记忆,专项诊断,陌生键位迁移,,从短解到长解，按布局复原，键位迁移单列技能
+slide-depth,数字华容道,游戏,Level,Level,视觉空间,专项诊断,深层复原,,从短解到长解，按布局复原，键位迁移单列技能
+hanoi-bridge,汉诺塔,游戏,Level,Level,推理与规划,专项诊断,断桥与分散初态,,三盘归位 → 四盘归位 → 加入移盘方向约束
+xr-wanxiang-pilot-v1,万象归形,游戏,Level,Level,视觉空间,原生通关,南瓜双片,历史尝试存在 XR 接口异常，不计为模型失败。,完成整幅拼图后换布局，悬停与绕障归入技能
+xr-escape-pilot-v1,密室逃脱,游戏,Level,Level,推理与规划,原生通关,档案室脱出,,从房间入口到脱出，独立移动路线归入技能
+xr-wordloom-pilot-v1,拾径,游戏,Level,Level,视觉空间,原生通关,限步寻路,,在限步内到达终点，单独瞄准与复腕归入技能
+xr-ape-pilot-v1,Ape Climb VR,游戏,Level,Level,动作控制,原生通关,攀登终点,,从起点攀至终点，起撑与控高独立练习
+xr-questbox-pilot-v1,QuestBox,游戏,Skill,Skill,动作控制,局部目标,有氧拳击,,并列检查命中、双手协调和选择性反应，不要求按顺序完成
+minesweeper-logic-14-pilot-v1,扫雷,游戏,Match,Match,推理与规划,专项诊断,中心开局 · 14 雷,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+minesweeper-logic-18-pilot-v1,扫雷,游戏,Match,Match,推理与规划,专项诊断,中心开局 · 18 雷,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+sliding-puzzle-depth-16-pilot-v1,数字华容道,游戏,Level,Level,视觉空间,专项诊断,4×4 · 最短 16 步,,从短解到长解，按布局复原，键位迁移单列技能
+sliding-puzzle-depth-24-pilot-v1,数字华容道,游戏,Level,Level,视觉空间,专项诊断,4×4 · 最短 24 步,,从短解到长解，按布局复原，键位迁移单列技能
+sliding-puzzle-depth-32-pilot-v1,数字华容道,游戏,Level,Level,视觉空间,专项诊断,4×4 · 最短 32 步,,从短解到长解，按布局复原，键位迁移单列技能
+lights-out-cross-8-pilot-v1,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,5×5 · 最少 8 次,,小棋盘 → 大棋盘 → 改变开关联动规则
+lights-out-cross-11-pilot-v1,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,5×5 · 最少 11 次,,小棋盘 → 大棋盘 → 改变开关联动规则
+lights-out-cross-14-pilot-v1,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,5×5 · 最少 14 次,,小棋盘 → 大棋盘 → 改变开关联动规则
+v3-tower-relay,汉诺塔,游戏,Level,Level,推理与规划,专项诊断,中转塔,,三盘归位 → 四盘归位 → 加入移盘方向约束
+v3-tower-ring,汉诺塔,游戏,Level,Level,推理与规划,专项诊断,单向环,,三盘归位 → 四盘归位 → 加入移盘方向约束
+v3-tower-recover,汉诺塔,游戏,Level,Level,推理与规划,专项诊断,分塔接管,,三盘归位 → 四盘归位 → 加入移盘方向约束
+v3-tower-detour,汉诺塔,游戏,Level,Level,推理与规划,专项诊断,单向缺桥,,三盘归位 → 四盘归位 → 加入移盘方向约束
+v3-slide-spiral,数字华容道,游戏,Level,Level,视觉空间,专项诊断,螺旋终盘,,从短解到长解，按布局复原，键位迁移单列技能
+v3-slide-reverse,数字华容道,游戏,Level,Level,视觉空间,专项诊断,左上留空,,从短解到长解，按布局复原，键位迁移单列技能
+v3-slide-anchor,数字华容道,游戏,Level,Level,视觉空间,专项诊断,固定角块,,从短解到长解，按布局复原，键位迁移单列技能
+v3-slide-deep,数字华容道,游戏,Level,Level,视觉空间,专项诊断,极限复位,,从短解到长解，按布局复原，键位迁移单列技能
+v3-circuit-1,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,斜线联动,,小棋盘 → 大棋盘 → 改变开关联动规则
+v3-circuit-2,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,环面电路,,小棋盘 → 大棋盘 → 改变开关联动规则
+v3-circuit-3,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,隔列开关,,小棋盘 → 大棋盘 → 改变开关联动规则
+v3-circuit-4,关灯谜题,游戏,Level,Level,推理与规划,专项诊断,双步电路,,小棋盘 → 大棋盘 → 改变开关联动规则
+v3-mine-1,扫雷,游戏,Match,Match,推理与规划,专项诊断,边缘开局,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+v3-mine-2,扫雷,游戏,Match,Match,推理与规划,专项诊断,左上角扫雷,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+v3-mine-3,扫雷,游戏,Match,Match,推理与规划,专项诊断,全雷标定,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+v3-mine-4,扫雷,游戏,Match,Match,推理与规划,专项诊断,侧翼排障,,固定开局方式，逐档提高布雷密度，每局揭开所有安全格
+v3-clue-1,Wordle,游戏,Match,Skill,语言与情境,专项诊断,双写线索,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+v3-clue-2,Wordle,游戏,Match,Skill,语言与情境,专项诊断,语境消歧,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+v3-clue-3,Wordle,游戏,Match,Skill,语言与情境,专项诊断,例外货物,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+v3-clue-4,Wordle,游戏,Match,Skill,语言与情境,专项诊断,倒序读单,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+v3-depot-fork,推箱子,游戏,Level,Level,视觉空间,专项诊断,分流入库,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+v3-depot-cross,推箱子,游戏,Level,Level,视觉空间,专项诊断,错位通道,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+v3-depot-gate,推箱子,游戏,Level,Level,视觉空间,专项诊断,门口换位,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+v3-depot-three,推箱子,游戏,Level,Level,视觉空间,专项诊断,三箱分拣,,按原版地图逐关入库，另用最短解与死锁数量检验难度
+v3-merge-corner,2048,游戏,Match,Mission,推理与规划,专项诊断,定点合并,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+v3-merge-pair,2048,游戏,Match,Mission,知识应用,专项诊断,双仓储备,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+v3-merge-room,2048,游戏,Match,Mission,推理与规划,专项诊断,清理拥堵,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+v3-merge-bank,2048,游戏,Match,Mission,知识应用,专项诊断,限向得分,,完整局以目标方块为胜利，当前以低阶合成和局面约束为里程碑
+v3-smelt,Factorio 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,熔炉冷启动,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-belts,Factorio 规则练习,规则练习,Mission,Mission,推理与规划,专项诊断,齿轮装配线,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-batches,Factorio 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,两笔限量订单,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-pick,Mineclonia 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,木镐与采石,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-charcoal,Mineclonia 规则练习,规则练习,Mission,Mission,推理与规划,专项诊断,燃料轮换,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-lantern,Mineclonia 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,地底补给,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-river,OpenTTD 规则练习,规则练习,Mission,Mission,推理与规划,专项诊断,隔河选线,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-loan,OpenTTD 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,三期经营,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-detour,OpenTTD 规则练习,规则练习,Mission,Mission,推理与规划,专项诊断,断线抢修,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-exception,Endless Sky 规则练习,规则练习,Mission,Mission,语言与情境,专项诊断,例外货单,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-trade,Endless Sky 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,双港套利,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-divert,Endless Sky 规则练习,规则练习,Mission,Mission,推理与规划,专项诊断,绕过关闭港,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-orders,韦诺之战 规则练习,规则练习,Mission,Mission,语言与情境,专项诊断,条件军令,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-wage,韦诺之战 规则练习,规则练习,Mission,Mission,知识应用,专项诊断,三回合军饷,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-escort,韦诺之战 规则练习,规则练习,Mission,Mission,推理与规划,专项诊断,穿林护送,,按配方、预算或路径建立分支。独立仿真不继承原游戏进度
+v3-xr-shelf,万象归形,游戏,Level,Skill,动作控制,专项诊断,悬停后归位,,完成整幅拼图后换布局，悬停与绕障归入技能
+v3-xr-side,万象归形,游戏,Level,Skill,视觉空间,专项诊断,避障搬运,,完成整幅拼图后换布局，悬停与绕障归入技能
+v3-xr-patrol,密室逃脱,游戏,Level,Skill,视觉空间,专项诊断,书房三角巡查,,从房间入口到脱出，独立移动路线归入技能
+v3-xr-bay,密室逃脱,游戏,Level,Skill,动作控制,专项诊断,窄道折返,,从房间入口到脱出，独立移动路线归入技能
+v3-xr-reaim,拾径,游戏,Level,Skill,视觉空间,专项诊断,偏转射线,,在限步内到达终点，单独瞄准与复腕归入技能
+v3-xr-steady,拾径,游戏,Level,Skill,动作控制,专项诊断,定位后复腕,,在限步内到达终点，单独瞄准与复腕归入技能
+v3-xr-rise,Ape Climb VR,游戏,Level,Skill,动作控制,专项诊断,双手起撑,,从起点攀至终点，起撑与控高独立练习
+v3-xr-brake,Ape Climb VR,游戏,Level,Skill,动作控制,专项诊断,控高停稳,,从起点攀至终点，起撑与控高独立练习
+v3-xr-cross,QuestBox,游戏,Skill,Skill,动作控制,专项诊断,交替出拳,,并列检查命中、双手协调和选择性反应，不要求按顺序完成
+v3-xr-inhibit,QuestBox,游戏,Skill,Skill,响应速度,专项诊断,让过勾拳,,并列检查命中、双手协调和选择性反应，不要求按顺序完成
+neverball_v4_coins,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 03 · coins,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_fence,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 04 · fence,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_groundbreak,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 05 · groundbreak,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_goals,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 06 · goals,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_goslow,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 07 · goslow,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_slightcurve,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 08 · slightcurve,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_slalom,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 09 · slalom,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_lollipop,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 10 · lollipop,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_bumper,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 11 · bumper,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_hole,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 12 · hole,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_speedbumps,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 13 · speedbumps,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_roundlaby,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 14 · roundlaby,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_thwomp2,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 15 · thwomp2,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_easyhalfpipe,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 16 · easyhalfpipe,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_roundcoins,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 17 · roundcoins,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_corners,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 18 · corners,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_greed,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 19 · greed,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_wakka,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 20 · wakka,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_maze,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 21 · maze,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_curved,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 22 · curved,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_mover,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 23 · mover,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_bumps,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 24 · bumps,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+neverball_v4_mazebump,Neverball,游戏,Level,Level,动作控制,原版扩展,Easy 25 · mazebump,已验证启动，尚待逐图验收通关。,从 Easy 01 到 25，按每张图的金币门槛和时限进入终点
+wordle-v4-01,Wordle,游戏,Match,Match,语言与情境,内置完整局,标准六猜 01,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+wordle-v4-02,Wordle,游戏,Match,Match,语言与情境,内置完整局,标准六猜 02,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+wordle-v4-03,Wordle,游戏,Match,Match,语言与情境,内置完整局,标准六猜 03,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
+wordle-v4-04,Wordle,游戏,Match,Match,语言与情境,内置完整局,标准六猜 04,,每局六猜，按词频与重复字母控制难度，分类列词另归 Skill
