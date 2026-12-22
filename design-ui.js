@@ -20,6 +20,14 @@ function download(a,obj,name){
 }
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
+const vrChecks={
+  'p0-wanxiang-pumpkin-2':'参考程序用手柄两次完整拼好南瓜，均为 32 步。已记录抓取、错放与吸附振动。',
+  'p0-wanxiang-rocket-3':'参考程序用手柄两次完整拼好火箭，均为 49 步。错放、最后一片未松手均未判胜。',
+  'p0-wanxiang-penguin-6':'参考程序用手柄重新抓取后排拼片，两次完整通关，每次 115 步。',
+  'xr-ape-pilot-v1':'手掌接触时双手均有振动请求。完整攀登仍待复验。',
+  'xr-questbox-pilot-v1':'已记录命中振动。三次命中只作诊断，待核实原生整场结算。'
+};
+const vrPlan='https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/f3b9f3e0ca2d0225274e1989c1e68069cb84ff63/scripts/vr_feedback/README.md';
 const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
 function start(data){
   const classes=data.classes;
@@ -56,15 +64,22 @@ function start(data){
       band.append('　');
       link(band,'查看 FPS 单发测试 ↗','design.html?batch=v5&example=Skill&game=ViZDoom');
       const details=add(band,'details','');
-      add(details,'summary','八维分布与选题依据');
+      add(details,'summary','八维分布与下一步 · 优先验证原生 VR 反馈');
       const metrics=add(details,'div','','abilities');
       for(const name of abilities){
         const n=nodes.filter(r=>r.ability===name).length;
         add(metrics,'span',name+'  '+(n||'未测'));
       }
+      const vr=add(details,'p','非视觉感知待验证。已在 4 款 WebXR 游戏中记录原作发出的手柄振动。万象归形已有 3 关经参考程序复验，使用了内部几何信息。接下来验证 Ape Climb VR 的完整攀登。保留双眼画面，对比有无振动和手柄位姿时的通关表现。');
+      link(vr,' 查看企鹅六片复验 ↗','design.html?batch=v5&task=p0-wanxiang-penguin-6');
+      add(details,'p','P0 已建库。P1 正核对 VR 反馈和逐题判分。P2 补任务链及薄弱能力。P3 由 AMP1 与 Qwen3.8 Flash 试跑。P4 独立复核后冻结。');
       add(details,'p',Object.entries(data.counts).map(([k,n])=>k+' '+n).join('　')+'。只统计候选归属。FPS 测动作控制，虚拟时间不计模型响应速度。');
       add(details,'p','本地四项包括正确操作、错误操作、差一步和重开复现。参考操作已通过统一入口，不能当作模型成绩。任务卡与判据是否一致、前置任务能否被跳过仍待复核。');
       add(details,'p',check.version+' · 代码 '+check.commit.slice(0,10)+' · 题包 '+check.suite_sha256.slice(0,12));
+      link(details,'下载 VR 复验记录 ↓','v5-vr-checks.csv').download='v5-vr-checks.csv';
+      details.append('　');
+      link(details,'查看 V5 计划与原生判据 ↗',vrPlan);
+      details.append('　');
       link(details,'下载全部 '+audit+' 项审查表 ↓','v5-review.csv').download='v5-review.csv';
     }
   }
@@ -128,9 +143,13 @@ function start(data){
     inspect.replaceChildren();
     const line=add(inspect,'div','','row');
     add(line,'h3',n.title);
-    add(line,'small',n.ability+' · '+n.track+(v5?' · '+stageNames[data.preflight.status[id]]:''));
+    add(line,'small',n.ability+' · '+n.track+(v5?' · dev1 '+stageNames[data.preflight.status[id]]:''));
     add(inspect,'p',n.goal);
     add(inspect,'p','判据 · '+n.evidence);
+    if(v5 && Object.hasOwn(vrChecks,id)){
+      const note=add(inspect,'p','反馈复验 · '+vrChecks[id]+' 仅作工程检查，未计入非视觉感知。');
+      link(note,' 查看依据 ↗',vrPlan);
+    }
     if(pilot&&n.rules)add(inspect,'p','操作 · '+n.rules);
     if(n.note)add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');

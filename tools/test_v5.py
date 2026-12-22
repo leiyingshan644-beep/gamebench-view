@@ -39,3 +39,20 @@ class Review(unittest.TestCase):
             self.assertEqual(r['状态'],dict(local='本地四项通过',startup='启动复位',pending='待验收')[stage])
             self.assertEqual(r['规则等价'],'待验')
             self.assertEqual(bool(r['参考动作块数']),stage=='local')
+
+    def test_vr_supplement(self):
+        root=Path(__file__).resolve().parents[1]
+        with (root/'v5-vr-checks.csv').open(encoding='utf-8-sig') as f:
+            rows=list(csv.DictReader(f))
+        stage=json.loads((root/'v5-checks.json').read_text())['status']
+        self.assertEqual(len(rows),6)
+        for model,count,steps in [('pumpkin',2,32),('rocket',3,49),('penguin',6,115)]:
+            key=f'p0-wanxiang-{model}-{count}'
+            self.assertEqual(stage[key],'startup')
+            pair=[r for r in rows if r['任务ID']==key]
+            self.assertEqual([r['复验局次'] for r in pair],['1','2'])
+            self.assertEqual(pair[0]['布局摘要'],pair[1]['布局摘要'])
+            for r in pair:
+                self.assertEqual(int(r['参考程序动作步数']),steps)
+                self.assertEqual(r['原生通关'],'是')
+                self.assertEqual(len(r['吸附脉冲所在操作步'].split(' / ')),count)
