@@ -18,7 +18,8 @@ function download(a,obj,name){
   a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));
   a.download=name+'.json';
 }
-const pilot=params.get('batch')==='p0';
+const v5=params.get('batch')==='v5';
+const pilot=v5||params.get('batch')==='p0';
 function start(data){
   const classes=data.classes;
   const names={Level:'关卡',Match:'对局',Mission:'任务链',Skill:'专项技能'};
@@ -29,16 +30,33 @@ function start(data){
   const total=g=>Object.keys(g.nodes).length;
   const groups=Object.keys(classes);
   if(pilot){
-    document.body.classList.add('pilot');
+    document.body.classList.add(v5?'review':'pilot');
     document.querySelector('footer').hidden=true;
     document.querySelector('.task-views [aria-current]').removeAttribute('aria-current');
-    $('pilot').setAttribute('aria-current','page');
+    $(v5?'rc':'pilot').setAttribute('aria-current','page');
     const count=games.reduce((n,g)=>n+total(g),0);
     $('batch').hidden=false;
     $('batch').textContent='P0 试验 · '+games.length+' 款游戏 / '+count+' 个配置，含旧任务改版。独立验收，不计入原版 179 题或实验得分。';
     document.querySelector('.task-views a').textContent='原版结构图';
     document.querySelector('.task-views a:nth-child(2)').textContent='原版逐题表';
-    document.title='P0 试验 · GameBench';
+    document.title=(v5?'V5 候选':'P0 试验')+' · GameBench';
+    if(v5){
+      const audit=Object.values(data.counts).reduce((s,v)=>s+v,0);
+      const abilities=['视觉空间','非视觉感知','语言与情境','学习与记忆','推理与规划','知识应用','动作控制','响应速度'];
+      const nodes=games.flatMap(g=>Object.values(g.nodes));
+      const band=$('batch');
+      band.textContent='V5 RC1 · '+audit+' 项审查，暂留 '+count+' 项。待逐题验收，尚未冻结或跑分。 ';
+      link(band,'查看 FPS 单发测试 ↗','design.html?batch=v5&example=Skill&game=ViZDoom');
+      const details=add(band,'details','');
+      add(details,'summary','八维分布与选题依据');
+      const metrics=add(details,'div','','abilities');
+      for(const name of abilities){
+        const n=nodes.filter(r=>r.ability===name).length;
+        add(metrics,'span',name+'  '+(n||'未测'));
+      }
+      add(details,'p',Object.entries(data.counts).map(([k,n])=>k+' '+n).join('　')+'。只统计候选归属。FPS 测动作控制，虚拟时间不计模型响应速度。');
+      link(details,'下载全部 '+audit+' 项审查表 ↓','v5-review.csv').download='v5-review.csv';
+    }
   }
   let selected,task,proposal=false;
   const completed=new Set();
@@ -55,7 +73,7 @@ function start(data){
   }
   function sync(){
     const p=new URLSearchParams({example:selected.kind,game:selected.game});
-    if(pilot)p.set('batch','p0');
+    if(pilot)p.set('batch',v5?'v5':'p0');
     if(proposal)p.set('view','demo');
     else p.set('task',task);
     history.replaceState(null,'','?'+p);
@@ -103,10 +121,12 @@ function start(data){
     add(line,'small',n.ability+' · '+n.track);
     add(inspect,'p',n.goal);
     add(inspect,'p','判据 · '+n.evidence);
-    if(pilot)add(inspect,'p','操作 · '+n.rules);
+    if(pilot&&n.rules)add(inspect,'p','操作 · '+n.rules);
     if(n.note)add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');
     if(pilot){
+      if(v5&&n.origin==='V4')link(links,'核对原版判据 ↗','evaluation.html?task='+encodeURIComponent(id));
+      if(v5&&n.origin==='P0')link(links,'核对试验配置 ↗','design.html?batch=p0&task='+encodeURIComponent(id));
       for(const parent of n.requires){
         add(links,'button','前置 · '+selected.nodes[parent].title).onclick=()=>selectNode(parent);
       }
@@ -222,7 +242,10 @@ function start(data){
     const other=$('other');
     other.replaceChildren();
     const more=games.filter(o=>o.game===g.game&&o!==g);
-    if(pilot)link(other,'下载试验目录 ↓','p0-structures.json').download='p0-structures.json';
+    if(v5){
+      link(other,'下载候选目录 ↓','v5-structures.json').download='v5-structures.json';
+      link(other,'下载逐项审查表 ↓','v5-review.csv').download='v5-review.csv';
+    }else if(pilot)link(other,'下载试验目录 ↓','p0-structures.json').download='p0-structures.json';
     else link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
     if(more.length)add(other,'span','其他题型');
     for(const o of more)add(other,'button',o.kind+' · '+total(o)+' 题').onclick=()=>{$('search').value='';choose(o)};
@@ -251,7 +274,7 @@ function start(data){
   document.querySelector('.workspace').hidden=false;
   choose(g,id,params.get('view')==='demo');
 }
-fetch(pilot?'p0-structures.json':'task-structures.json').then(r=>{
+fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json').then(r=>{
   if(!r.ok)throw Error(r.status);
   return r.json();
 }).then(start).catch(error=>{
