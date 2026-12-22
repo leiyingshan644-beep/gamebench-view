@@ -20,6 +20,7 @@ function download(a,obj,name){
 }
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
+const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
 function start(data){
   const classes=data.classes;
   const names={Level:'关卡',Match:'对局',Mission:'任务链',Skill:'专项技能'};
@@ -45,7 +46,14 @@ function start(data){
       const abilities=['视觉空间','非视觉感知','语言与情境','学习与记忆','推理与规划','知识应用','动作控制','响应速度'];
       const nodes=games.flatMap(g=>Object.values(g.nodes));
       const band=$('batch');
-      band.textContent='V5 RC1 · '+audit+' 项审查，暂留 '+count+' 项。待逐题验收，尚未冻结或跑分。 ';
+      const check=data.preflight, stages=check.stages;
+      if(Object.keys(check.status).length!==count ||
+        games.some(g=>Object.keys(g.nodes).some(id=>!stageNames[check.status[id]])))
+        throw Error('任务与验收表不匹配');
+      band.textContent='V5 RC1 · 已审查 '+audit+' 项，候选 '+count+' 题。'+
+        '本地四项通过 '+stages.local+' · 仅启动与复位 '+stages.startup+' · 待验收 '+stages.pending+'。未冻结，未跑模型。 ';
+      link(band,'下载逐题验收表 ↓','v5-acceptance.csv').download='v5-acceptance.csv';
+      band.append('　');
       link(band,'查看 FPS 单发测试 ↗','design.html?batch=v5&example=Skill&game=ViZDoom');
       const details=add(band,'details','');
       add(details,'summary','八维分布与选题依据');
@@ -55,6 +63,8 @@ function start(data){
         add(metrics,'span',name+'  '+(n||'未测'));
       }
       add(details,'p',Object.entries(data.counts).map(([k,n])=>k+' '+n).join('　')+'。只统计候选归属。FPS 测动作控制，虚拟时间不计模型响应速度。');
+      add(details,'p','本地四项包括正确操作、错误操作、差一步和重开复现。参考操作已通过统一入口，不能当作模型成绩。任务卡与判据是否一致、前置任务能否被跳过仍待复核。');
+      add(details,'p',check.version+' · 代码 '+check.commit.slice(0,10)+' · 题包 '+check.suite_sha256.slice(0,12));
       link(details,'下载全部 '+audit+' 项审查表 ↓','v5-review.csv').download='v5-review.csv';
     }
   }
@@ -118,7 +128,7 @@ function start(data){
     inspect.replaceChildren();
     const line=add(inspect,'div','','row');
     add(line,'h3',n.title);
-    add(line,'small',n.ability+' · '+n.track);
+    add(line,'small',n.ability+' · '+n.track+(v5?' · '+stageNames[data.preflight.status[id]]:''));
     add(inspect,'p',n.goal);
     add(inspect,'p','判据 · '+n.evidence);
     if(pilot&&n.rules)add(inspect,'p','操作 · '+n.rules);
@@ -277,7 +287,14 @@ function start(data){
 fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json').then(r=>{
   if(!r.ok)throw Error(r.status);
   return r.json();
-}).then(start).catch(error=>{
+}).then(async data=>{
+  if(v5){
+    const r=await fetch('v5-checks.json');
+    if(!r.ok)throw Error(r.status);
+    data.preflight=await r.json();
+  }
+  start(data);
+}).catch(error=>{
   $('loading').hidden=false;
   $('loading').textContent='未能加载结构，刷新后重试。';
   link($('loading'),'打开逐题表 →','evaluation.html');
