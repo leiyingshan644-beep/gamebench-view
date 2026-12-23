@@ -78,7 +78,7 @@ function start(data){
         throw Error('P1b 表与题库不匹配');
       const left=rows.filter(r=>!r.accepted);
       band.textContent='V5 RC1 · 已审查 '+audit+' 项，候选 '+count+' 题。P1b 工程通过 '+(count-left.length)+' / '+count+
-        '（'+((1-left.length/count)*100).toFixed(1)+'%） · 待复验 '+left.length+'。未冻结，未跑模型。 ';
+        '（'+((1-left.length/count)*100).toFixed(1)+'%） · 待复验 '+left.length+'。未冻结，尚未全量试跑。 ';
       link(band,'下载逐题验收表 ↓','v5-current-acceptance.csv').download='v5-current-acceptance.csv';
       band.append('　');
       link(band,'查看 FPS 单发测试 ↗','design.html?batch=v5&example=Skill&game=ViZDoom');
@@ -88,6 +88,12 @@ function start(data){
           link(backlog,r.title,'design.html?batch=v5&task='+encodeURIComponent(r.id));
           backlog.append('　');
         }
+      }
+      if(data.ballPilot){
+        const q=add(band,'div','Neverball · Qwen3.8 Flash 辅助验收　');
+        const runs=Object.values(data.ballPilot);
+        q.append(runs.length+' 关复测，原生通关 '+runs.filter(r=>r.outcome===2).length+' 关。仅供排查，未计分。');
+        link(q,' 查看脱敏记录 ↓','v5-ball-pilot.json').download='v5-ball-pilot.json';
       }
       const details=add(band,'details','');
       add(details,'summary','八维分布与下一步 · 优先验证原生 VR 反馈');
@@ -195,6 +201,15 @@ function start(data){
       add(block,'p',rec.method+(rec.actions.length?' · 成功操作块数 '+rec.actions.join(' / '):''));
       add(block,'p',rec.note);
       block.open=!rec.accepted;
+      const trace=data.ballPilot?.[id];
+      if(trace){
+        const note=add(inspect,'div','','ball-check');
+        add(note,'strong','Qwen3.8 Flash · AMP1 v4 工程复测（不计分）');
+        const state=['结束时未完成','超时','原生通关','掉出场地'][trace.outcome];
+        add(note,'p',state+' · 金币 '+trace.coins+' / '+trace.required+' · 发往游戏的动作 '+trace.sent+
+          ' · 终局后拦截 '+trace.blocked+' · 模型调用 '+trace.calls+' 次。');
+        add(note,'small',trace.first+' 复测时要求一局即止，按原生回放核对结果。');
+      }
     }
     if(v5 && describeProof(id)){
       const note=add(inspect,'p','反馈复验 · '+describeProof(id)+' 仅作工程检查，未计入非视觉感知。');
@@ -367,6 +382,15 @@ fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json')
     const ledger=await fetch('v5-p1b.json?v=1');
     if(!ledger.ok)throw Error(ledger.status);
     data.p1b=await ledger.json();
+    // An optional diagnostic must never replace, or block, the acceptance ledger.
+    try{
+      const report=await (await fetch('v5-ball-pilot.json?v=1')).json();
+      const records=Object.entries(report.tasks);
+      if(report.source===data.p1b.commit && report.scored===false && records.length===4 &&
+          records.every(([id,row])=>id.startsWith('neverball_v4_') &&
+            data.p1b.tasks[id]?.card_sha256===row.card_sha256 &&
+            [0,1,2,3].includes(row.outcome)))data.ballPilot=report.tasks;
+    }catch{ /* Other snapshots can omit this diagnostic. */ }
   }
   start(data);
 }).catch(error=>{

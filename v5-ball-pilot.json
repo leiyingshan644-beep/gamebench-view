@@ -1,0 +1,50 @@
+{
+  "source": "a558661b3478d796cb94d44ca36fe7576b8c89fb",
+  "scored": false,
+  "tasks": {
+    "neverball_v4_slalom": {
+      "card_sha256": "48f76c8fe2eafc60e680d175b84c52c891bd15db3edf717fa3fa6b0c3ff01505",
+      "first": "首轮超时后重开，末局回放无法还原首次结果。",
+      "outcome": 1,
+      "coins": 10,
+      "required": 50,
+      "sent": 10,
+      "blocked": 1,
+      "calls": 7,
+      "replay_sha256": "970f5ed38363a8dfcec546f4fad53a8ffb7e986f0b142a2f0fbcf456e3daa362"
+    },
+    "neverball_v4_roundlaby": {
+      "card_sha256": "d8fdcb6aed2a57e6be5fa434d2cdc14cfde20083e8a7bd36e612c69b81b38224",
+      "first": "首轮超时，框架记录动作耗尽。",
+      "outcome": 1,
+      "coins": 32,
+      "required": 50,
+      "sent": 46,
+      "blocked": 0,
+      "calls": 14,
+      "replay_sha256": "0ff84d67030e3a718bf87136537176ea1954457cdfc9cdc2bbced7ae148fcf58"
+    },
+    "neverball_v4_easyhalfpipe": {
+      "card_sha256": "a189c5d1688c9a838b1fb90fcea7334ae2532cb43fb51d5e6e2be110ca4cdbc9",
+      "first": "首轮超时后重开，末局回放无法还原首次结果。",
+      "outcome": 0,
+      "coins": 36,
+      "required": 50,
+      "sent": 22,
+      "blocked": 0,
+      "calls": 13,
+      "replay_sha256": "bce0da9f02bf09c25e34073a5dcc8042319e78a0dadd9a9ffb86f9ece07e1c8e"
+    },
+    "neverball_v4_mazebump": {
+      "card_sha256": "3c40214a05ee83244257c6add8e1ab1bd43c14c573da0b647f9341b9433b60a4",
+      "first": "首轮掉出场地后重开，末局回放无法还原首次结果。",
+      "outcome": 3,
+      "coins": 0,
+      "required": 60,
+      "sent": 13,
+      "blocked": 0,
+      "calls": 11,
+      "replay_sha256": "c38305f430bf70a0bfc051ce623b1804386ec1f33b54d985abc36a2da3888247"
+    }
+  }
+}
