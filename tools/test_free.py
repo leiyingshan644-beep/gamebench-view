@@ -33,3 +33,27 @@ class FreePreview(unittest.TestCase):
         mi = next(g for g in groups if g['game']=='Mindustry')
         self.assertEqual([t['card_sha256'] for t in mi['tasks']],
                          [t['card']['card_sha256'] for t in factory['tasks']])
+
+    def test_dimension_gaps(self):
+        from collections import Counter
+        base=json.loads((ROOT/'v5-p1b.json').read_text())['tasks']
+        data=json.loads((ROOT/'v5-free.json').read_text())
+        current=Counter(t['ability'] for t in base.values() if t['accepted'])
+        extra=Counter()
+        ids=set(base)
+        for g in data['games']:
+            for t in g['tasks']:
+                self.assertNotIn(t['id'],ids)
+                ids.add(t['id'])
+                self.assertFalse(t['in_rc1'] or t['score_eligible'])
+                if t['ability_status']=='已归类':
+                    self.assertEqual(t['state'],'重复通过')
+                    extra[g['ability']]+=1
+        for t in data['pilots']:
+            self.assertNotIn(t['id'],ids)
+            ids.add(t['id'])
+            self.assertFalse(t['in_rc1'] or t['score_eligible'])
+        self.assertEqual(extra,{'语言与情境':10,'知识应用':9})
+        self.assertEqual(sum(extra.values()),data['classified'])
+        self.assertEqual(sum(current.values()),162)
+        self.assertEqual(sum(min(20,n) for n in (current+extra).values()),109)

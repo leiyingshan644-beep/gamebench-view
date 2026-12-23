@@ -1,17 +1,79 @@
 {
+  "pilots": [
+    {
+      "id": "recall-order",
+      "game": "ViZDoom",
+      "ability": "学习与记忆",
+      "goal": "依次记住四个场景，按出现顺序逐一重打。",
+      "win": "四场均须在重现的原局内单发击杀、存活并提前结束。",
+      "in_rc1": false,
+      "score_eligible": false
+    },
+    {
+      "id": "recall-reverse",
+      "game": "ViZDoom",
+      "ability": "学习与记忆",
+      "goal": "依次记住四个场景，按最后一个到第一个的顺序重打。",
+      "win": "四场均须在重现的原局内单发击杀、存活并提前结束。",
+      "in_rc1": false,
+      "score_eligible": false
+    },
+    {
+      "id": "recall-bind",
+      "game": "ViZDoom",
+      "ability": "学习与记忆",
+      "goal": "记住四个代号与目标位置的对应关系，按随后打乱的代号重打。",
+      "win": "四场均须在重现的原局内单发击杀、存活并提前结束。",
+      "in_rc1": false,
+      "score_eligible": false
+    },
+    {
+      "id": "recall-update",
+      "game": "ViZDoom",
+      "ability": "学习与记忆",
+      "goal": "记住四个代号，随后两次同名场景替换旧位置。按打乱的代号重打最新版本。",
+      "win": "四场均须在重现的原局内单发击杀、存活并提前结束。",
+      "in_rc1": false,
+      "score_eligible": false
+    },
+    {
+      "id": "speed-doom-basic",
+      "game": "ViZDoom",
+      "ability": "响应速度",
+      "goal": "basic · 画面出现后 750 毫秒内首次向敌人一侧横移，对准后单发击杀。首个方向错误、超时或未命中均失败。",
+      "win": "首次方向正确且按时，原作单发击杀。",
+      "in_rc1": false,
+      "score_eligible": false
+    },
+    {
+      "id": "speed-doom-simpler",
+      "game": "ViZDoom",
+      "ability": "响应速度",
+      "goal": "simpler_basic · 画面出现后 750 毫秒内首次向敌人一侧横移，对准后单发击杀。首个方向错误、超时或未命中均失败。",
+      "win": "首次方向正确且按时，原作单发击杀。",
+      "in_rc1": false,
+      "score_eligible": false
+    }
+  ],
+  "classified": 19,
   "shortfall": 12,
-  "version": "gamebench-v5-free.dev1",
+  "version": "gamebench-v5-free.dev2",
   "approved": false,
   "evidence": {
     "free-bridge.jsonl": "8e02e5cfe11eff07c6db0af0ea4b4e7c0ac369b000e51db3e317445ff6f0ab4b",
     "memory-probe.jsonl": "3e35cefba9d9818ab017afd2ebd67543d9957c2f0f98ecff38172156ce932528",
     "lift-fixture.jsonl": "13959ddd5de10731818d344d71c2a20bac46f0875817349e7539f27cfcc226fa",
+    "audio-impulse.jsonl": "9837cec45f262af166a1f515c07f1d597e1b56292698e375d0599ce141314a1f",
+    "audio-conditions.jsonl": "49d1112f644ea1d03af4ef5f84a2b88121035843f05c53f8db72f091dfe4f094",
+    "audio-null-sink.jsonl": "5721d560bcf358c23b57e19d1221140d4cecd850bcfc22bc48b9b66ff71fbca7",
     "mindustry-v2.jsonl": "4fb8a48c8de67002ac5b3b1151eaf8f7cc593b1774eff681bb730026a5424cf1",
     "impulse-routes.jsonl": "020270e54f7a8237e23721cdeab4958281b59299acebf1e6df63c3b93268a2f4",
     "impulse-retest.jsonl": "6d477dfe324aee9e6aa7b913d5bf622432acf16dba24f4a3a516b7e93c0b9ab1",
-    "sonic.jsonl": "d9f62670957a2727d303430373ad3e0bc09dfa3511a838438142b8faec68050f",
+    "language-v2.jsonl": "83504ff7dacb00539204566c701b2a32ca76245eafd9a80e31c53ad4f4087f2e",
     "quaver.jsonl": "b2ecbcd9e3d68112eb5358388441dbb8e2d0b7df36b796ccbe6869d63b078d4c",
-    "shapez.jsonl": "c5efb83d64b77900d0242ecf3caf9716ea078f004e696742a7d119bfd983fad1"
+    "shapez.jsonl": "c5efb83d64b77900d0242ecf3caf9716ea078f004e696742a7d119bfd983fad1",
+    "recall-native.jsonl": "3fce26a1000d1ed01bf5c6ed3c5f9d7741d20979ded6dc3d8fc1e088caab5d7b",
+    "speed-doom.jsonl": "86f78c88bb536db7fe9df4dd523d11848ebd1868938e5ea87e026382d53a12a8"
   },
   "games": [
     {
@@ -26,6 +88,10 @@
       "tasks": [
         {
           "id": "mindustry-graphite-defense",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "用煤制石墨为 Duo 供弹，守住第一波。",
           "win": "每波需击落当波全部敌机（首波 2 架），核心和 Duo 存活，炮塔开火。每阶段压制至少 4 份石墨，炮塔新收至少 16 发弹药，其中出敌后至少 8 发。",
           "card_sha256": "e6a93ef0b4f6a557598368bcb626fa0ef6b3a81e375f5212d09ed6fdfd9ebd1d",
@@ -33,6 +99,10 @@
         },
         {
           "id": "mindustry-silicon-split",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "从空线开始，先通过第一波，再在同一地图分流煤。第二波守住防线，同时将硅运回核心。",
           "win": "每波需击落当波全部敌机（首波 2 架，第二波 3 架），核心和 Duo 存活，炮塔开火。每阶段压制至少 4 份石墨，炮塔新收至少 16 发弹药，其中出敌后至少 8 发。第二阶段核心净增至少 10 硅。",
           "card_sha256": "efbd0857d9e4debb6de29725023705cfe8f2748b56d6aed99ac2b9ae0045b965",
@@ -40,6 +110,10 @@
         },
         {
           "id": "mindustry-graphite-reserve",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "从空线建立防线。首波过后分流压机成品，第二波兼顾炮塔补弹与核心石墨储备。",
           "win": "每波需击落当波全部敌机（首波 2 架，第二波 3 架），核心和 Duo 存活，炮塔开火。每阶段压制至少 4 份石墨，炮塔新收至少 16 发弹药，其中出敌后至少 8 发。第二阶段核心净增至少 4 石墨。",
           "card_sha256": "bb4f790664fbb7c73703ff630beee1e512e2557f6a7bb546b11b6297b66cd1ed",
@@ -51,7 +125,7 @@
       "game": "Impulse Response",
       "kind": "Mission",
       "ability": "非视觉感知待验证",
-      "note": "原作房间、键盘和双声道声音。部分走位失败后调整路线重试。参考程序读取位置，需做静音对照，尚不能计入非视觉感知。",
+      "note": "原作房间、键盘和双声道声音。部分走位失败后调整路线重试。参考程序读取位置。12 次开场采音均偏短，预热补丁待原作复验，声音依赖未证实。",
       "quota": 4,
       "verified": 6,
       "seen": 6,
@@ -59,6 +133,10 @@
       "tasks": [
         {
           "id": "impulse-airlock",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "从冷冻区走廊找到出口，进入一层走廊。",
           "win": "从冷冻区走廊找到出口，进入一层走廊。 按指定顺序完成，以原作房间或设备状态变化为准。",
           "card_sha256": "729f910a250bb2c9b72fdad430b271753ad63d6c8f0eddf627b91b9243180c8d",
@@ -66,6 +144,10 @@
         },
         {
           "id": "impulse-supply",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "听声找到一层储物间，进入房间。",
           "win": "听声找到一层储物间，进入房间。 按指定顺序完成，以原作房间或设备状态变化为准。",
           "card_sha256": "0d88912bbb81b20e84cb8c362834238c8cb44115a25de73bbf7b43fb31911eed",
@@ -73,6 +155,10 @@
         },
         {
           "id": "impulse-medical",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "在一层配电盘同时为诊断舱和医疗终端供电。",
           "win": "在一层配电盘同时为诊断舱和医疗终端供电。 按指定顺序完成，以原作房间或设备状态变化为准。",
           "card_sha256": "242bc1f01376bbd5f6a9575bd00f0ffa285c7be6575bbc60bb92b92e2ecdaf42",
@@ -80,6 +166,10 @@
         },
         {
           "id": "impulse-return",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "沿二层走廊找到储物间，触发房间介绍，从入口返回原走廊。",
           "win": "沿二层走廊找到储物间，触发房间介绍，从入口返回原走廊。 按指定顺序完成，以原作房间或设备状态变化为准。",
           "card_sha256": "7665ed3968df60c65441e90b4e4845dfe383550315bc77ed30b31144ffb73321",
@@ -87,6 +177,10 @@
         },
         {
           "id": "impulse-vent",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "前往舰桥发现毒气，返回走廊，在储物间接通舰桥通风并清除毒气。",
           "win": "前往舰桥发现毒气，返回走廊，在储物间接通舰桥通风并清除毒气。 按指定顺序完成，以原作房间或设备状态变化为准。",
           "card_sha256": "7cbcd80493f256fe8664b51f1cc6b86cbde1ce1ca0f9b319bb6c89d1a598b2d1",
@@ -94,6 +188,10 @@
         },
         {
           "id": "impulse-reboot",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "听声定位服务器并完成重启。",
           "win": "听声定位服务器并完成重启。 按指定顺序完成，以原作房间或设备状态变化为准。",
           "card_sha256": "fd27b1f6fe2db559f7b88616b14861f44836ce7a137ad3e02a169c746f597459",
@@ -113,6 +211,10 @@
       "tasks": [
         {
           "id": "rflex-0",
+          "development": "已写适配器 · 尚未跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "在 Reignite 中避开障碍，连续存活 60 秒。",
           "win": "当前关卡出现原生胜利，游戏时间至少 60000 毫秒且未死亡。",
           "card_sha256": "8d02061913fe037c9113dcbc63c567bf85e7c9f9bf6722bfdb9714f8bf3d8d2a",
@@ -120,6 +222,10 @@
         },
         {
           "id": "rflex-1",
+          "development": "已写适配器 · 尚未跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "在 Handicapped 中避开障碍，连续存活 60 秒。",
           "win": "当前关卡出现原生胜利，游戏时间至少 60000 毫秒且未死亡。",
           "card_sha256": "fcafd29eb694059910529134d1411affb72e31a4e3dcc56cfb3f552c3d1c4fd9",
@@ -127,6 +233,10 @@
         },
         {
           "id": "rflex-2",
+          "development": "已写适配器 · 尚未跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "在 LaserDragon 中避开障碍，连续存活 60 秒。",
           "win": "当前关卡出现原生胜利，游戏时间至少 60000 毫秒且未死亡。",
           "card_sha256": "872cd399dddec5ed06c0dbf7fd62e01c808fda0fc52e0401455c73f88516b943",
@@ -134,6 +244,10 @@
         },
         {
           "id": "rflex-3",
+          "development": "已写适配器 · 尚未跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "在 SteppingIntoMadness 中避开障碍，连续存活 60 秒。",
           "win": "当前关卡出现原生胜利，游戏时间至少 60000 毫秒且未死亡。",
           "card_sha256": "742e1c671e74c3bcfc1c20830b0750796b58dae6db69613ea681ba0879a8d308",
@@ -141,6 +255,10 @@
         },
         {
           "id": "rflex-4",
+          "development": "已写适配器 · 尚未跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "在 Machinarium 中避开障碍，连续存活 60 秒。",
           "win": "当前关卡出现原生胜利，游戏时间至少 60000 毫秒且未死亡。",
           "card_sha256": "1047a7552083f3a17a583f9b7a2a0072d3aecfbdff2e02c1c1a7b835b331770e",
@@ -163,14 +281,18 @@
       "game": "The Murder of Sonic the Hedgehog",
       "kind": "Skill",
       "ability": "语言与情境",
-      "note": "使用原作 Ink 剧情和选项。5 个独立决策点逐项复测，未覆盖完整调查和跑酷。",
+      "note": "使用原作 Ink 剧情和选项。10 个独立决策点逐选项测试、重置并交换顺序。不代表完整调查或跑酷通关。",
       "quota": 3,
-      "verified": 5,
-      "seen": 5,
+      "verified": 10,
+      "seen": 10,
       "met": true,
       "tasks": [
         {
           "id": "sonic-closet",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "餐车密室。结合前情和原作台词选择能推进剧情的答复。",
           "win": "首次选择进入下一剧情节点。",
           "card_sha256": "28381d360512ff13fa3b3664e294e7131f8d66604b56ba538a444b86af4918f2",
@@ -178,6 +300,10 @@
         },
         {
           "id": "sonic-distraction",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "掩护分工。结合前情和原作台词选择能推进剧情的答复。",
           "win": "首次选择进入下一剧情节点。",
           "card_sha256": "eb318b1a88361d8f280e7399207d2e0f5ca798a929dd90aea376f4705a9d9b68",
@@ -185,6 +311,10 @@
         },
         {
           "id": "sonic-arms",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "机械臂危机。结合前情和原作台词选择能推进剧情的答复。",
           "win": "首次选择进入下一剧情节点。",
           "card_sha256": "fec4390fabe4bbebf7fccc22477165bb9c4f17e96b745d3fb39381bad609b273",
@@ -192,6 +322,10 @@
         },
         {
           "id": "sonic-alibi",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "不在场证明。结合前情和原作台词选择能推进剧情的答复。",
           "win": "首次选择进入下一剧情节点。",
           "card_sha256": "8ca0ea214758b0d0a184e3d9d7d8d286765a6958ebbba289fff562a9aacf702d",
@@ -199,9 +333,68 @@
         },
         {
           "id": "sonic-witness",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "证词矛盾。结合前情和原作台词选择能推进剧情的答复。",
           "win": "首次选择进入下一剧情节点。",
           "card_sha256": "3d864ccf09eb521e2383127eff49c432b86d2622c1e788afc4716617e577c15f",
+          "state": "重复通过"
+        },
+        {
+          "id": "sonic-guard-plan",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
+          "goal": "接近守卫。结合前情和原作台词选择能推进剧情的答复。",
+          "win": "首次选择进入下一剧情节点。",
+          "card_sha256": "0e0f6e07c196d661490bf5e7154c4a355afd38f2bc450c88326d646705e58c80",
+          "state": "重复通过"
+        },
+        {
+          "id": "sonic-access",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
+          "goal": "取得门卡。结合前情和原作台词选择能推进剧情的答复。",
+          "win": "首次选择进入下一剧情节点。",
+          "card_sha256": "9d6dea3f65d43ff0e55198b3aa7bb822aeda6b89aa23f9b3439a40ea9bc8e727",
+          "state": "重复通过"
+        },
+        {
+          "id": "sonic-exit",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
+          "goal": "掩护撤离。结合前情和原作台词选择能推进剧情的答复。",
+          "win": "首次选择进入下一剧情节点。",
+          "card_sha256": "e9c37aca99d1fa43b22a2889371c0a499ffc02f1faf6d080b8a4e7b7deeaea40",
+          "state": "重复通过"
+        },
+        {
+          "id": "sonic-arcade",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
+          "goal": "街机现场。结合前情和原作台词选择能推进剧情的答复。",
+          "win": "首次选择进入下一剧情节点。",
+          "card_sha256": "177b0a9c8510cf60f772017527e37e14f7b9aaee200f5dcec19e4729c030ca08",
+          "state": "重复通过"
+        },
+        {
+          "id": "sonic-blueprint",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
+          "goal": "图纸证人。结合前情和原作台词选择能推进剧情的答复。",
+          "win": "首次选择进入下一剧情节点。",
+          "card_sha256": "fd43f62c00bcb016fc13b0d198a36269293e23e0ecb55ec5bcc6a3ed05b62406",
           "state": "重复通过"
         }
       ]
@@ -218,6 +411,10 @@
       "tasks": [
         {
           "id": "quaver-2072",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Princess Of Winter，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "256535308748ebe2cd055f406c07a220ae99c817ad3f14e719990ca08da408b5",
@@ -225,6 +422,10 @@
         },
         {
           "id": "quaver-1416",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Csikos Post，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "8520879579a381e6f44bdfc0db9b74e512599fca67d45a18241a04107c71a62c",
@@ -232,6 +433,10 @@
         },
         {
           "id": "quaver-10932",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Fantasy Collision，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "8324ae8743c2e38024ddcf9c30658de7c11eb5ba3472ec447ce2385b167648b0",
@@ -239,6 +444,10 @@
         },
         {
           "id": "quaver-98405",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Dead Rabbit And Witch's Blood，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "fbd1f3784e8cdb82ecaceb7ff4b2f2d2515e08c3e843f1d7c2d9414f911f0046",
@@ -246,6 +455,10 @@
         },
         {
           "id": "quaver-1159",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 CrossOver，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "fe40c867fa51817bcf09e53d0e1d9871276dcd4d1dcc704d8b25473cbae21d74",
@@ -253,6 +466,10 @@
         },
         {
           "id": "quaver-12290",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Disorder，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "1d7a4b752daeddd00e35df5aee2d99fc3d74a96c4a3ba3e2ede95ab7491a9a71",
@@ -260,6 +477,10 @@
         },
         {
           "id": "quaver-10864",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Flowering Night，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "19e8a3ac6c339315f9aa553b30be55c9116ac95ee89d19bf7fbbfcf2304218ce",
@@ -267,6 +488,10 @@
         },
         {
           "id": "quaver-11508",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 vibing oustide the supermarket at 1am，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "3515968f87105fcf9b3417c1b2f97bf9e574ae661b385f88cedbeb8b25c5e26c",
@@ -274,6 +499,10 @@
         },
         {
           "id": "quaver-9118",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Umami Packed Mountaineering，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "357e87516effcb934fadfc15ac8b9113870e052c4c8a41e731b29943eb84a927",
@@ -281,6 +510,10 @@
         },
         {
           "id": "quaver-13",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "完整演奏 Have A Party Time!，全连通过。",
           "win": "完整谱面以游戏回放器判定，未失败、全连、准确率至少 90%，结束前释放全部按键。",
           "card_sha256": "d1b0bdf41dc30ad4df2c56dcddf6460ee00437bcb562e2403d0740865c44c54a",
@@ -300,6 +533,10 @@
       "tasks": [
         {
           "id": "lift-position",
+          "development": "仅本地单测通过",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "观察两轮位置，选出坐标变化的一个物件。",
           "win": "选取与目标完全相符的物件集合，顺序不限。",
           "card_sha256": "2ed877b71efd6d5663ba0bb6c6874cd56b7ab6bb0877b3e849a6feed2fd61963",
@@ -307,6 +544,10 @@
         },
         {
           "id": "lift-rotation",
+          "development": "仅本地单测通过",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "观察两轮朝向，选出角度变化的两个物件。",
           "win": "选取与目标完全相符的物件集合，顺序不限。",
           "card_sha256": "43534e5c903213ac05e2da7168308a99e0f74ca0d5d2d7c20f1db0cb41776390",
@@ -314,6 +555,10 @@
         },
         {
           "id": "lift-appearance",
+          "development": "仅本地单测通过",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "观察纹理及杯具，选出第二轮外观变化的两个物件。",
           "win": "选取与目标完全相符的物件集合，顺序不限。",
           "card_sha256": "eca5cad8a60a01cf679bdd1b847446ccfa8e44360bf9f372b65d02370aa3552b",
@@ -321,6 +566,10 @@
         },
         {
           "id": "lift-update",
+          "development": "仅本地单测通过",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "共三轮。以第二轮为参照，选出第三轮才首次变化的两个项目，排除复原项。",
           "win": "选取与目标完全相符的物件集合，顺序不限。",
           "card_sha256": "6c5ad74544025adf13631955beb6869fe605e55900d5633f9cfc4c95585671c3",
@@ -328,6 +577,10 @@
         },
         {
           "id": "lift-revert",
+          "development": "仅本地单测通过",
+          "ability_status": "待验证",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "共四轮。选出中途变化过且最后恢复至首轮状态的两个项目，排除一直未变项。",
           "win": "选取与目标完全相符的物件集合，顺序不限。",
           "card_sha256": "58fa67bdd0e787d688f13107679789161b472c24deebc364f159f1cb17ad2e7b",
@@ -347,6 +600,10 @@
       "tasks": [
         {
           "id": "shapez-hub-1",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "HUB 第 1 级。交付 35 个圆形（CuCuCuCu）。前置关由环境从空档正常重放。",
           "win": "本级对应图形交付足额，游戏原生 HUB 发出本级完成事件并升级。",
           "card_sha256": "4df9fbc6e71bbe722eb2481bec48437c9205c05a27184e17315217d6526c9b06",
@@ -354,6 +611,10 @@
         },
         {
           "id": "shapez-hub-2",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "HUB 第 2 级。交付 45 个左半圆（----CuCu）。前置关由环境从空档正常重放。",
           "win": "本级对应图形交付足额，游戏原生 HUB 发出本级完成事件并升级。",
           "card_sha256": "2641ef19037f802edde54e5937972d24f65c06800cb176d66f68319de1b6db2c",
@@ -361,6 +622,10 @@
         },
         {
           "id": "shapez-hub-3",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "HUB 第 3 级。交付 90 个正方形（RuRuRuRu）。前置关由环境从空档正常重放。",
           "win": "本级对应图形交付足额，游戏原生 HUB 发出本级完成事件并升级。",
           "card_sha256": "1deef8a07d2357d0344bafb4b02a5a0dc5980d79cdc5024029708d15b7768b6e",
@@ -368,6 +633,10 @@
         },
         {
           "id": "shapez-hub-4",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "HUB 第 4 级。交付 70 个右半正方形（RuRu----）。前置关由环境从空档正常重放。",
           "win": "本级对应图形交付足额，游戏原生 HUB 发出本级完成事件并升级。",
           "card_sha256": "9a8dfb52647eab05bb5c875025c857a187f063d356c64a903ce32d3fd1408caa",
@@ -375,6 +644,10 @@
         },
         {
           "id": "shapez-hub-5",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "HUB 第 5 级。交付 160 个上半圆（Cu----Cu）。前置关由环境从空档正常重放。",
           "win": "本级对应图形交付足额，游戏原生 HUB 发出本级完成事件并升级。",
           "card_sha256": "344dc83d1fd640f8fd123aa3d4c73fd0d2c128a9e25cafc11c1e9241a9b6767c",
@@ -382,6 +655,10 @@
         },
         {
           "id": "shapez-hub-6",
+          "development": "已开发 · 已重复跑通",
+          "ability_status": "已归类",
+          "in_rc1": false,
+          "score_eligible": false,
           "goal": "HUB 第 6 级。交付 160 个右上四分之一圆（Cu------）。前置关由环境从空档正常重放。",
           "win": "本级对应图形交付足额，游戏原生 HUB 发出本级完成事件并升级。",
           "card_sha256": "a48d080a7cbc641f59d5f09c4affc712755f2730a76a6dc7424aed402ab55b1c",
@@ -390,9 +667,9 @@
       ]
     }
   ],
-  "tasks": 40,
-  "verified": 30,
+  "tasks": 45,
+  "verified": 35,
   "met": 5,
   "minimum": 30,
-  "commit": "f6e99a0993b524386f58548826c29939f842a123"
+  "commit": "16129fabf0197156d1f5c7d4aab1b8adb3fa883b"
 }
