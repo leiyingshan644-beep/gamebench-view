@@ -3,8 +3,8 @@
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>任务结构 · GameBench</title>
-<link rel="stylesheet" href="site-nav.css">
-<link rel="stylesheet" href="design.css?v=v5rc2review4">
+<link rel="stylesheet" href="site-nav.css?v=rc2a">
+<link rel="stylesheet" href="design.css?v=rc2a">
 <header><nav class="site-nav" aria-label="主导航">
 <a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
 <a href="games.html">游戏库</a>
@@ -14,7 +14,7 @@
 </nav></header>
 <main>
 <div class="row"><h1>任务与判分</h1>
-<div class="task-views"><a href="design.html" aria-current="page">结构图</a><a href="evaluation.html">逐题表</a><a id="pilot" href="design.html?batch=p0">P0 试验</a><a id="rc" href="design.html?batch=v5">V5 候选</a></div></div>
+<div class="task-views"><a href="design.html" aria-current="page">结构图</a><a href="evaluation.html">逐题表</a><a id="pilot" href="design.html?batch=p0">P0 试验</a><a id="rc" href="design.html?batch=v5">RC1 存档</a></div></div>
 <div id="batch" hidden></div>
 <div id="types" role="group" aria-label="按单题结构浏览"></div>
 <div id="loading" role="status">正在加载任务目录…</div>
@@ -41,12 +41,12 @@
 <footer>
 <details><summary>计分与解锁说明</summary>
 <p><strong>每题一个主维度。</strong> 视觉空间、非视觉感知、语言与情境、学习与记忆、推理与规划、知识应用、动作控制、响应速度。四类共用一套计分方式。合格题在维度内先按游戏求均值，再按游戏等权汇总。Skill 不另算总分，也不重复计入多个维度。</p>
-<p><strong>按证据归类。</strong> 例如记住封存订单考学习与记忆，交替出拳考动作控制。只有完成任务确实依赖声音、振动或姿态信号，且通过信号遮蔽对照与判据验收，才考虑计入非视觉感知。当前该维度未测，嗅觉无可用测量，调试题与代理向量不能填分。</p>
+<p><strong>按证据归类。</strong> 例如记住封存订单考学习与记忆，交替出拳考动作控制。只有完成任务确实依赖声音、振动或姿态信号，且通过信号遮蔽对照与判据验收，才考虑计入非视觉感知。RC2 已验收听觉任务，触觉、动觉与嗅觉未测，调试题与代理向量不能填分。</p>
 <p><strong>新链的计分约定。</strong> Mission 必须通过父题才开放子题。继承同一份已验证的父状态，失败只阻断自己的后续分支。父题只计一次，未解锁不记零，保留在计划数中。展示有效题数、计划数和未解锁数，覆盖不全不发布整套正式总分。关卡序号、对局档位与树深均不作分数权重。</p>
 <p>此页展示工程设计与现有目录的对应关系。模拟解锁只在本页生效，旧实验仍按各自版本独立运行与计分。<a href="design-examples.json">查看四例的节点定义 ↗</a></p>
 </details>
 <details><summary>数据下载与旧版索引</summary>
-<div class="links"><a href="task-structures.json" download>全部结构 JSON</a><a href="task-design.csv" download>分类 CSV</a><a href="evaluation.csv" download>判据 CSV</a><a href="tasks.html">18 域旧表</a><a href="challenge.html">进阶关卡</a><a href="vr.html">VR 档案</a><a href="native-v4.html">V4 版本</a><a href="coverage.html">实验覆盖</a></div>
-<p>图中按单题类型统计，同一游戏可能出现在多个类。目录含 36 款游戏、5 组规则练习和 16 个专项环境。模拟解锁与拟新增节点不计入 179 题。</p></details>
+<div class="links"><a href="rc2-catalog.json" download>RC2 结构 JSON</a><a href="rc2-tasks.csv" download>RC2 逐题 CSV</a></div><div class="links"><a href="task-structures.json" download>V4 结构 JSON</a><a href="task-design.csv" download>V4 分类 CSV</a><a href="evaluation.csv" download>V4 判据 CSV</a><a href="tasks.html">18 域旧表</a><a href="challenge.html">进阶关卡</a><a href="vr.html">VR 档案</a><a href="native-v4.html">V4 版本</a><a href="coverage.html">实验覆盖</a></div>
+<p>同一游戏可能出现在多个类。V4 历史目录含 36 款游戏、5 组规则练习和 16 个专项环境。模拟解锁与拟新增节点不计入 179 题。</p></details>
 </footer></main>
-<script src="design-ui.js?v=v5rc2review4"></script></html>
+<script src="rc2.js?v=rc2a"></script><script src="design-ui.js?v=rc2a"></script></html>

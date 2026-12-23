@@ -20,6 +20,8 @@ function download(a,obj,name){
 }
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
+let latest=rc2.latest;
+const legacyLink='evaluation.html?batch=v4&';
 const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
 function coverageTable(pane,review,data,eng){
   const dims=['非视觉感知','响应速度','学习与记忆','语言与情境','知识应用','推理与规划','动作控制','视觉空间'];
@@ -279,6 +281,11 @@ function start(data){
   const games=Object.values(classes).flatMap(c=>c.games);
   const total=g=>Object.keys(g.nodes).length;
   const groups=Object.keys(classes);
+  if(!pilot){
+    rc2.banner($('batch'),latest?data:null,'design.html');
+    if(!latest)document.querySelector('.task-views a:nth-child(2)').href='evaluation.html?batch=v4';
+    if(latest)document.title='V5 RC2 · 任务与判分 · GameBench';
+  }
   if(pilot){
     document.body.classList.add(v5?'review':'pilot');
     document.querySelector('footer').hidden=true;
@@ -287,8 +294,8 @@ function start(data){
     const count=games.reduce((n,g)=>n+total(g),0);
     $('batch').hidden=false;
     $('batch').textContent='P0 试验 · '+games.length+' 款游戏 / '+count+' 个配置，含旧任务改版。独立验收，不计入原版 179 题或实验得分。';
-    document.querySelector('.task-views a').textContent='原版结构图';
-    document.querySelector('.task-views a:nth-child(2)').textContent='原版逐题表';
+    document.querySelector('.task-views a').textContent='RC2 结构图';
+    document.querySelector('.task-views a:nth-child(2)').textContent='RC2 逐题表';
     document.title=(v5?'V5 候选':'P0 试验')+' · GameBench';
     if(v5){
       const audit=Object.values(data.counts).reduce((s,v)=>s+v,0);
@@ -375,6 +382,7 @@ function start(data){
   function sync(){
     const p=new URLSearchParams({example:selected.kind,game:selected.game});
     if(pilot)p.set('batch',v5?'v5':'p0');
+    if(!pilot&&!latest)p.set('batch','v4');
     if(proposal)p.set('view','demo');
     else p.set('task',task);
     if(document.querySelector('.free-preview[open]'))p.set('extra','free');
@@ -450,23 +458,29 @@ function start(data){
       const note=add(inspect,'p','反馈复验 · '+describeProof(id)+' 仅作工程检查，未计入非视觉感知。');
       link(note,' 查看依据 ↗',vrPlan);
     }
-    if(pilot&&n.rules)add(inspect,'p','操作 · '+n.rules);
+    if((pilot||latest)&&n.rules)add(inspect,'p','操作 · '+n.rules);
     if(n.note&&!(v5&&describeProof(id)))add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');
-    if(pilot){
-      if(v5&&n.origin==='V4')link(links,'核对原版判据 ↗','evaluation.html?task='+encodeURIComponent(id));
+    if(latest){
+      link(links,'逐题判据 ↗','evaluation.html?task='+encodeURIComponent(id));
+      link(links,'验收记录 ↗',rc2.evidence(data,{...n,id}));
+      for(const parent of n.requires){
+        add(links,'button','前置 · '+selected.nodes[parent].title).onclick=()=>selectNode(parent);
+      }
+    }else if(pilot){
+      if(v5&&n.origin==='V4')link(links,'核对原版判据 ↗',legacyLink+'task='+encodeURIComponent(id));
       if(v5&&n.origin==='P0')link(links,'核对试验配置 ↗','design.html?batch=p0&task='+encodeURIComponent(id));
       for(const parent of n.requires){
         add(links,'button','前置 · '+selected.nodes[parent].title).onclick=()=>selectNode(parent);
       }
-    }else link(links,'查看判分与实验 ↗','evaluation.html?task='+encodeURIComponent(id));
+    }else link(links,'查看判分与实验 ↗',legacyLink+'task='+encodeURIComponent(id));
     add(links,'code',id);
     sync();
   }
   function draw(){
     const graph=$('graph');
     graph.className=''; graph.replaceChildren();
-    if(pilot&&Object.values(selected.nodes).some(n=>n.requires.length))graph.className='fork';
+    if((pilot||latest)&&Object.values(selected.nodes).some(n=>n.requires.length))graph.className='fork';
     for(const group of selected.groups){
       const box=add(graph,'div','','group'+(group.ids.length>12?' dense':''));
       const ordered=['sequence','tiers'].includes(group.mode);
@@ -549,7 +563,7 @@ function start(data){
     if(missing.length){
       add(planned,'p','以下游戏计划开发 '+g.kind+'，点击查看现有题型。');
       const links=add(planned,'div','','links');
-      for(const o of missing)link(links,o.game+' · '+o.kind,'design.html?example='+o.kind+'&game='+encodeURIComponent(o.game));
+      for(const o of missing)link(links,o.game+' · '+o.kind,'design.html?'+(latest?'':'batch=v4&')+'example='+o.kind+'&game='+encodeURIComponent(o.game));
     }
     $('all').textContent='下载 '+g.kind+' 全类 JSON ↓';
     download($('all'),{version:data.version,catalog:data.catalog,kind:g.kind,...c},g.kind);
@@ -571,11 +585,14 @@ function start(data){
     const other=$('other');
     other.replaceChildren();
     const more=games.filter(o=>o.game===g.game&&o!==g);
-    if(v5){
+    if(latest){
+      link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
+      link(other,'下载 RC2 目录 ↓','rc2-catalog.json').download='rc2-catalog.json';
+    }else if(v5){
       link(other,'下载候选目录 ↓','v5-structures.json').download='v5-structures.json';
       link(other,'下载逐项审查表 ↓','v5-review.csv').download='v5-review.csv';
     }else if(pilot)link(other,'下载试验目录 ↓','p0-structures.json').download='p0-structures.json';
-    else link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
+    else link(other,'该游戏逐题表 ↗',legacyLink+'game='+encodeURIComponent(g.game));
     if(more.length)add(other,'span','其他题型');
     for(const o of more)add(other,'button',o.kind+' · '+total(o)+' 题').onclick=()=>{$('search').value='';choose(o)};
   }
@@ -603,10 +620,21 @@ function start(data){
   document.querySelector('.workspace').hidden=false;
   choose(g,id,params.get('view')==='demo');
 }
-fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json').then(r=>{
+(latest?rc2.catalog:fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json').then(r=>{
   if(!r.ok)throw Error(r.status);
   return r.json();
-}).then(async data=>{
+})).then(async data=>{
+  if(latest && params.has('task') && !data.rows.some(t=>t.id===params.get('task'))){
+    const old=await (await fetch('task-structures.json')).json();
+    if(Object.values(old.classes).some(c=>c.games.some(g=>Object.hasOwn(g.nodes,params.get('task'))))){
+      latest=false;
+      data=old;
+    }else if(params.get('task')!==''){
+      const eng=await (await fetch('v5-engineering.json')).json();
+      if(eng.base_cards[params.get('task')]){location.replace('design.html?batch=v5&task='+encodeURIComponent(params.get('task')));return}
+      throw Error('Unknown task');
+    }
+  }
   if(v5){
     const r=await fetch('v5-checks.json');
     if(!r.ok)throw Error(r.status);

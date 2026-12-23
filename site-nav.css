@@ -24,3 +24,7 @@ header .site-nav a[aria-current] {color:#86e4c1; background:#1c3939; font-weight
 .task-views a{font-size:14px;padding:5px 15px;color:#b5c9da;border-radius:7px;text-decoration:none}
 .task-views a[aria-current]{background:#214239;color:#93efd0;font-weight:650}
 @media(max-width:480px){.task-views a{padding:5px 10px;font-size:13px}}
+.version-note{display:flex;align-items:center;flex-wrap:wrap;gap:5px 16px;margin:12px 0 18px;color:#aec1d1;font-size:14px;line-height:1.5}
+.version-note b{color:#86e4c1}.version-note a{color:#88bfff}
+.version-note span+a{margin-left:auto}
+@media(max-width:680px){.version-note span{width:100%}.version-note span+a{margin-left:0}}
