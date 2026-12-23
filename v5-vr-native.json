@@ -1,12 +1,20 @@
 {
-  "commit": "9e8dbdf632e669a4f34f3751250106aed2acd600",
+  "commit": "c5f972935788b19f51c7bb152df92eae8e6eefcd",
+  "diagnostics": {
+    "xr-questbox-pilot-v1": "第 61 个动作达到 3 次命中，原作仍在训练中。完整训练 480 秒，当前预算最多 16 秒。仅诊断，不作整局胜利。"
+  },
   "tasks": {
     "p0-wanxiang-pumpkin-2": {
       "steps": [
         32,
         32
       ],
-      "game": "万象归形"
+      "game": "万象归形",
+      "variation": {
+        "seed": 9301,
+        "placed": 1,
+        "reference": true
+      }
     },
     "p0-wanxiang-rocket-3": {
       "steps": [
@@ -27,7 +35,12 @@
         29,
         29
       ],
-      "game": "万象归形"
+      "game": "万象归形",
+      "variation": {
+        "seed": 9301,
+        "placed": 1,
+        "reference": true
+      }
     },
     "p0-wanxiang-penguin-3": {
       "steps": [
@@ -69,7 +82,12 @@
         30,
         30
       ],
-      "game": "万象归形"
+      "game": "万象归形",
+      "variation": {
+        "seed": 9301,
+        "placed": 1,
+        "reference": true
+      }
     },
     "p0-wanxiang-rocket-4": {
       "steps": [
@@ -95,13 +113,149 @@
         10.333333,
         10.333333
       ]
+    },
+    "p0-wordloom-easy-01": {
+      "steps": [
+        63,
+        63
+      ],
+      "game": "拾径",
+      "moves": 9,
+      "limit": 16
+    },
+    "p0-wordloom-easy-02": {
+      "steps": [
+        54,
+        54
+      ],
+      "game": "拾径",
+      "moves": 10,
+      "limit": 16
+    },
+    "p0-wordloom-easy-03": {
+      "steps": [
+        53,
+        53
+      ],
+      "game": "拾径",
+      "moves": 10,
+      "limit": 16
+    },
+    "p0-wordloom-easy-04": {
+      "steps": [
+        50,
+        50
+      ],
+      "game": "拾径",
+      "moves": 10,
+      "limit": 16
+    },
+    "p0-wordloom-easy-05": {
+      "steps": [
+        53,
+        53
+      ],
+      "game": "拾径",
+      "moves": 10,
+      "limit": 16
+    },
+    "p0-wordloom-normal-01": {
+      "steps": [
+        39,
+        39
+      ],
+      "game": "拾径",
+      "moves": 7,
+      "limit": 12
+    },
+    "p0-wordloom-normal-02": {
+      "steps": [
+        39,
+        39
+      ],
+      "game": "拾径",
+      "moves": 7,
+      "limit": 12
+    },
+    "p0-wordloom-normal-03": {
+      "steps": [
+        38,
+        38
+      ],
+      "game": "拾径",
+      "moves": 7,
+      "limit": 12
+    },
+    "p0-wordloom-normal-04": {
+      "steps": [
+        38,
+        38
+      ],
+      "game": "拾径",
+      "moves": 7,
+      "limit": 12
+    },
+    "p0-wordloom-normal-05": {
+      "steps": [
+        41,
+        41
+      ],
+      "game": "拾径",
+      "moves": 7,
+      "limit": 12
+    },
+    "p0-wordloom-hard-01": {
+      "steps": [
+        36,
+        36
+      ],
+      "game": "拾径",
+      "moves": 6,
+      "limit": 9,
+      "boundary": true
+    },
+    "p0-wordloom-hard-02": {
+      "steps": [
+        37,
+        37
+      ],
+      "game": "拾径",
+      "moves": 6,
+      "limit": 9
+    },
+    "p0-wordloom-hard-03": {
+      "steps": [
+        33,
+        33
+      ],
+      "game": "拾径",
+      "moves": 6,
+      "limit": 9
+    },
+    "p0-wordloom-hard-04": {
+      "steps": [
+        35,
+        35
+      ],
+      "game": "拾径",
+      "moves": 6,
+      "limit": 9
+    },
+    "p0-wordloom-hard-05": {
+      "steps": [
+        35,
+        35
+      ],
+      "game": "拾径",
+      "moves": 6,
+      "limit": 9
     }
   },
   "counts": {
     "本地四项通过": 87,
-    "原生 VR 独立复验": 13,
+    "原生 VR 独立复验": 28,
     "待验收": 48,
-    "启动复位": 18
+    "启动复位": 3
   },
   "modes": [
     {

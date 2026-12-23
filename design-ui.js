@@ -26,13 +26,19 @@ function start(data){
   const vrPlan=v5?'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+vrData.commit+'/scripts/vr_feedback/README.md':'';
   function describeProof(id){
     const proof=vrData.tasks[id];
-    if(!proof)return id==='xr-questbox-pilot-v1'?'已记录命中振动。三次命中只作诊断，待核实原生整场结算。':'';
+    if(!proof)return vrData.diagnostics[id]||'';
     const [a,b]=proof.steps;
     const steps=a===b?'每次 '+a+' 步':a+' 步、'+b+' 步';
     if(proof.seconds){
       return '固定手柄路线两次完赛，'+steps+'。游戏计时 '+proof.seconds.map(v=>v.toFixed(2)).join(' / ')+' 秒。走错路线和原地等待均未通过。关闭振动及手部位姿后，固定路线仍能完赛。';
     }
-    return '参考程序读取内部几何信息，通过手柄两次完成原生拼图，'+steps+'（含负例）。错放与最后松手前均未判胜。';
+    if(proof.game==='拾径'){
+      const edge=proof.boundary?' 另测最后一步，抵达终点判胜，步数耗尽未抵达判负。':'';
+      return '限 '+proof.limit+' 步。参考程序读取地图，沿相邻节点移动 '+proof.moves+' 步，两次均在终点判胜。手柄操作'+steps+'（含负例）。闲置、射线指空、抵达前均未通过。'+edge;
+    }
+    const v=proof.variation;
+    const note=v?' 换布局后，照搬原路线归位 '+v.placed+' / 2 片。'+(v.reference?'按新布局操作可通关。':'新布局的参考操作待复核。'):'';
+    return '参考程序读取内部几何信息，通过手柄两次完成原生拼图，'+steps+'（含负例）。错放与最后松手前均未判胜。'+note;
   }
   const names={Level:'关卡',Match:'对局',Mission:'任务链',Skill:'专项技能'};
   const points={Level:[[6,22],[29,15],[54,6]],Match:[[6,14],[30,14],[54,14]],
@@ -78,8 +84,13 @@ function start(data){
         add(metrics,'span',name+'  '+(n||'未测'));
       }
       const puzzleCount=extra.filter(t=>t.startsWith('p0-wanxiang-')).length;
-      const vr=add(details,'p','非视觉感知待验证。已在 4 款 WebXR 游戏中记录原作发出的手柄振动。万象归形已有 '+puzzleCount+' 关由参考程序复验。Ape Climb VR 在四种反馈条件下都能用固定动作完赛，保留动作控制归属。');
-      link(vr,' 查看拼图复验 ↗','design.html?batch=v5&task=p0-wanxiang-penguin-6');
+      const walks=extra.filter(t=>t.startsWith('p0-wordloom-')).length;
+      const vr=add(details,'p','非视觉感知待验证。已在 4 款 WebXR 游戏中记录原作发出的手柄振动。万象归形已有 '+puzzleCount+' 关由参考程序复验，拾径已复验 '+walks+' 局。Ape Climb VR 在四种反馈条件下都能用固定动作完赛，保留动作控制归属。');
+      link(vr,' 查看拼图复验 ↗','design.html?batch=v5&task=p0-wanxiang-pumpkin-2');
+      vr.append('　');
+      link(vr,' 查看限步对局 ↗','design.html?batch=v5&task=p0-wordloom-hard-01');
+      vr.append('　');
+      link(vr,' 查看拳击限制 ↗','design.html?batch=v5&task=xr-questbox-pilot-v1');
       vr.append('　');
       link(vr,' 查看攀登复验 ↗','design.html?batch=v5&task=xr-ape-pilot-v1');
       add(details,'p','P0 已建库。P1 正核对 VR 反馈和逐题判分。P2 补任务链及薄弱能力。P3 由 AMP1 与 Qwen3.8 Flash 试跑。P4 独立复核后冻结。');
@@ -163,7 +174,7 @@ function start(data){
       link(note,' 查看依据 ↗',vrPlan);
     }
     if(pilot&&n.rules)add(inspect,'p','操作 · '+n.rules);
-    if(n.note&&!(v5&&vrData.tasks[id]))add(inspect,'p',n.note,'warn');
+    if(n.note&&!(v5&&describeProof(id)))add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');
     if(pilot){
       if(v5&&n.origin==='V4')link(links,'核对原版判据 ↗','evaluation.html?task='+encodeURIComponent(id));
@@ -323,7 +334,7 @@ fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json')
     const r=await fetch('v5-checks.json');
     if(!r.ok)throw Error(r.status);
     data.preflight=await r.json();
-    const v=await fetch('v5-vr-native.json');
+    const v=await fetch('v5-vr-native.json?v=3');
     if(!v.ok)throw Error(v.status);
     data.vrNative=await v.json();
   }

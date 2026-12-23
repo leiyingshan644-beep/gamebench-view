@@ -52,8 +52,12 @@ class Review(unittest.TestCase):
         self.assertEqual(Counter(r['状态'] for r in current.values()),checks['counts'])
         self.assertCountEqual([t for t,r in current.items() if r['状态']=='原生 VR 独立复验'],
                               list(checks['tasks']))
-        self.assertEqual(len(checks['tasks']),13)
-        self.assertEqual(len(rows),28)
+        self.assertEqual(len(checks['tasks']),28)
+        self.assertEqual(checks['counts'],{'本地四项通过':87,'原生 VR 独立复验':28,'启动复位':3,'待验收':48})
+        self.assertIn('480 秒',current['xr-questbox-pilot-v1']['复验备注'])
+        self.assertEqual(current['xr-questbox-pilot-v1']['状态'],'待验收')
+        self.assertEqual(sum('variation' in x for x in checks['tasks'].values()),3)
+        self.assertEqual(len(rows),58)
         for key,r in current.items():
             self.assertEqual(r['规则等价'],'待验')
             if key not in checks['tasks']:
@@ -67,6 +71,9 @@ class Review(unittest.TestCase):
             if key.startswith('p0-wanxiang-'):
                 for r in pair:
                     self.assertEqual(len(r['吸附脉冲所在操作步'].split(' / ')),int(key.split('-')[-1]))
+            elif key.startswith('p0-wordloom-'):
+                self.assertLessEqual(result['moves'],result['limit'])
+                self.assertTrue(all(r['试验']=='限步走到终点' for r in pair))
             else:
                 self.assertEqual(key,'xr-ape-pilot-v1')
                 self.assertEqual([float(r['原生计时秒']) for r in pair],result['seconds'])
