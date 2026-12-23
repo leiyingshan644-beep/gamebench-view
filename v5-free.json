@@ -40,7 +40,7 @@
       "id": "speed-doom-basic",
       "game": "ViZDoom",
       "ability": "响应速度",
-      "goal": "basic · 画面出现后 750 毫秒内首次向敌人一侧横移，对准后单发击杀。首个方向错误、超时或未命中均失败。",
+      "goal": "basic · 首帧生成后 750 毫秒内首次非零横移须朝向敌人，对准后单发击杀。首个方向错误、超时或未命中均失败。",
       "win": "首次方向正确且按时，原作单发击杀。",
       "in_rc1": false,
       "score_eligible": false
@@ -49,15 +49,24 @@
       "id": "speed-doom-simpler",
       "game": "ViZDoom",
       "ability": "响应速度",
-      "goal": "simpler_basic · 画面出现后 750 毫秒内首次向敌人一侧横移，对准后单发击杀。首个方向错误、超时或未命中均失败。",
+      "goal": "simpler_basic · 首帧生成后 750 毫秒内首次非零横移须朝向敌人，对准后单发击杀。首个方向错误、超时或未命中均失败。",
       "win": "首次方向正确且按时，原作单发击杀。",
+      "in_rc1": false,
+      "score_eligible": false
+    },
+    {
+      "id": "hearing-doom-basic",
+      "game": "ViZDoom",
+      "ability": "非视觉感知",
+      "goal": "听声定位并横移对准敌人，用唯一一枪消灭它。",
+      "win": "在原生关卡结束时存活、耗弹恰好一发且命中并击杀唯一敌人。",
       "in_rc1": false,
       "score_eligible": false
     }
   ],
   "classified": 19,
   "shortfall": 12,
-  "version": "gamebench-v5-free.dev2",
+  "version": "gamebench-v5-free.dev3",
   "approved": false,
   "evidence": {
     "free-bridge.jsonl": "8e02e5cfe11eff07c6db0af0ea4b4e7c0ac369b000e51db3e317445ff6f0ab4b",
@@ -73,7 +82,8 @@
     "quaver.jsonl": "b2ecbcd9e3d68112eb5358388441dbb8e2d0b7df36b796ccbe6869d63b078d4c",
     "shapez.jsonl": "c5efb83d64b77900d0242ecf3caf9716ea078f004e696742a7d119bfd983fad1",
     "recall-native.jsonl": "3fce26a1000d1ed01bf5c6ed3c5f9d7741d20979ded6dc3d8fc1e088caab5d7b",
-    "speed-doom.jsonl": "86f78c88bb536db7fe9df4dd523d11848ebd1868938e5ea87e026382d53a12a8"
+    "speed-doom.jsonl": "86f78c88bb536db7fe9df4dd523d11848ebd1868938e5ea87e026382d53a12a8",
+    "hearing-doom.jsonl": "6e712ec59b34324abb9ddad6d798f7b8802e78cb0a305943fd070a93897292b0"
   },
   "games": [
     {
@@ -671,5 +681,5 @@
   "verified": 35,
   "met": 5,
   "minimum": 30,
-  "commit": "16129fabf0197156d1f5c7d4aab1b8adb3fa883b"
+  "commit": "212ea42711ed51b9b014730f8f6cbfb06ddb6c00"
 }

@@ -122,3 +122,16 @@ footer{margin-top:16px;padding:13px 18px}footer details+details{margin-top:8px}f
  .coverage-grid tr>:first-child{width:5.5em}
  .coverage-grid{table-layout:fixed}
 }
+
+.free-layout .coverage-notes{padding:8px 0;border-bottom:1px solid var(--line)}
+.free-layout .coverage-notes summary{color:var(--mint)}
+.coverage-grid tbody .gain{background:#72e5c00a}
+.coverage-grid tr>:nth-child(6){border-left:1px solid var(--line)}
+.coverage-grid tr>:nth-child(5){padding-right:6px}
+.free-layout{scroll-margin-top:80px}
+@media(max-width:580px){
+ .coverage-grid :is(th,td){padding:7px 1px;font-size:12px}
+ .coverage-grid thead th{font-size:11px}
+ .coverage-grid tr>:first-child{width:23%}
+ .coverage-grid tr>:nth-last-child(-n+2){width:14%}
+}

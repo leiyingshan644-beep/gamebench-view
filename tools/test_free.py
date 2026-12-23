@@ -57,3 +57,23 @@ class FreePreview(unittest.TestCase):
         self.assertEqual(sum(extra.values()),data['classified'])
         self.assertEqual(sum(current.values()),162)
         self.assertEqual(sum(min(20,n) for n in (current+extra).values()),109)
+
+    def test_engineering(self):
+        from collections import Counter
+        eng=json.loads((ROOT/'v5-engineering.json').read_text())
+        old=json.loads((ROOT/'v5-p1b.json').read_text())
+        data=json.loads((ROOT/'v5-free.json').read_text())
+        self.assertEqual(eng['commit'],data['commit'])
+        self.assertFalse(eng['eligible_for_score'])
+        self.assertEqual(eng['base_cards'],{k:t['card_sha256'] for k,t in old['tasks'].items()})
+        self.assertFalse(eng['tasks'].keys() & old['tasks'].keys())
+        self.assertEqual(set(eng['tasks']),{t['id'] for t in data['pilots']}|
+                         {t['id'] for g in data['games'] for t in g['tasks'] if t['ability_status']=='已归类'})
+        for t in eng['tasks'].values():
+            self.assertTrue(t['accepted'] and not t['score_eligible'])
+            self.assertEqual(len(t['checks']),6)
+            self.assertTrue(all(v is True or k=='dependency' and v=='n/a' for k,v in t['checks'].items()))
+        counts=Counter(t['ability'] for t in (old['tasks']|eng['tasks']).values() if t['accepted'])
+        self.assertEqual(eng['counts'],counts)
+        self.assertEqual([counts[k] for k in ['非视觉感知','响应速度','学习与记忆']],[1,6,9])
+        self.assertEqual((sum(counts.values()),sum(max(0,20-n) for n in counts.values())),(188,44))

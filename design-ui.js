@@ -21,62 +21,78 @@ function download(a,obj,name){
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
 const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
-function coverageTable(pane,review,data){
+function coverageTable(pane,review,data,eng){
   const dims=['非视觉感知','响应速度','学习与记忆','语言与情境','知识应用','推理与规划','动作控制','视觉空间'];
+  const old=Object.values(review.tasks);
+  const tasks=data.games.flatMap(g=>g.tasks.map(t=>({...t,ability:g.ability.replace(/待验证$|待标定$/,'')})));
+  const additions=Object.values(eng.tasks);
   const known=new Set(Object.keys(review.tasks));
-  const tasks=data.games.flatMap(g=>g.tasks.map(t=>({...t,ability:g.ability})));
-  const qualified=tasks.filter(t=>t.ability_status==='已归类'&&t.state==='重复通过');
-  const unconfirmed=tasks.filter(t=>t.ability_status!=='已归类'&&t.state==='重复通过');
+  if(eng.commit!==data.commit||eng.base!==review.version||eng.eligible_for_score!==false||
+     Object.keys(eng.base_cards).length!==old.length||old.length+additions.length!==eng.total||
+     Object.entries(review.tasks).some(([id,t])=>eng.base_cards[id]!==t.card_sha256))throw Error('RC1 版本不匹配');
   for(const t of [...tasks,...data.pilots]){
-    if(known.has(t.id)||t.in_rc1!==false||t.score_eligible!==false)throw Error('记录重叠或状态不一致');
+    const row=eng.tasks[t.id];
+    if(known.has(t.id)||t.in_rc1!==false||t.score_eligible!==false||!dims.includes(t.ability)||
+      (row&&(row.ability!==t.ability||row.score_eligible!==false||t.card_sha256&&row.card_sha256!==t.card_sha256)))
+      throw Error('任务不匹配');
     known.add(t.id);
   }
-  const base=Object.values(review.tasks).filter(t=>t.accepted);
-  if(qualified.length!==data.classified||qualified.some(t=>!dims.includes(t.ability))||
-    base.some(t=>!dims.includes(t.ability))||tasks.length!==data.tasks||
-    qualified.length+unconfirmed.length!==data.verified)throw Error('统计无法对齐');
-  add(pane,'h3','八维题量 · 每维至少 20 题');
+  if(Object.keys(eng.tasks).some(id=>!known.has(id))||tasks.length!==data.tasks||
+     tasks.filter(t=>t.state==='重复通过').length!==data.verified)throw Error('增补清单不匹配');
+  const base=old.filter(t=>t.accepted);
+  const passed=additions.filter(t=>t.accepted);
+  const dev=tasks.filter(t=>!eng.tasks[t.id]&&t.state!=='重复通过');
+  const pending=[...old,...additions].filter(t=>!t.accepted)
+    .concat(tasks.filter(t=>!eng.tasks[t.id]&&t.state==='重复通过'));
+  const rows=dims.map(name=>{
+    const [n,x,d,p]=[base,passed,dev,pending].map(group=>group.filter(t=>t.ability===name).length);
+    if(n+x!==(eng.counts[name]||0))throw Error('维度不匹配');
+    return [name,n,x,n+x,Math.max(0,20-n-x),d,p];
+  });
+  const left=rows.reduce((sum,r)=>sum+r[4],0);
+  const ready=rows.filter(r=>!r[4]).length;
+  if(left!==eng.remaining||base.length+passed.length!==eng.accepted)throw Error('验收数量不匹配');
+  add(pane,'h3','V5 RC2 工程预览 · 每维至少 20 题');
   const intro=add(pane,'p','','coverage-intro');
-  add(intro,'b',qualified.length+' 题已开发并重复跑通，尚未纳入主表。');
-  intro.append(' 目前没有这些题的模型成绩。');
+  add(intro,'b',eng.accepted+' 题通过 · '+ready+'/8 维达标 · 还缺 '+left+' 题');
+  intro.append('　工程验收使用参考程序和判据复核。尚无本版模型成绩。');
   const table=add(pane,'table','','coverage-grid');
   const head=add(add(table,'thead',''),'tr','');
-  for(const label of ['能力','主表通过','已开发待验收','若纳入','届时还缺']){
-    const h=add(head,'th',label);
-    h.scope='col';
+  for(const label of ['能力','RC1','新增','通过','还缺','开发中','待验收'])add(head,'th',label).scope='col';
+  function line(section,[name,n,x,now,gap,d,p]){
+    const row=add(section,'tr','');
+    add(row,section.tagName==='TBODY'?'th':'td',name).scope='row';
+    add(row,'td',n);
+    add(row,'td',x?'+'+x:'—');
+    add(row,'td',now,'gain');
+    add(row,'td',gap||'达标',gap?'debt':'');
+    add(row,'td',d||'—');
+    add(row,'td',p||'—');
   }
-  let debt=0,left=0,ready=0,now=0;
   const body=add(table,'tbody','');
-  for(const name of dims){
-    const n=base.filter(t=>t.ability===name).length;
-    const x=qualified.filter(t=>t.ability===name).length;
-    const gap=Math.max(0,20-n-x);
-    const row=add(body,'tr','');
-    add(row,'th',name).scope='row';
-    add(row,'td',String(n));
-    add(row,'td',x?'+'+x:'0',x?'gain':'');
-    add(row,'td',String(n+x));
-    add(row,'td',gap?String(gap):'达标',gap?'debt':'');
-    debt+=Math.max(0,20-n);left+=gap;now+=Number(n>=20);ready+=Number(!gap);
-  }
-  const total=add(add(table,'tfoot',''),'tr','');
-  for(const label of ['合计',base.length,'+'+qualified.length,base.length+qualified.length,left])add(total,'td',String(label));
-  add(pane,'p','主表当前 '+now+'/8 维达标，缺 '+debt+' 题。若这些题全部验收通过，预计 '+ready+'/8 维达标，缺 '+left+' 题。超出 20 题的部分不能抵扣其他维度。');
-  add(pane,'p','另有 '+unconfirmed.length+' 题重复跑通但能力归属待验证，'+(tasks.length-data.verified)+' 题尚未在原作跑通。下方专项试验单列。');
+  for(const fields of rows)line(body,fields);
+  line(add(table,'tfoot',''),['合计',base.length,passed.length,eng.accepted,left,dev.length,pending.length]);
+  add(pane,'p','通过 = RC1 已通过 + 本轮新增通过。每维单独计算缺口，超额不抵扣。开发中指原作尚未跑通，待验收指仍需复验或确认能力归属，两列均不计入通过数。');
+  const notes=add(pane,'details','','coverage-notes');
+  add(notes,'summary','哪些任务暂时没算进去？');
+  add(notes,'p','非视觉感知只计听声定位。Impulse Response 的 6 项还没证明依赖声音。触觉、动觉和嗅觉仍无通过项。');
+  add(notes,'p','RFLEX 的 5 关还缺有效游戏帧，Lift/Shift 的 5 题只做了本地单测。Memory Land Extreme 尚未确认原生通关记录，未登记题目。');
+  add(notes,'p','动作控制待验收包含 RC1 的 4 道 Neverball 和 10 张 Quaver 谱面。谱面按暂停窗口编排，不能计入实时响应。');
   const study=add(pane,'details','','pilot-list');
-  add(study,'summary','独立试验 · ViZDoom 记忆与响应速度（'+data.pilots.length+' 项，未计入上表）');
-  add(study,'p','原作场景复用。记忆任务需约定历史和工具权限，响应任务的 750 毫秒门槛含通信时间，尚未标定。');
+  add(study,'summary','ViZDoom 专项 · '+data.pilots.length+' 题 · 逐题查看判据');
+  add(study,'p','听声定位在 64 个开局中成功 60 次，静音 7 次，互换声道 5 次。记忆题共用地图，需限制外部记事。响应题含传输时间，750 毫秒门槛待标定。');
   for(const t of data.pilots){
     const item=add(study,'div','','free-item');
-    add(item,'small',t.ability+' · '+t.id+' · 参考程序通过');
+    add(item,'small',t.ability+' · '+t.id+' · '+(eng.tasks[t.id].accepted?'工程通过':'待验收'));
     add(item,'div',t.goal);
     add(item,'p',t.win);
   }
 }
 function freePreview(band,review){
   const ext=add(band,'details','','free-preview');
-  add(ext,'summary','八维缺口与增补进度 · 主表和已开发待验收题目分列');
+  add(ext,'summary','V5 RC2 工程预览 · 八维缺口与逐题验收');
   const pane=add(ext,'div','','free-layout');
+  pane.id='coverage';
   let loaded=false;
   ext.ontoggle=async()=>{
     const url=new URL(location.href);
@@ -87,15 +103,17 @@ function freePreview(band,review){
     loaded=true;
     pane.textContent='正在读取验收记录…';
     try{
-      const res=await fetch('v5-free.json?v=dim2');
-      if(!res.ok)throw Error();
-      const data=await res.json();
+      const [data,eng]=await Promise.all(['v5-free','v5-engineering'].map(async key=>{
+        const res=await fetch(key+'.json?v=212ea42');
+        if(!res.ok)throw Error();
+        return res.json();
+      }));
       if(data.approved!==false||!(/^[0-9a-f]{40}$/.test(data.commit))||data.games.some(
         g=>g.met!==(g.verified>g.quota)||g.verified>g.tasks.length))throw Error();
       pane.replaceChildren();
-      coverageTable(pane,review,data);
-      add(pane,'h3','免费游戏 · '+data.met+' / '+data.games.length+' 款超过原配额　·　'+data.verified+' 项重复通过');
-      add(pane,'p','共登记 '+data.tasks+' 项。按每款游戏的原配额加一验收，合计至少 '+data.minimum+' 项。各款缺口合计 '+data.shortfall+' 项，超额不抵扣。重复通过指在原作环境或原作判分器中至少两次达到目标。单次通过和本地模拟检查单列。');
+      coverageTable(pane,review,data,eng);
+      add(pane,'h3','免费游戏 · '+data.met+' / '+data.games.length+' 款超过原配额');
+      add(pane,'p','共登记 '+data.tasks+' 项，'+data.verified+' 项重复通过。按每款游戏的原配额加一验收，合计至少 '+data.minimum+' 项。各款缺口合计 '+data.shortfall+' 项，超额不抵扣。重复通过指在原作环境或原作判分器中至少两次达到目标。单次通过和本地模拟检查单列。');
 
       for(const g of data.games){
         const row=add(pane,'details','','free-game');
@@ -106,22 +124,25 @@ function freePreview(band,review){
         add(row,'p',g.note);
         for(const t of g.tasks){
           const item=add(row,'div','','free-item');
-          add(item,'small',t.id+' · '+t.development+' · '+t.ability_status+' · 未入主表');
+          const status=eng.tasks[t.id]?.accepted?'工程通过':t.state==='重复通过'?'待验收':'开发中';
+          add(item,'small',status+' · '+t.id+' · '+t.development);
           add(item,'div',t.goal);
           if(!t.win.startsWith(t.goal))add(item,'p','判据 · '+t.win);
           else if(t.win!==t.goal)add(item,'p',t.win.slice(t.goal.length));
         }
       }
       const refs=add(pane,'div','','links');
-      link(refs,'下载逐题清单 ↓','v5-free.json').download='v5-free.json';
-      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+data.commit+'/scripts/v5/free');
+      link(refs,'下载 RC2 验收记录 ↓','v5-engineering.json').download='v5-engineering.json';
+      link(refs,'下载免费游戏清单 ↓','v5-free.json').download='v5-free.json';
+      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+data.commit+'/scripts/v5/free/admission.md');
       add(refs,'small','代码版本 '+data.commit.slice(0,8));
+      if(location.hash==='#coverage'&&ext.open)pane.scrollIntoView({block:'start'});
     }catch{
       loaded=false;
       pane.textContent='暂时无法读取任务记录，请收起后重试。';
     }
   };
-  if(params.get('extra')==='free')ext.open=true;
+  if(params.get('extra')==='free'||location.hash==='#coverage')ext.open=true;
 }
 async function factoryPreview(band){
   const ext=add(band,'details','','factory-preview');
