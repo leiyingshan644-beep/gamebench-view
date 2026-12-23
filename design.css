@@ -141,3 +141,6 @@ footer{margin-top:16px;padding:13px 18px}footer details+details{margin-top:8px}f
 .count-options button[aria-pressed=true]{color:var(--mint);background:#223e3c;font-weight:650}
 .latest-tasks .free-item a{font-size:13px}
 .coverage-intro span{display:block;margin-top:3px}
+
+.free-layout .pilot-list .free-item a,.coverage-notes a{display:inline-block;margin-right:12px;font-size:13px}
+.free-layout .free-item .why-held{color:#ffcb8d}

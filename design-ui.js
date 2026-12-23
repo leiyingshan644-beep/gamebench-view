@@ -31,11 +31,14 @@ function coverageTable(pane,review,data,eng){
      Object.keys(eng.base_cards).length!==old.length||old.length+additions.length!==eng.total||
      Object.entries(review.tasks).some(([id,t])=>eng.base_cards[id]!==t.card_sha256))throw Error('RC1 版本不匹配');
   const latest=eng.increment.map(id=>({id,...eng.tasks[id]}));
+  const earlier=eng.previous_increment.map(id=>({id,...eng.tasks[id]}));
+  const batches=new Set([...eng.previous_increment,...eng.increment]);
+  const practice=new Set(latest.filter(t=>!t.accepted&&t.checks.dependency===false).map(t=>t.id));
   const sims=Object.entries(review.tasks).filter(([,r])=>r.accepted&&r.adapter==='q99-simulation').map(([id])=>id);
   if([...sims].sort().join()!==[...eng.simulations].sort().join())throw Error('仿真记录不匹配');
-  for(const t of [...tasks,...data.pilots,...latest]){
+  for(const t of [...tasks,...data.pilots,...earlier,...latest]){
     const row=eng.tasks[t.id];
-    if(known.has(t.id)||(eng.increment.includes(t.id)?!row:t.in_rc1!==false)||t.score_eligible!==false||!dims.includes(t.ability)||
+    if(known.has(t.id)||(batches.has(t.id)?!row:t.in_rc1!==false)||t.score_eligible!==false||!dims.includes(t.ability)||
       (row&&(row.ability!==t.ability||row.score_eligible!==false||t.card_sha256&&row.card_sha256!==t.card_sha256)))
       throw Error('任务不匹配');
     known.add(t.id);
@@ -45,7 +48,7 @@ function coverageTable(pane,review,data,eng){
   const prev=Object.entries(eng.tasks).filter(([id,t])=>t.accepted&&!eng.increment.includes(id)).map(([,t])=>t);
   const passed=latest.filter(t=>t.accepted);
   const dev=tasks.filter(t=>!eng.tasks[t.id]&&t.state!=='重复通过');
-  const pending=[...old,...additions].filter(t=>!t.accepted)
+  const pending=old.filter(t=>!t.accepted).concat(Object.entries(eng.tasks).filter(([id,t])=>!t.accepted&&!practice.has(id)).map(([,t])=>t))
     .concat(tasks.filter(t=>!eng.tasks[t.id]&&t.state==='重复通过'));
   function totals(gamesOnly){
     const base=prev.concat(old.filter(t=>t.accepted&&(!gamesOnly||t.adapter!=='q99-simulation')));
@@ -99,27 +102,38 @@ function coverageTable(pane,review,data,eng){
     foot.replaceChildren();
     for(const fields of rows)line(body,fields);
     line(foot,['合计',base,passed.length,count,left,dev.length,pending.length]);
-    caption.textContent=(mode?'已排除':'含')+'响应速度和学习记忆各 3 道独立仿真。上轮和本轮仅统计工程通过项。开发中、待验收均不抵扣缺口。';
+    caption.textContent=(mode?'已排除':'含')+'响应速度和学习记忆各 3 道独立仿真。候选中有 4 题待复验、1 题仅练习。仅通过项抵扣缺口。';
   }
   draw(0);
-  const news=add(pane,'details','','pilot-list latest-tasks');
-  add(news,'summary','本轮通过 '+passed.length+' 题 · PySolFC 与 ViZDoom');
-  add(news,'p','PySolFC 的 7 个完整对局包含同一配对规则的 5 种牌阵、按点数配对和顺序翻牌。原作判胜，输入为编号牌面。');
-  add(news,'p','ViZDoom 分别测试听声闪避、移动目标拦截和迷宫路线回忆。听觉题另查移动方向与时机，拦截题的 220 毫秒门槛待模型标定。');
-  for(const t of latest){
-    const item=add(news,'div','','free-item');
-    add(item,'small',t.ability+' · '+t.kind+' · '+t.id+' · '+(t.accepted?'工程通过':'待验收'));
-    add(item,'div',t.goal);
-    add(item,'p','判据 · '+t.win);
-    link(item,'核对原作与对照实验 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+eng.commit+'/scripts/v5/free/'+t.protocol);
+  const docs='https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+eng.commit+'/scripts/v5/free/';
+  function showItems(parent,items){
+    for(const t of items){
+      const item=add(parent,'div','','free-item');
+      const state=t.accepted?'工程通过':practice.has(t.id)?'仅练习':'待验收';
+      add(item,'small',t.game+' · '+t.kind+' · '+t.ability+' · '+state);
+      add(item,'div',t.goal);
+      add(item,'p','判据 · '+t.win);
+      if(practice.has(t.id))add(item,'p','不听声音也能逐一试配，64 局通过 39 局。','why-held');
+      link(item,'复核记录 ↗',docs+t.protocol);
+      add(item,'small',t.id);
+    }
   }
+  const news=add(pane,'details','','pilot-list latest-tasks');
+  add(news,'summary','本轮通过 '+passed.length+' 题 · 另有 '+practice.size+' 题仅练习');
+  add(news,'p','听觉新增 GCompris 声音配对第 2～7 关和 ViZDoom 双耳火力统计。六个配对关卡属于同一任务族。');
+  add(news,'p','响应速度新增 Aim Trainer 3D 实时换靶。学习与记忆新增 PySolFC 三张组牌，含重洗和双黑判负。');
+  showItems(news,latest);
   const notes=add(pane,'details','','coverage-notes');
   add(notes,'summary','哪些任务暂时没算进去？');
-  add(notes,'p','非视觉感知只计听声定位和听声闪避。Impulse Response 的 6 项还没证明依赖声音。触觉、动觉和嗅觉仍无通过项。');
+  add(notes,'p','非视觉感知当前只覆盖听觉。GCompris 第 1 关仅供练习。Impulse Response 的 6 项还没证明依赖声音。触觉、动觉和嗅觉仍无通过项。');
   add(notes,'p','RFLEX 的 5 关还缺有效游戏帧，Lift/Shift 的 5 题只做了本地单测。Memory Land Extreme 尚未确认原生通关记录，未登记题目。');
   add(notes,'p','动作控制待验收包含 RC1 的 4 道 Neverball 和 10 张 Quaver 谱面。谱面按暂停窗口编排，不能计入实时响应。');
+  link(notes,'查看 VR 手柄反馈对照 ↗',docs+'touch.md');
+  const prior=add(pane,'details','','pilot-list earlier-tasks');
+  add(prior,'summary','上轮增补 · '+earlier.length+' 题 · PySolFC 与 ViZDoom');
+  showItems(prior,earlier);
   const study=add(pane,'details','','pilot-list prior-tasks');
-  add(study,'summary','上轮 ViZDoom 专项 · '+data.pilots.length+' 题 · 逐题查看判据');
+  add(study,'summary','首轮 ViZDoom 专项 · '+data.pilots.length+' 题 · 逐题查看判据');
   add(study,'p','听声定位在 64 个开局中成功 60 次，静音 7 次，互换声道 5 次。记忆题共用地图，需限制外部记事。响应题含传输时间，750 毫秒门槛待标定。');
   for(const t of data.pilots){
     const item=add(study,'div','','free-item');
@@ -144,7 +158,7 @@ function freePreview(band,review){
     pane.textContent='正在读取验收记录…';
     try{
       const [data,eng]=await Promise.all(['v5-free','v5-engineering'].map(async key=>{
-        const res=await fetch(key+'.json?v=35f61b6');
+        const res=await fetch(key+'.json?v=9661439');
         if(!res.ok)throw Error();
         return res.json();
       }));
@@ -174,7 +188,7 @@ function freePreview(band,review){
       const refs=add(pane,'div','','links');
       link(refs,'下载 RC2 验收记录 ↓','v5-engineering.json').download='v5-engineering.json';
       link(refs,'下载免费游戏清单 ↓','v5-free.json').download='v5-free.json';
-      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+data.commit+'/scripts/v5/free/tracks.md');
+      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+data.commit+'/scripts/v5/free/sensory.md');
       add(refs,'small','代码版本 '+data.commit.slice(0,8));
       if(location.hash==='#coverage'&&ext.open)pane.scrollIntoView({block:'start'});
     }catch{

@@ -1,5 +1,5 @@
 {
-  "version": "gamebench-v5-rc2.engineering.2",
+  "version": "gamebench-v5-rc2.engineering.3",
   "base": "gamebench-v5-rc1.p1b",
   "eligible_for_score": false,
   "base_cards": {
@@ -1154,6 +1154,292 @@
       "goal": "等待绿线出现，立即开火，拦截移动目标。",
       "win": "用绿色标线帧在首次进入后 220 毫秒内扣动扳机，消耗一发并原生命中、击杀、存活至关卡结束。",
       "protocol": "reflex.md"
+    },
+    "gcompris-sound-1": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "f7d30b979a10b58244fccba9d51de43f7114322cdd30386d4aacf8850100a056",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-1",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": false,
+        "rule_equivalence": true
+      },
+      "accepted": false,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 1 关 · 找齐 3 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "gcompris-sound-2": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "b9105e45028378eea667c1f1b629ea9b7e03af50399a262d62cbc8e60c90db34",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-2",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 2 关 · 找齐 4 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "gcompris-sound-3": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "ec5fd7680fc9c5f2dc177e0edb2835f294a024f655e96644868119b61db8b150",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-3",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 3 关 · 找齐 5 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "gcompris-sound-4": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "eea4605fbbe2c251054d1a071e1b92059089c97458baeef6885c3e5ccbf2c416",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-4",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 4 关 · 找齐 6 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "gcompris-sound-5": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "abf37557cbd3050ec260bdb7a61338e55a79d31e2ca8c3f5f58957aa6ffcdaa0",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-5",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 5 关 · 找齐 15 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "gcompris-sound-6": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "b9e76a0456c6b1903ac8d48740f308191e4b3c5cc7227344de0993a3ca8bb3e3",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-6",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 6 关 · 找齐 10 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "gcompris-sound-7": {
+      "game": "GCompris",
+      "kind": "Level",
+      "ability": "非视觉感知",
+      "card_sha256": "c5d7b98a5de14a20687f3fe0a730b939468727476851b9bd40cb9e92581cfa9a",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-sound-7",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "soundpairs-v4.jsonl",
+      "score_eligible": false,
+      "goal": "声音配对第 7 关 · 找齐 12 对声音。",
+      "win": "在翻牌预算内清空牌阵并触发原作通关。",
+      "protocol": "soundpairs.md"
+    },
+    "pysol-families": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "173684db450fc134bc05167cd3a65c42ea45ea5c631c7fa007f3f2744397391c",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-families"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "families-v4.jsonl",
+      "score_eligible": false,
+      "goal": "找出八组同花色的 J、Q、K，顺序不限。成功移除三张。普通失配全部盖回。红 Joker 使其余背面牌洗牌，本轮三张原位盖回。",
+      "win": "按原作判胜，移除全部 24 张花色牌，剩余 8 张 Joker，且未触发双黑。",
+      "protocol": "families.md"
+    },
+    "listen-line-volley": {
+      "game": "ViZDoom",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "acdb7407e8a149211fc7c0943c612688b4ad0b8685eb0b21b7d6eb9e24006efb",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "listen-line-volley"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "listen-v4.jsonl",
+      "score_eligible": false,
+      "goal": "分别数清左侧和右侧敌人发射的火球。同侧连发和同拍发射按枚数累计。不要数叫声、近战声或命中声。",
+      "win": "左右计数均与原生弹体出生记录完全相符。无发射的一侧填 0。",
+      "protocol": "listen.md"
+    },
+    "rapid-aim-switch": {
+      "game": "Aim Trainer 3D",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "baff9440e05041b07d8c1bce984f2fa4366529174e9df20532e8f7c7668bb048",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "rapid-aim-switch",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "rapid-v4.jsonl",
+      "score_eligible": false,
+      "goal": "跳过第一靶，从第二靶起连续单发命中 11 个随机新靶并完成原生关卡。",
+      "win": "各靶须在生成后 1300 毫秒内命中，提交对应靶的画面编号，原生显示 LEVEL COMPLETE! 且有剩余时间。",
+      "protocol": "rapid.md"
     }
   },
   "counts": {
@@ -1162,28 +1448,28 @@
     "推理与规划": 30,
     "语言与情境": 20,
     "知识应用": 22,
-    "学习与记忆": 17,
-    "响应速度": 7,
-    "非视觉感知": 2
+    "学习与记忆": 18,
+    "响应速度": 8,
+    "非视觉感知": 9
   },
-  "accepted": 198,
-  "total": 202,
-  "remaining": 34,
-  "review_sha256": "dd573a6c574eac9fe204c19e997bb263f3358b9470df316163e9925a1b6b7da6",
-  "previous": "gamebench-v5-rc2.engineering",
+  "accepted": 207,
+  "total": 212,
+  "remaining": 25,
+  "review_sha256": "caf6516b9ed1a75541fe4dcb4c1eeb9b029688a9336275253773fe537c67638e",
+  "previous": "gamebench-v5-rc2.engineering.2",
   "increment": [
-    "pysol-memory16",
-    "pysol-memory24",
-    "pysol-memory30",
-    "pysol-memory40",
-    "pysol-memory52",
-    "pysol-concentration",
-    "pysol-sequence",
-    "retention-home",
-    "echo-take-cover",
-    "reflex-intercept"
+    "gcompris-sound-1",
+    "gcompris-sound-2",
+    "gcompris-sound-3",
+    "gcompris-sound-4",
+    "gcompris-sound-5",
+    "gcompris-sound-6",
+    "gcompris-sound-7",
+    "pysol-families",
+    "listen-line-volley",
+    "rapid-aim-switch"
   ],
-  "previous_review_sha256": "e4494899b67aa9359fa030673058cc7d1349af5ac09a81c19be45a9b433ce72f",
+  "previous_review_sha256": "acf7719f371b9e8fa19b1989c6892482e17d1a2a616b7fbd1fd2b16c34e3d221",
   "simulations": [
     "chc-gwm",
     "chc-gs",
@@ -1198,10 +1484,22 @@
     "推理与规划": 30,
     "语言与情境": 20,
     "知识应用": 22,
-    "学习与记忆": 14,
-    "响应速度": 4,
-    "非视觉感知": 2
+    "学习与记忆": 15,
+    "响应速度": 5,
+    "非视觉感知": 9
   },
-  "game_remaining": 40,
-  "commit": "35f61b6d9d830d191339d103db3a68ea8017892c"
+  "game_remaining": 31,
+  "previous_increment": [
+    "pysol-memory16",
+    "pysol-memory24",
+    "pysol-memory30",
+    "pysol-memory40",
+    "pysol-memory52",
+    "pysol-concentration",
+    "pysol-sequence",
+    "retention-home",
+    "echo-take-cover",
+    "reflex-intercept"
+  ],
+  "commit": "966143931e9d1b74e61b92362350887d09a8a23e"
 }
