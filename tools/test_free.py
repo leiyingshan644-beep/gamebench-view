@@ -67,7 +67,7 @@ class FreePreview(unittest.TestCase):
         self.assertFalse(eng['eligible_for_score'])
         self.assertEqual(eng['base_cards'],{k:t['card_sha256'] for k,t in old['tasks'].items()})
         self.assertFalse(eng['tasks'].keys() & old['tasks'].keys())
-        self.assertEqual(set(eng['tasks']),{t['id'] for t in data['pilots']}|
+        self.assertEqual(set(eng['tasks']),set(eng['increment'])|{t['id'] for t in data['pilots']}|
                          {t['id'] for g in data['games'] for t in g['tasks'] if t['ability_status']=='已归类'})
         for t in eng['tasks'].values():
             self.assertTrue(t['accepted'] and not t['score_eligible'])
@@ -75,5 +75,14 @@ class FreePreview(unittest.TestCase):
             self.assertTrue(all(v is True or k=='dependency' and v=='n/a' for k,v in t['checks'].items()))
         counts=Counter(t['ability'] for t in (old['tasks']|eng['tasks']).values() if t['accepted'])
         self.assertEqual(eng['counts'],counts)
-        self.assertEqual([counts[k] for k in ['非视觉感知','响应速度','学习与记忆']],[1,6,9])
-        self.assertEqual((sum(counts.values()),sum(max(0,20-n) for n in counts.values())),(188,44))
+        self.assertEqual([counts[k] for k in ['非视觉感知','响应速度','学习与记忆']],[2,7,17])
+        self.assertEqual((sum(counts.values()),sum(max(0,20-n) for n in counts.values())),(198,34))
+
+        self.assertEqual(len(eng['increment']),10)
+        self.assertEqual(eng['total'],202)
+        actual=Counter(r['ability'] for r in (old['tasks']|eng['tasks']).values()
+                       if r['accepted'] and r.get('adapter')!='q99-simulation')
+        self.assertEqual(eng['game_counts'],actual)
+        self.assertEqual((sum(actual.values()),eng['game_remaining']),(192,40))
+        self.assertEqual(sum(max(0,20-n) for n in actual.values()),eng['game_remaining'])
+        self.assertEqual(Counter(eng['tasks'][k]['kind'] for k in eng['increment']),{'Skill':3,'Match':7})

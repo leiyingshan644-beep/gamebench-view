@@ -1,5 +1,5 @@
 {
-  "version": "gamebench-v5-rc2.engineering",
+  "version": "gamebench-v5-rc2.engineering.2",
   "base": "gamebench-v5-rc1.p1b",
   "eligible_for_score": false,
   "base_cards": {
@@ -884,6 +884,276 @@
       "score_eligible": false,
       "goal": "听声定位并横移对准敌人，用唯一一枪消灭它。",
       "win": "在原生关卡结束时存活、耗弹恰好一发且命中并击杀唯一敌人。"
+    },
+    "pysol-memory16": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "afef18750812f398d4192088687c1ac9610cb6ce47389461d84922916081c486",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-memory16"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Memory 16 · 翻完 16 张并取得至少 30 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 30。",
+      "protocol": "pairs.md"
+    },
+    "pysol-memory24": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "79c958ef4cc0d6a361d65d222fecbe2bb783b07b8cc0e185dfc94e275d420e81",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-memory24"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Memory 24 · 翻完 24 张并取得至少 40 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 40。",
+      "protocol": "pairs.md"
+    },
+    "pysol-memory30": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "f316e764b14c3468facaa444562dda3364674540264ec61a166cda0ef0e76042",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-memory30"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Memory 30 · 翻完 30 张并取得至少 45 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 45。",
+      "protocol": "pairs.md"
+    },
+    "pysol-memory40": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "37b05ea4779888042f04e0b92b45d3d44964719cd6da4695137fa8618b403c30",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-memory40"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Memory 40 · 翻完 40 张并取得至少 50 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 50。",
+      "protocol": "pairs.md"
+    },
+    "pysol-memory52": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "58e99a4aa73a3dc5dff7340732d72218542c2d3559361a48698671aa59ab1339",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-memory52"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Memory 52 · 翻完 52 张并取得至少 50 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 50。",
+      "protocol": "pairs.md"
+    },
+    "pysol-concentration": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "61ed7b323b8b4b0b2b3a125de94f49be7da69277bc5f6aa8d2717e18e868e3ce",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-concentration"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Concentration · 翻完 52 张并取得至少 50 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 50。",
+      "protocol": "pairs.md"
+    },
+    "pysol-sequence": {
+      "game": "PySolFC",
+      "kind": "Match",
+      "ability": "学习与记忆",
+      "card_sha256": "04ac6fcb86a57f680c197b0ec10f64963c200b583cd7b23921191d1058720b8d",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "pysol-sequence"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "pairs-v3.jsonl",
+      "score_eligible": false,
+      "goal": "Memory Sequence · 翻完 13 张并取得至少 75 分。",
+      "win": "原作判胜，剩余牌数为零且分数至少 75。",
+      "protocol": "pairs.md"
+    },
+    "retention-home": {
+      "game": "ViZDoom",
+      "kind": "Skill",
+      "ability": "学习与记忆",
+      "card_sha256": "08d3b2b5b5dce0ccc7c360f7c1e8203eb824e4dd1a9fda93cdb3fee7d936c4fa",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "retention-home"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "retention-v3.jsonl",
+      "score_eligible": false,
+      "goal": "记住两条路线，按示范顺序在相同起点重新驾驶角色，两次都拾取绿色护甲。",
+      "win": "两场都须触发原作胜利且存活，护甲达到 100。允许其他有效走法，八段提交完毕统一结算。",
+      "protocol": "retention.md"
+    },
+    "echo-take-cover": {
+      "game": "ViZDoom",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "5ea78f9e9b27d3b873852527328e8beecdef0942dba675c82d711ae4ad5329f8",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "echo-take-cover"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "echo-v3.jsonl",
+      "score_eligible": false,
+      "goal": "分辨敌人叫声和火球发射声。原地等第一波发射，再向来声的反方向躲避。",
+      "win": "首发后 0 至 9 拍内向相反方向移动，活到首发后第 70 拍且保持满血。若同拍两侧均发射，可任选一侧。",
+      "protocol": "echo.md"
+    },
+    "reflex-intercept": {
+      "game": "ViZDoom",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "d0f8bf65dfdb846612161a63e575e8fdd779f269b9f35652f8ac39e08c839fe9",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reflex-intercept"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "reflex-v3.jsonl",
+      "score_eligible": false,
+      "goal": "等待绿线出现，立即开火，拦截移动目标。",
+      "win": "用绿色标线帧在首次进入后 220 毫秒内扣动扳机，消耗一发并原生命中、击杀、存活至关卡结束。",
+      "protocol": "reflex.md"
     }
   },
   "counts": {
@@ -892,13 +1162,46 @@
     "推理与规划": 30,
     "语言与情境": 20,
     "知识应用": 22,
-    "学习与记忆": 9,
-    "响应速度": 6,
-    "非视觉感知": 1
+    "学习与记忆": 17,
+    "响应速度": 7,
+    "非视觉感知": 2
   },
-  "accepted": 188,
-  "total": 192,
-  "remaining": 44,
-  "review_sha256": "d7fda6877c789156edd511d2d3aef607cccd5e8b0d43fb7a12a2c955c26e8ef5",
-  "commit": "212ea42711ed51b9b014730f8f6cbfb06ddb6c00"
+  "accepted": 198,
+  "total": 202,
+  "remaining": 34,
+  "review_sha256": "dd573a6c574eac9fe204c19e997bb263f3358b9470df316163e9925a1b6b7da6",
+  "previous": "gamebench-v5-rc2.engineering",
+  "increment": [
+    "pysol-memory16",
+    "pysol-memory24",
+    "pysol-memory30",
+    "pysol-memory40",
+    "pysol-memory52",
+    "pysol-concentration",
+    "pysol-sequence",
+    "retention-home",
+    "echo-take-cover",
+    "reflex-intercept"
+  ],
+  "previous_review_sha256": "e4494899b67aa9359fa030673058cc7d1349af5ac09a81c19be45a9b433ce72f",
+  "simulations": [
+    "chc-gwm",
+    "chc-gs",
+    "chc-gl",
+    "chc-gr",
+    "chc-gt",
+    "chc-gps"
+  ],
+  "game_counts": {
+    "动作控制": 42,
+    "视觉空间": 58,
+    "推理与规划": 30,
+    "语言与情境": 20,
+    "知识应用": 22,
+    "学习与记忆": 14,
+    "响应速度": 4,
+    "非视觉感知": 2
+  },
+  "game_remaining": 40,
+  "commit": "35f61b6d9d830d191339d103db3a68ea8017892c"
 }
