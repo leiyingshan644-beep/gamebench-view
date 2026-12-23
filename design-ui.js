@@ -25,6 +25,8 @@ function start(data){
   const classes=data.classes, vrData=data.vrNative;
   const vrPlan=v5?'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+vrData.commit+'/scripts/vr_feedback/README.md':'';
   function describeProof(id){
+    if(id==='xr-questbox-pilot-v1')return '有氧训练命中 3 次，两次都用了 61 个动作块。只打中 2 次不通过。未完成 480 秒整场训练。';
+    if(id.startsWith('p0-escape-'))return '完成供电、解色锁、开保险箱、取钥匙、开门和离开六个阶段。两次各用 155 个动作块。只开门不算通关。';
     const proof=vrData.tasks[id];
     if(!proof)return vrData.diagnostics[id]||'';
     const [a,b]=proof.steps;
@@ -71,11 +73,22 @@ function start(data){
       if(extra.some(k=>!check.status[k]||check.status[k]==='local') ||
          extra.length!==stats['原生 VR 独立复验'] || Object.values(stats).reduce((a,b)=>a+b,0)!==count)
         throw Error('独立复验与候选目录不一致');
-      band.textContent='V5 RC1 · 已审查 '+audit+' 项，候选 '+count+' 题。'+
-        '本地四项通过 '+(stages.local+extra.length)+'（含 VR 独立复验 '+extra.length+'） · 仅启动与复位 '+stats['启动复位']+' · 待验收 '+stats['待验收']+'。未冻结，未跑模型。 ';
+      const review=data.p1b, rows=Object.values(review.tasks);
+      if(rows.length!==count || rows.some(r=>!check.status[r.id]) || review.eligible_for_score!==false)
+        throw Error('P1b 表与题库不匹配');
+      const left=rows.filter(r=>!r.accepted);
+      band.textContent='V5 RC1 · 已审查 '+audit+' 项，候选 '+count+' 题。P1b 工程通过 '+(count-left.length)+' / '+count+
+        '（'+((1-left.length/count)*100).toFixed(1)+'%） · 待复验 '+left.length+'。未冻结，未跑模型。 ';
       link(band,'下载逐题验收表 ↓','v5-current-acceptance.csv').download='v5-current-acceptance.csv';
       band.append('　');
       link(band,'查看 FPS 单发测试 ↗','design.html?batch=v5&example=Skill&game=ViZDoom');
+      if(left.length){
+        const backlog=add(band,'div','待复验　');
+        for(const r of left){
+          link(backlog,r.title,'design.html?batch=v5&task='+encodeURIComponent(r.id));
+          backlog.append('　');
+        }
+      }
       const details=add(band,'details','');
       add(details,'summary','八维分布与下一步 · 优先验证原生 VR 反馈');
       const metrics=add(details,'div','','abilities');
@@ -95,8 +108,9 @@ function start(data){
       link(vr,' 查看攀登复验 ↗','design.html?batch=v5&task=xr-ape-pilot-v1');
       add(details,'p','P0 已建库。P1 正核对 VR 反馈和逐题判分。P2 补任务链及薄弱能力。P3 由 AMP1 与 Qwen3.8 Flash 试跑。P4 独立复核后冻结。');
       add(details,'p',Object.entries(data.counts).map(([k,n])=>k+' '+n).join('　')+'。只统计候选归属。FPS 测动作控制，虚拟时间不计模型响应速度。');
-      add(details,'p','本地四项包括正确操作、错误操作、差一步和重开复现。dev1 统一入口通过 '+stages.local+' 题，独立 VR 入口另通过 '+extra.length+' 题。任务卡与判据是否一致、前置任务能否被跳过仍待复核。');
-      add(details,'p',check.version+' · 代码 '+check.commit.slice(0,10)+' · 题包 '+check.suite_sha256.slice(0,12)+' · VR 复验 '+vrData.commit.slice(0,10));
+      add(details,'p','逐题核对正例、错误操作、临界未完成、重开、前置防跳和任务卡规则。无前置的题标为不适用。桌面游戏将实机运行与判分器边界测试分开核验。工程通过不代表模型通过。');
+      link(details,'查看 P1b 验收代码 · '+review.commit.slice(0,10)+' ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+review.commit+'/scripts/v5');
+      add(details,'p','历史快照 · '+check.version+' · 代码 '+check.commit.slice(0,10)+' · VR 补充复验 '+vrData.commit.slice(0,10));
       link(details,'下载 dev1 原验收表 ↓','v5-acceptance.csv').download='v5-acceptance.csv';
       details.append('　');
       link(details,'下载 VR 复验记录 ↓','v5-vr-checks.csv').download='v5-vr-checks.csv';
@@ -166,9 +180,22 @@ function start(data){
     inspect.replaceChildren();
     const line=add(inspect,'div','','row');
     add(line,'h3',n.title);
-    add(line,'small',n.ability+' · '+n.track+(v5?' · '+(vrData.tasks[id]?'原生 VR 独立复验通过':stageNames[data.preflight.status[id]]):''));
+    add(line,'small',n.ability+' · '+n.track+(v5?' · '+data.p1b.tasks[id].status:''));
     add(inspect,'p',n.goal);
     add(inspect,'p','判据 · '+n.evidence);
+    if(v5){
+      const rec=data.p1b.tasks[id];
+      const block=add(inspect,'details','');
+      const labels={positive:'正例',wrong:'错误操作',near:'临界',reset:'重开',dependency:'前置',rule_equivalence:'规则'};
+      const summary=Object.entries(labels).map(([k,v])=>v+' '+(rec.checks[k]==='n/a'?'不适用':
+        rec.checks[k]===true?'✓':rec.checks[k]===false?'未通过':'待验')).join('　');
+      add(block,'summary','验收详情 · '+rec.status);
+      add(block,'p',summary);
+      add(block,'p','当前胜利条件 · '+rec.rule);
+      add(block,'p',rec.method+(rec.actions.length?' · 成功操作块数 '+rec.actions.join(' / '):''));
+      add(block,'p',rec.note);
+      block.open=!rec.accepted;
+    }
     if(v5 && describeProof(id)){
       const note=add(inspect,'p','反馈复验 · '+describeProof(id)+' 仅作工程检查，未计入非视觉感知。');
       link(note,' 查看依据 ↗',vrPlan);
@@ -337,6 +364,9 @@ fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json')
     const v=await fetch('v5-vr-native.json?v=3');
     if(!v.ok)throw Error(v.status);
     data.vrNative=await v.json();
+    const ledger=await fetch('v5-p1b.json?v=1');
+    if(!ledger.ok)throw Error(ledger.status);
+    data.p1b=await ledger.json();
   }
   start(data);
 }).catch(error=>{

@@ -101,7 +101,7 @@ def export(repo):
             row['参考动作块数']=' / '.join(map(str,details[t]['steps']))
         stats[row['状态']]+=1
     save('v5-vr-checks.csv',rows[0].keys(),rows)
-    save('v5-current-acceptance.csv',ledger[0].keys(),ledger)
+    save('v5-vr-archive.csv',ledger[0].keys(),ledger)
     out=dict(commit=version,diagnostics=diagnostics,tasks=details,counts=stats,modes=load(src,'modes.jsonl'))
     (ROOT/'v5-vr-native.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 

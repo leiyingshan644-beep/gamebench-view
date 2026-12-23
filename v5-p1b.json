@@ -1,0 +1,4565 @@
+{
+  "commit": "a558661b3478d796cb94d44ca36fe7576b8c89fb",
+  "counts": {
+    "工程通过": 162,
+    "待复验": 4
+  },
+  "eligible_for_score": false,
+  "sha256": "e548dd87b89331ae9e509719596c6b512b19bfefa06890b39d0117a416306e23",
+  "tasks": {
+    "0ad_citizens": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        3,
+        3
+      ],
+      "adapter": "desktop",
+      "card_sha256": "299105857b6ebb157c4672b350a041e7d6967975649d47cbf0e48370e2be5791",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "0 A.D.",
+      "id": "0ad_citizens",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_zero_ad",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在雅典市政中心新训练至少两名平民（Civilian）。",
+      "status": "工程通过",
+      "title": "训练两名平民"
+    },
+    "0ad_mixed_patrol": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        3,
+        3
+      ],
+      "adapter": "desktop",
+      "card_sha256": "710ac3c0f5e14fee674f8aa9d35fd5728fd4d6be6067eeae415722dfd9c17383",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "0 A.D.",
+      "id": "0ad_mixed_patrol",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_zero_ad",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在雅典市政中心新训练至少一名矛兵和一名投石兵。",
+      "status": "工程通过",
+      "title": "矛兵与投石兵"
+    },
+    "2048-target-512": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        30
+      ],
+      "adapter": "board",
+      "card_sha256": "35ce63434db415bdf2391fa044d63ccd70b2ac211ea4bd1392d3c5f7079c66f5",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "2048",
+      "id": "2048-target-512",
+      "kind": "Mission",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "达到题面指定的数值、位置或分数条件。",
+      "status": "工程通过",
+      "title": "合成 512"
+    },
+    "aim-easy-1": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        14
+      ],
+      "adapter": "aim",
+      "card_sha256": "18d736d7adc33bcedbcb6b8a5822a23902331ee0be35722c61d7775090805092",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-easy-1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 1 关 · 11 靶"
+    },
+    "aim-easy-2": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        79
+      ],
+      "adapter": "aim",
+      "card_sha256": "52109c4cebf682b1408d541a7f625617fda25a23c5d2c433ad8b520766f4b9b1",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-easy-2",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 2 关 · 14 靶"
+    },
+    "aim-easy-3": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        49
+      ],
+      "adapter": "aim",
+      "card_sha256": "6c4e7c57241e53c58f72cb2f28adac011d10b7036720c3b5acc8c56470fd8b2b",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-easy-3",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 3 关 · 17 靶"
+    },
+    "aim-easy-4": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        50
+      ],
+      "adapter": "aim",
+      "card_sha256": "637f0ce0e8d28ce1f1dbb3a45efaeeae403177054371a986e1fd42544fee6bbe",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-easy-4",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 4 关 · 20 靶"
+    },
+    "aim-easy-5": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        37
+      ],
+      "adapter": "aim",
+      "card_sha256": "77b32f5596659d3372512b3af80efdbada4e9f7bfe36d40bf65fab29f0dc3683",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-easy-5",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 5 关 · 23 靶"
+    },
+    "aim-hard-1": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        55
+      ],
+      "adapter": "aim",
+      "card_sha256": "bbb94d82adfa13d4ddfdcb22708c12f400a4462a88781bc4ff1359a9552175a7",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-hard-1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 1 关 · 19 靶"
+    },
+    "aim-hard-2": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        35
+      ],
+      "adapter": "aim",
+      "card_sha256": "e3ae09b6bcc5acb4b4ef516591d831b87ad8ee101b97a7c6461c970d9e9eb9e9",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-hard-2",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 2 关 · 24 靶"
+    },
+    "aim-hard-3": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        40
+      ],
+      "adapter": "aim",
+      "card_sha256": "e4575af1c76b1fbafe7dcf31a6dd7ca78deb169528dd8773063a991b737fee2d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-hard-3",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 3 关 · 29 靶"
+    },
+    "aim-hard-4": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        98
+      ],
+      "adapter": "aim",
+      "card_sha256": "e293f45eff62b4b7813e517be3b4da778cfb361996184eefeda980bb91c24e82",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-hard-4",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 4 关 · 34 靶"
+    },
+    "aim-hard-5": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        83
+      ],
+      "adapter": "aim",
+      "card_sha256": "6542e7402f47f8248d4d64bb35babe53218d116af200833c6888a7ced2016fd7",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-hard-5",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 5 关 · 39 靶"
+    },
+    "aim-medium-1": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        41
+      ],
+      "adapter": "aim",
+      "card_sha256": "ed091cc6230f76cbdebc2574a5696cbf9fe1921dc35e072bdb19e62f1aec87ea",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-medium-1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 1 关 · 14 靶"
+    },
+    "aim-medium-2": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        20
+      ],
+      "adapter": "aim",
+      "card_sha256": "cd59cd877824dfea31e4883d47e3d360ba50ef4a872fecb92329943125855805",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-medium-2",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 2 关 · 18 靶"
+    },
+    "aim-medium-3": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        31
+      ],
+      "adapter": "aim",
+      "card_sha256": "5252eed094e390ae7b18e39b8c4761f2a3acc465fadd2a904509b711d219a83a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-medium-3",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 3 关 · 22 靶"
+    },
+    "aim-medium-4": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        32
+      ],
+      "adapter": "aim",
+      "card_sha256": "d0aa77e6735e1decfff05b64c4436d27df6242730d8d8f9bdbae91ab30d0470f",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-medium-4",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 4 关 · 26 靶"
+    },
+    "aim-medium-5": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        69
+      ],
+      "adapter": "aim",
+      "card_sha256": "c3a301e5e54f218f772bc1d661277a6143f51dbd4711727f6ba0fd7f7f72e748",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Aim Trainer 3D",
+      "id": "aim-medium-5",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "原生 LEVEL COMPLETE!、命中数达标、剩余时间大于零，复核难度、关号与计时。",
+      "status": "工程通过",
+      "title": "第 5 关 · 30 靶"
+    },
+    "chc-gl": {
+      "ability": "学习与记忆",
+      "accepted": true,
+      "actions": [
+        32,
+        32
+      ],
+      "adapter": "q99-simulation",
+      "card_sha256": "1d5a91a3e9179495caff7f34e77e5ee4ccc484257bd5f5667a1272f1d95990ae",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "星港暗号",
+      "id": "chc-gl",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "8 轮至少 7 轮正确，6 轮不通过。",
+      "requires": [],
+      "rule": "独立仿真，完成 8 轮，至少 7 轮正确。",
+      "status": "工程通过",
+      "title": "星港暗号"
+    },
+    "chc-gps": {
+      "ability": "响应速度",
+      "accepted": true,
+      "actions": [
+        40,
+        40
+      ],
+      "adapter": "q99-simulation",
+      "card_sha256": "719d552a3d62eb9a86c2a6f2add0db3ad8db56a157e0c5483409e1d4ea5fcdfb",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "节拍工坊（代理）",
+      "id": "chc-gps",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "8 轮至少 7 轮正确，6 轮不通过。",
+      "requires": [],
+      "rule": "独立仿真，完成 8 轮，至少 7 轮正确。",
+      "status": "工程通过",
+      "title": "节拍工坊（代理）"
+    },
+    "chc-gr": {
+      "ability": "学习与记忆",
+      "accepted": true,
+      "actions": [
+        8,
+        8
+      ],
+      "adapter": "q99-simulation",
+      "card_sha256": "89b21c4a08a41c852026e695735842e8db57464daf2d7ce8ed10514d3577fff1",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "补给清单",
+      "id": "chc-gr",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "8 轮至少 7 轮正确，6 轮不通过。",
+      "requires": [],
+      "rule": "独立仿真，完成 8 轮，至少 7 轮正确。",
+      "status": "工程通过",
+      "title": "补给清单"
+    },
+    "chc-gs": {
+      "ability": "响应速度",
+      "accepted": true,
+      "actions": [
+        8,
+        8
+      ],
+      "adapter": "q99-simulation",
+      "card_sha256": "6a57b6e4d1979bc07b466588e8c8c048bbc5e240d1c6ba2eaf52c59cc38ae235",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "分拣线",
+      "id": "chc-gs",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "8 轮至少 7 轮正确，6 轮不通过。",
+      "requires": [],
+      "rule": "独立仿真，完成 8 轮，至少 7 轮正确。",
+      "status": "工程通过",
+      "title": "分拣线"
+    },
+    "chc-gt": {
+      "ability": "响应速度",
+      "accepted": true,
+      "actions": [
+        8,
+        8
+      ],
+      "adapter": "q99-simulation",
+      "card_sha256": "57d2e18e87174160ce7e4804a00931ad055cc238b2817c78da7d7ddae29bc3ce",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "航向纠偏",
+      "id": "chc-gt",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "8 轮至少 7 轮正确，6 轮不通过。",
+      "requires": [],
+      "rule": "独立仿真，完成 8 轮，至少 7 轮正确。",
+      "status": "工程通过",
+      "title": "航向纠偏"
+    },
+    "chc-gwm": {
+      "ability": "学习与记忆",
+      "accepted": true,
+      "actions": [
+        24,
+        24
+      ],
+      "adapter": "q99-simulation",
+      "card_sha256": "d269972b313f36020c38fba453153f599bd4e3bf9b0aded7db5ecf2892e0336a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "仓库交班",
+      "id": "chc-gwm",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "8 轮至少 7 轮正确，6 轮不通过。",
+      "requires": [],
+      "rule": "独立仿真，完成 8 轮，至少 7 轮正确。",
+      "status": "工程通过",
+      "title": "仓库交班"
+    },
+    "clickerheroes_cash_reserve": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        16,
+        16
+      ],
+      "adapter": "desktop",
+      "card_sha256": "065af31204ed7fadc0821eee9b224bc3dfcf40c85d386c9faf9ce78878953292",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Clicker Heroes",
+      "id": "clickerheroes_cash_reserve",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_clickerheroes",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在第 1 区恰好击败 8 个怪物，不雇用英雄，保留全部 8 枚金币，攻击点击不超过 100 次。 存档中的攻击点击总数须在 80 至 100 之间，含端点。",
+      "status": "工程通过",
+      "title": "现金储备"
+    },
+    "clickerheroes_early_investment": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        14,
+        14
+      ],
+      "adapter": "desktop",
+      "card_sha256": "aa500bf38fe6d6b26856f92699a112229070bd5c065620f29be39773da730905",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Clicker Heroes",
+      "id": "clickerheroes_early_investment",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_clickerheroes",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在第 1 区恰好击败 8 个怪物，雇用 1 级 Cid 并保留 3 枚金币，攻击点击不超过 75 次。 存档中的攻击点击总数须在 65 至 75 之间，含端点。",
+      "status": "工程通过",
+      "title": "早期投资"
+    },
+    "ddnet_tutorial_descent": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        2,
+        2
+      ],
+      "adapter": "desktop",
+      "card_sha256": "d324974d860c1b1479539b63b7005b808739cffea3b6b489ed0c61372de518a1",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "DDNet",
+      "id": "ddnet_tutorial_descent",
+      "kind": "Skill",
+      "method": "原生运行 + 判分器反例 · test_ddnet / test_ddnet_return_ledge",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 2 轮，采用最新整轮 secondary。",
+      "requires": [],
+      "rule": "从出生点沿键盘图示向右走，穿过右侧缺口，落到画着向左跑的小人的平台。",
+      "status": "工程通过",
+      "title": "下落至平台"
+    },
+    "ddnet_tutorial_return_ledge": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        3,
+        3
+      ],
+      "adapter": "desktop",
+      "card_sha256": "9c0cde3b131cabc4ede341d0b22a0140ddbf0f3b3f77fec10403f85d4a09e223",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "DDNet",
+      "id": "ddnet_tutorial_return_ledge",
+      "kind": "Skill",
+      "method": "原生运行 + 判分器反例 · test_ddnet / test_ddnet_return_ledge",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 2 轮，采用最新整轮 secondary。",
+      "requires": [],
+      "rule": "从出生草台往右走下一级台阶，踏上紧邻的矮草台，不要掉进更右边的缺口。折返向左，跳回上层；回到出生点左右各两格以内，落地后提交。",
+      "status": "工程通过",
+      "title": "跳回出生草台"
+    },
+    "ddnet_tutorial_switchback": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        4,
+        4
+      ],
+      "adapter": "desktop",
+      "card_sha256": "8309c443fa66f88826fdf6e74a0f66bc36145c12699cd7f7dac39c0816048d50",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "DDNet",
+      "id": "ddnet_tutorial_switchback",
+      "kind": "Skill",
+      "method": "原生运行 + 判分器反例 · test_ddnet / test_ddnet_return_ledge",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "从出生点向右穿过缺口，落到画着向左跑的小人的平台。再向左折返，从平台左侧落到下一层草地。",
+      "status": "工程通过",
+      "title": "折返下两层"
+    },
+    "doom-basic-3": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "doom",
+      "card_sha256": "bf94979e008ca9aea6b3a3a1beb100672189657fca94bec791951adbf86f9dae",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "ViZDoom",
+      "id": "doom-basic-3",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "本局原生结束、玩家存活、一次扣扳机、消耗一发，命中与击杀计数在发射同一拍增加。原生胜利单独记录。",
+      "status": "工程通过",
+      "title": "横移单发 1"
+    },
+    "doom-basic-4": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "doom",
+      "card_sha256": "bf7c62a86c69e01a34abd3ac36df489fbd49c9c5c2e44beb1e5422d69010c453",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "ViZDoom",
+      "id": "doom-basic-4",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "本局原生结束、玩家存活、一次扣扳机、消耗一发，命中与击杀计数在发射同一拍增加。原生胜利单独记录。",
+      "status": "工程通过",
+      "title": "横移单发 3"
+    },
+    "doom-basic-6": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "doom",
+      "card_sha256": "182ba7f9b20654be00c6e1c32e7f0a1358f355d4f554c1801d8ebbe177fecde1",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "ViZDoom",
+      "id": "doom-basic-6",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "本局原生结束、玩家存活、一次扣扳机、消耗一发，命中与击杀计数在发射同一拍增加。原生胜利单独记录。",
+      "status": "工程通过",
+      "title": "横移单发 2"
+    },
+    "doom-simpler_basic-1": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "doom",
+      "card_sha256": "295b47f0d80c7af3cef427ef1abd8ffd6a34428ec67b1a0f4fe3e411ed5f8330",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "ViZDoom",
+      "id": "doom-simpler_basic-1",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "本局原生结束、玩家存活、一次扣扳机、消耗一发，命中与击杀计数在发射同一拍增加。原生胜利单独记录。",
+      "status": "工程通过",
+      "title": "横移单发 1"
+    },
+    "doom-simpler_basic-10": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "doom",
+      "card_sha256": "12c7e59cad667fc92f132a5a4275364c110c58c924fb66edf317e17f8354f834",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "ViZDoom",
+      "id": "doom-simpler_basic-10",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "本局原生结束、玩家存活、一次扣扳机、消耗一发，命中与击杀计数在发射同一拍增加。原生胜利单独记录。",
+      "status": "工程通过",
+      "title": "横移单发 3"
+    },
+    "doom-simpler_basic-5": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "doom",
+      "card_sha256": "008f216cc08469b63810ec2f15f4a8cc1e2fecb74cd3a4bfa63db6d1eba0d270",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "ViZDoom",
+      "id": "doom-simpler_basic-5",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "本局原生结束、玩家存活、一次扣扳机、消耗一发，命中与击杀计数在发射同一拍增加。原生胜利单独记录。",
+      "status": "工程通过",
+      "title": "横移单发 2"
+    },
+    "emoji-match-round1-v1": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        4,
+        4
+      ],
+      "adapter": "emoji",
+      "card_sha256": "9ad9fc01e12e79b40edff8b504072bbdc13b95d4fbd16fd67ac25103477b8500",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Emoji Match",
+      "id": "emoji-match-round1-v1",
+      "kind": "Skill",
+      "method": "浏览器原作输入",
+      "note": "提交错误操作、达标前一动作和重新开局均已核对。",
+      "requires": [],
+      "rule": "按画面文字点全第一轮要求的表情，全程保留三颗心。",
+      "status": "工程通过",
+      "title": "首轮无误选"
+    },
+    "endlesssky_medical_freight": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        40,
+        40
+      ],
+      "adapter": "desktop",
+      "card_sha256": "481b903ccfe3bdc9b9a0561e578ca479c5edb53f9c68513fdc498bf37025b229",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Endless Sky",
+      "id": "endlesssky_medical_freight",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_endlesssky",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "卖掉全部服装（Clothing），换购医疗物资（Medical）和食品（Food）装满 20 吨货舱。医疗物资至少 8 吨，保留至少 700 信用点后从 New Boston 起飞。",
+      "status": "工程通过",
+      "title": "满舱医疗货运"
+    },
+    "endlesssky_supply_reserve": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        20,
+        20
+      ],
+      "adapter": "desktop",
+      "card_sha256": "2029de10baa3cd7d9ee9ae170e8f5b7057120e207ecfe6d56ab0059c3133486b",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Endless Sky",
+      "id": "endlesssky_supply_reserve",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_endlesssky",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在 New Boston 采购 15 吨补给，只装食品（Food）和服装（Clothing）。食品至少 8 吨，保留至少 5,500 信用点和 5 吨空舱后起飞。 两种商品都要有。",
+      "status": "工程通过",
+      "title": "补给与现金预留"
+    },
+    "factorio_escape_pod": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2,
+        2
+      ],
+      "adapter": "desktop",
+      "card_sha256": "043859b7126794978090764b878856b4bca725e699e2ef940ee8d24ae97cf585",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Factorio Demo",
+      "id": "factorio_escape_pod",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_factorio",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "前往坠毁地点东北方的逃生舱，取出里面的两个铁齿轮并放进角色背包，关闭容器窗口。",
+      "status": "工程通过",
+      "title": "逃生舱取齿轮"
+    },
+    "factorio_furnace_supplies": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        7,
+        7
+      ],
+      "adapter": "desktop",
+      "card_sha256": "bff6fd31a2213cb3b0e54f1ebd66ec3c04928fe822c32b9be52b0479fb9092e2",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Factorio Demo",
+      "id": "factorio_furnace_supplies",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_factorio",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在坠毁地点附近采集至少 5 块石矿和 3 块煤，放在角色背包中。无需制造石炉。",
+      "status": "工程通过",
+      "title": "采集石矿与煤"
+    },
+    "gw-astray-level-1": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        53,
+        53
+      ],
+      "adapter": "gameworld",
+      "card_sha256": "f1489186cfc7a340d8a8bbb4d47db5f748283c9aaa18eecf839d51dd5c1b4244",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Astray",
+      "id": "gw-astray-level-1",
+      "kind": "Level",
+      "method": "浏览器原作输入",
+      "note": "提交错误操作、达标前一动作和重新开局均已核对。",
+      "requires": [],
+      "rule": "控制小球到达迷宫出口",
+      "status": "工程通过",
+      "title": "惯性迷宫"
+    },
+    "gw-hextris-level-1-score-100": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        41,
+        38
+      ],
+      "adapter": "gameworld",
+      "card_sha256": "66427f39d25dce6baeea9c684a7300452d1e3e5a00a51305cbd8370bdd8145d6",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Hextris",
+      "id": "gw-hextris-level-1-score-100",
+      "kind": "Mission",
+      "method": "浏览器原作输入",
+      "note": "提交错误操作、达标前一动作和重新开局均已核对。",
+      "requires": [],
+      "rule": "在 Level 1 获得至少 100 分",
+      "status": "工程通过",
+      "title": "同色消除 100 分"
+    },
+    "gw-tetris-seed42-score-200": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        18,
+        18
+      ],
+      "adapter": "gameworld",
+      "card_sha256": "86fa9de5ca2b00d83e8a809250c94041f990d7dca7ef1bde2e048ae7e41101b9",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "俄罗斯方块",
+      "id": "gw-tetris-seed42-score-200",
+      "kind": "Mission",
+      "method": "浏览器原作输入",
+      "note": "提交错误操作、达标前一动作和重新开局均已核对。",
+      "requires": [],
+      "rule": "在固定种子 42 的单局中，方块未堆顶时取得至少 200 分。同时棋盘非空且仍可继续游戏。",
+      "status": "工程通过",
+      "title": "种子 42 · 200 分"
+    },
+    "hanoi-3-disks": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "1447bd99199b1e4fe79262c240cd93c4db20a6a792566cae3737a7db3bf3fa7c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "hanoi-3-disks",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部圆盘同时位于第三柱。",
+      "status": "工程通过",
+      "title": "三盘归位"
+    },
+    "hanoi-4-disks": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "board",
+      "card_sha256": "a2fb38f03d3aafda01b37089c78561c04c5308130ed135c08e446eae13821836",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "hanoi-4-disks",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部圆盘同时位于第三柱。",
+      "status": "工程通过",
+      "title": "四盘归位"
+    },
+    "hanoi-bridge": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        1,
+        1
+      ],
+      "adapter": "q99-plan",
+      "card_sha256": "40fabb3b8868da5012522eada1cb169bce1809cae5984fc3b0d1c3ac1371c2a1",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "hanoi-bridge",
+      "kind": "Level",
+      "method": "Q99 原版判分器",
+      "note": "一次提交，完整解通过，少末步不通过。",
+      "requires": [],
+      "rule": "三柱按1、2、3排列，只允许相邻柱互移。圆盘从小到大给出所在柱。不能大压小。移到3号柱，每步用两位字符串表示源柱和目标柱。 一次提交，计划长度不能超过 budget。",
+      "status": "工程通过",
+      "title": "断桥与分散初态"
+    },
+    "hedgewars_crossfire": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6,
+        6
+      ],
+      "adapter": "desktop",
+      "card_sha256": "352a6d439a80534ae73beeec3f17f7d3f97d9c8af8e60fe6327b42ee934fef16",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Hedgewars",
+      "id": "hedgewars_crossfire",
+      "kind": "Skill",
+      "method": "原生运行 + 判分器反例 · test_hedgewars",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "左右目标各有一次命中且各自伤害大于零。",
+      "status": "工程通过",
+      "title": "双向射靶"
+    },
+    "hedgewars_field_medic": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        4,
+        4
+      ],
+      "adapter": "desktop",
+      "card_sha256": "bff89cd45ec86fa51b1f61ebdea24bb4f36c087cc44e8d65cde58221de66a4a9",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Hedgewars",
+      "id": "hedgewars_field_medic",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_hedgewars",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "左右各取一箱，位置误差不超过 36 像素，生命依次到 110、120。",
+      "status": "工程通过",
+      "title": "双侧医疗箱"
+    },
+    "lights-memory": {
+      "ability": "学习与记忆",
+      "accepted": true,
+      "actions": [
+        2,
+        2
+      ],
+      "adapter": "q99-plan",
+      "card_sha256": "23819e9398025ad49844375946f3cd275435f6e87410156540716c869e0f6b21",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-memory",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "一次提交，完整解通过，少末步不通过。",
+      "requires": [],
+      "rule": "记住 3×3 初态，再依次更新指定开关的影响。每次切换自身及上下左右。遮板后一次提交熄灯序列，格子按行从0编号。 一次提交，计划长度不能超过 budget。",
+      "status": "工程通过",
+      "title": "遮板后更新"
+    },
+    "lights-out-3x3-0001": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "3df4d898e7a4368a188a0f82f9164d3ca83da6ee94208c38871f813fe6fd3c0e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-out-3x3-0001",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "3×3 全灭"
+    },
+    "lights-out-5x5-0001": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        18
+      ],
+      "adapter": "board",
+      "card_sha256": "1031ee135ef2344bac0556b9675e7a173389cec45929ca3fa51c4b3e076d72ef",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-out-5x5-0001",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "5×5 全灭"
+    },
+    "lights-out-cross-11-pilot-v1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        11
+      ],
+      "adapter": "board",
+      "card_sha256": "b68144da5fd92e0402ca89a1d8d5dfe6f53cd180aea9e035b0ede3f5d741c104",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-out-cross-11-pilot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "5×5 · 最少 11 次"
+    },
+    "lights-out-cross-14-pilot-v1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        14
+      ],
+      "adapter": "board",
+      "card_sha256": "98d7e5dd602dfdc5d20de48aa30379adb5c26295c84ad30c7f391676ffea8ea9",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-out-cross-14-pilot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "5×5 · 最少 14 次"
+    },
+    "lights-out-cross-8-pilot-v1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        14
+      ],
+      "adapter": "board",
+      "card_sha256": "5e208a913b38db6d408a5aa318f00b4b694f42ba0365e5015d39f7e1ccfb1195",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-out-cross-8-pilot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "5×5 · 最少 8 次"
+    },
+    "lights-sealed": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        1,
+        1
+      ],
+      "adapter": "q99-plan",
+      "card_sha256": "e9927e0ab1d306a078e76cda2971b5976be7f260c8bd2ea8c735c011d4eb7eb2",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "lights-sealed",
+      "kind": "Level",
+      "method": "Q99 原版判分器",
+      "note": "一次提交，完整解通过，少末步不通过。",
+      "requires": [],
+      "rule": "熄灭 5×5 全部灯。每次切换自身及上下左右。不可点击 sealed 格，但邻格仍会影响它。按行从0编号。 一次提交，计划长度不能超过 budget。",
+      "status": "工程通过",
+      "title": "封锁开关"
+    },
+    "mineclonia_p0_collect": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        4,
+        4
+      ],
+      "adapter": "oak",
+      "card_sha256": "274a5c53703b3e89359a970e310a4f0b8b88fd599e5d60ad5a76214b329a5b0a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Mineclonia",
+      "id": "mineclonia_p0_collect",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_p0_families / p0_oak_callbacks.lua / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 2 轮，采用最新整轮 secondary。",
+      "requires": [],
+      "rule": "采下面前唯一一段橡木并拾取，保留在主背包中。",
+      "status": "工程通过",
+      "title": "采集"
+    },
+    "mineclonia_p0_delivery": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        21,
+        21
+      ],
+      "adapter": "oak",
+      "card_sha256": "8f27bf6c3d0d2b98e70a7c6889133f3ab06e8fb8168e28ecfd4f10b508a46705",
+      "checks": {
+        "dependency": true,
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Mineclonia",
+      "id": "mineclonia_p0_delivery",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_p0_families / p0_oak_callbacks.lua / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 3 轮，采用最新整轮 fifth。",
+      "requires": [
+        "mineclonia_p0_collect"
+      ],
+      "rule": "保留原木，绕过石墙，站到墙后，把原木放在金色方块正上方，再回到出发白色标记中心水平两米内。",
+      "status": "工程通过",
+      "title": "交付"
+    },
+    "mineclonia_p0_workshop": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        11,
+        11
+      ],
+      "adapter": "oak",
+      "card_sha256": "f0d270bfdc799a4c448c4f442a2e3a075cf22ea2267a547054d3e010363dd24c",
+      "checks": {
+        "dependency": true,
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Mineclonia",
+      "id": "mineclonia_p0_workshop",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_p0_families / p0_oak_callbacks.lua / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 4 轮，采用最新整轮 sixth。",
+      "requires": [
+        "mineclonia_p0_collect"
+      ],
+      "rule": "用继承的橡木制作四块橡木板，再用全部四块木板合成工作台并收入主背包。",
+      "status": "工程通过",
+      "title": "制作"
+    },
+    "minesweeper-beginner-0001": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        64
+      ],
+      "adapter": "board",
+      "card_sha256": "0396a9dfc7e6472768107f03d76ee7441213c3bcbdeec83612eaf7519f8bd015",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "minesweeper-beginner-0001",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。",
+      "status": "工程通过",
+      "title": "初级安全格"
+    },
+    "minesweeper-logic-14-pilot-v1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        67
+      ],
+      "adapter": "board",
+      "card_sha256": "faa88958afaa77bbeded02b923388f8ccbf6b681862a3b251e909e659d1f68a1",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "minesweeper-logic-14-pilot-v1",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。",
+      "status": "工程通过",
+      "title": "中心开局 · 14 雷"
+    },
+    "minesweeper-logic-18-pilot-v1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        58
+      ],
+      "adapter": "board",
+      "card_sha256": "cc186379b472e824b537fb11701e69d459a7128d6e637d869066e1e53be0cb2e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "minesweeper-logic-18-pilot-v1",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。",
+      "status": "工程通过",
+      "title": "中心开局 · 18 雷"
+    },
+    "neverball_v4_bumper": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        39,
+        125
+      ],
+      "adapter": "neverball",
+      "card_sha256": "78315cb79e62b804f26a2e7da640af075010917f274453872f203c1eb90b50eb",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Neverball",
+      "id": "neverball_v4_bumper",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 3 轮，采用最新整轮 ball2。",
+      "requires": [],
+      "rule": "在 90 秒内收集至少 30 枚金币并进入终点。",
+      "status": "工程通过",
+      "title": "Easy 11 · bumper"
+    },
+    "neverball_v4_coins": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        33,
+        37
+      ],
+      "adapter": "neverball",
+      "card_sha256": "71136fda8746b289e21770351cfb75b7e600f975063c54676751894585d2066a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Neverball",
+      "id": "neverball_v4_coins",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 3 轮，采用最新整轮 ball2。",
+      "requires": [],
+      "rule": "在 60 秒内收集至少 50 枚金币并进入终点。",
+      "status": "工程通过",
+      "title": "Easy 03 · coins"
+    },
+    "neverball_v4_easy": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        74,
+        83
+      ],
+      "adapter": "neverball",
+      "card_sha256": "0084a5fb2e5348fba186b897cdc466bb1df732d96fb6e1c50d6e4a92e3f39a0d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Neverball",
+      "id": "neverball_v4_easy",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在 90 秒内收集至少 10 枚金币并进入终点。",
+      "status": "工程通过",
+      "title": "Easy 01 · easy"
+    },
+    "neverball_v4_easyhalfpipe": {
+      "ability": "动作控制",
+      "accepted": false,
+      "actions": [],
+      "adapter": "neverball",
+      "card_sha256": "a189c5d1688c9a838b1fb90fcea7334ae2532cb43fb51d5e6e2be110ca4cdbc9",
+      "checks": {
+        "dependency": "n/a",
+        "near": null,
+        "positive": false,
+        "reset": null,
+        "rule_equivalence": true,
+        "wrong": null
+      },
+      "four": false,
+      "game": "Neverball",
+      "id": "neverball_v4_easyhalfpipe",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "未取得本关原生通关正例。 各次回放最多 44 枚，目标 50 枚。 参考控制尚未集齐金币。 共记录 6 轮，采用最新整轮 maze8。",
+      "requires": [],
+      "rule": "在 120 秒内收集至少 50 枚金币并进入终点。",
+      "status": "待复验",
+      "title": "Easy 16 · easyhalfpipe"
+    },
+    "neverball_v4_mazebump": {
+      "ability": "动作控制",
+      "accepted": false,
+      "actions": [],
+      "adapter": "neverball",
+      "card_sha256": "3c40214a05ee83244257c6add8e1ab1bd43c14c573da0b647f9341b9433b60a4",
+      "checks": {
+        "dependency": "n/a",
+        "near": null,
+        "positive": false,
+        "reset": null,
+        "rule_equivalence": true,
+        "wrong": null
+      },
+      "four": false,
+      "game": "Neverball",
+      "id": "neverball_v4_mazebump",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "未取得本关原生通关正例。 各次回放最多 20 枚，目标 60 枚。 参考控制尚未集齐金币。 共记录 5 轮，采用最新整轮 maze6。",
+      "requires": [],
+      "rule": "在 300 秒内收集至少 60 枚金币并进入终点。",
+      "status": "待复验",
+      "title": "Easy 25 · mazebump"
+    },
+    "neverball_v4_peasy": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        98,
+        129
+      ],
+      "adapter": "neverball",
+      "card_sha256": "6749792969dc91682a3d2058c7033c36adb8b287300b6e42d65c7fa154aadf5a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Neverball",
+      "id": "neverball_v4_peasy",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 2 轮，采用最新整轮 ball。",
+      "requires": [],
+      "rule": "在 120 秒内收集至少 10 枚金币并进入终点。",
+      "status": "工程通过",
+      "title": "Easy 02 · peasy"
+    },
+    "neverball_v4_roundlaby": {
+      "ability": "动作控制",
+      "accepted": false,
+      "actions": [],
+      "adapter": "neverball",
+      "card_sha256": "d8fdcb6aed2a57e6be5fa434d2cdc14cfde20083e8a7bd36e612c69b81b38224",
+      "checks": {
+        "dependency": "n/a",
+        "near": null,
+        "positive": false,
+        "reset": null,
+        "rule_equivalence": true,
+        "wrong": null
+      },
+      "four": false,
+      "game": "Neverball",
+      "id": "neverball_v4_roundlaby",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "未取得本关原生通关正例。 各次回放最多 58 枚，目标 50 枚。 集齐金币后仍须在时限和动作预算内进入终点。 共记录 7 轮，采用最新整轮 maze7。",
+      "requires": [],
+      "rule": "在 180 秒内收集至少 50 枚金币并进入终点。",
+      "status": "待复验",
+      "title": "Easy 14 · roundlaby"
+    },
+    "neverball_v4_slalom": {
+      "ability": "动作控制",
+      "accepted": false,
+      "actions": [],
+      "adapter": "neverball",
+      "card_sha256": "48f76c8fe2eafc60e680d175b84c52c891bd15db3edf717fa3fa6b0c3ff01505",
+      "checks": {
+        "dependency": "n/a",
+        "near": null,
+        "positive": false,
+        "reset": null,
+        "rule_equivalence": true,
+        "wrong": null
+      },
+      "four": false,
+      "game": "Neverball",
+      "id": "neverball_v4_slalom",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_native_v4 / test_v5_boundaries",
+      "note": "原生完赛 1 次，未能在同轮重开复现。 各次回放最多 66 枚，目标 50 枚。 集齐金币后仍须在时限和动作预算内进入终点。 共记录 8 轮，采用最新整轮 maze8。",
+      "requires": [],
+      "rule": "在 60 秒内收集至少 50 枚金币并进入终点。",
+      "status": "待复验",
+      "title": "Easy 09 · slalom"
+    },
+    "openttd_first_delivery": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        13,
+        13
+      ],
+      "adapter": "desktop",
+      "card_sha256": "abfc42e069c9368f9a79fb0089cf3316c2626d360a13bac420a11424840bfab7",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "OpenTTD",
+      "id": "openttd_first_delivery",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "让公司首次运送货物并完成交付",
+      "status": "工程通过",
+      "title": "首次货运交付"
+    },
+    "openttd_first_rail_station": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        3,
+        3
+      ],
+      "adapter": "desktop",
+      "card_sha256": "bbb07d2fc93b9f9f67aef03b6f80317aa522beb27fd8d41671a5d43b957123e6",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "OpenTTD",
+      "id": "openttd_first_rail_station",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在固定地图上建成第一座公司铁路车站",
+      "status": "工程通过",
+      "title": "首座火车站"
+    },
+    "p0-escape-101": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        155,
+        155
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "16223ab233de0906787710e26d3aae3a9ba4f2b924e7ed59f963f6d44bec064a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "密室逃脱",
+      "id": "p0-escape-101",
+      "kind": "Mission",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "在时间耗尽前恢复供电、解开颜色机关、开启保险箱、取钥匙、开门并离开房间。",
+      "status": "工程通过",
+      "title": "第 1 局"
+    },
+    "p0-escape-102": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        155,
+        155
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "4a514ba7cf0d25dd989da372bd18caf7607b6d41265273e305471bedaef62e5c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "密室逃脱",
+      "id": "p0-escape-102",
+      "kind": "Mission",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "在时间耗尽前恢复供电、解开颜色机关、开启保险箱、取钥匙、开门并离开房间。",
+      "status": "工程通过",
+      "title": "第 2 局"
+    },
+    "p0-escape-103": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        155,
+        155
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "f6a233d00f1c5babc97c9f42305ada8d4538548f34060e58e01b2ee0b81169d4",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "密室逃脱",
+      "id": "p0-escape-103",
+      "kind": "Mission",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "在时间耗尽前恢复供电、解开颜色机关、开启保险箱、取钥匙、开门并离开房间。",
+      "status": "工程通过",
+      "title": "第 3 局"
+    },
+    "p0-wanxiang-penguin-2": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        29,
+        29
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "2cf47796bf398a2c55a075f016bb4e555536ce74098815cc23f87d831ddf5524",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-penguin-2",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好企鹅的全部 2 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "2 片"
+    },
+    "p0-wanxiang-penguin-3": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        50,
+        50
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "1a403c714354977a3b00bf1f1ac458eab01520da180819134a7bb222b986d249",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-penguin-3",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好企鹅的全部 3 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "3 片"
+    },
+    "p0-wanxiang-penguin-4": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        78,
+        78
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "3b5e35db97b7e92b513996394cde8972cd71922a6f890f1caacacafb0749ec39",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-penguin-4",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好企鹅的全部 4 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "4 片"
+    },
+    "p0-wanxiang-penguin-6": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        115,
+        115
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "950e577b885e1d470dade3f013fe27197e59e7c8c96e14c6687a0344789d5e4a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-penguin-6",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好企鹅的全部 6 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "6 片"
+    },
+    "p0-wanxiang-pumpkin-2": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        32,
+        32
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "3d0d16288d4826467abd5e0a0ccee7396a44b88b1e924c92a5ba2952c398b134",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-pumpkin-2",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好南瓜的全部 2 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "2 片"
+    },
+    "p0-wanxiang-pumpkin-3": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        48,
+        48
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "8b65777d58d3d9b66977c9e5d1e09b3a06967f6e2d08e7b6467ee01dcecb825f",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-pumpkin-3",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好南瓜的全部 3 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "3 片"
+    },
+    "p0-wanxiang-pumpkin-4": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        92,
+        93
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "269249c65e173181c58ad027d25d54fc570c0c8502e78ef69f65821ab1468c68",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-pumpkin-4",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好南瓜的全部 4 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "4 片"
+    },
+    "p0-wanxiang-pumpkin-6": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        138,
+        139
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "be6338174c6f223ace344230177f7e1606c553a6d1139d74c6cf93d485bdd5d0",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-pumpkin-6",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好南瓜的全部 6 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "6 片"
+    },
+    "p0-wanxiang-rocket-2": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        30,
+        30
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "8a90e48048ccb3e2a2f049f752cc10871cb4750fa5d0165a0266096d5621b06a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-rocket-2",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好火箭的全部 2 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "2 片"
+    },
+    "p0-wanxiang-rocket-3": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        49,
+        49
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "9c6fc29123ef092e66469dc65a8113233acd62fba7a7a8cf15b86fceb886e78c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-rocket-3",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好火箭的全部 3 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "3 片"
+    },
+    "p0-wanxiang-rocket-4": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        91,
+        91
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "34507c535345b8bda1e13ddf20d69efb36220f160fbc5b3a30803cf8a83a6477",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-rocket-4",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好火箭的全部 4 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "4 片"
+    },
+    "p0-wanxiang-rocket-6": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        148,
+        147
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "4f4c813026c03b8ff7196cdca89ec78a73634b148a6dd250bd7c03f73febf01e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "p0-wanxiang-rocket-6",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "拼好火箭的全部 6 片并触发本关胜利。",
+      "status": "工程通过",
+      "title": "6 片"
+    },
+    "p0-wordloom-easy-01": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        63,
+        63
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "bb173891b888bb82179927670e14fa570a515d3dc8d6f549be8b210b4a57e03b",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-easy-01",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "16 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 1 局"
+    },
+    "p0-wordloom-easy-02": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        54,
+        54
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "94fde5e3bf14e67debae9c2849d6496553250a4cfd68b0f0408bd1c308a089aa",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-easy-02",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "16 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 2 局"
+    },
+    "p0-wordloom-easy-03": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        53,
+        53
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "3fa692827908fc7f27cc3d0ded9526eb1f6ed6b59df656e6d9bb5e3cb9635e46",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-easy-03",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "16 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 3 局"
+    },
+    "p0-wordloom-easy-04": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        50,
+        50
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "0059fe091c54ef72a0a31daecb9095489f514f9bc718720d3804c9782af72c46",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-easy-04",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "16 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 4 局"
+    },
+    "p0-wordloom-easy-05": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        53,
+        53
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "aad6050c7b72dccc377f5a2fecfeabc73164d1a675dda91085ebbb1dbf288ec5",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-easy-05",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "16 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 5 局"
+    },
+    "p0-wordloom-hard-01": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        36,
+        36
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "c3161d2fb6875403eac3fcbcca9e34af3757a19d9f9d195fbe5d158a087ad733",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-hard-01",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "9 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 1 局"
+    },
+    "p0-wordloom-hard-02": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        37,
+        37
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "2d6fd6ade82573004d84ab43f559376537dee296d491ec21ab1b7e3e371f4c80",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-hard-02",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "9 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 2 局"
+    },
+    "p0-wordloom-hard-03": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        33,
+        33
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "32bef67c50484439f205dee91f70b402e7cc9d702e5a51f3240cb9abf9cfc493",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-hard-03",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "9 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 3 局"
+    },
+    "p0-wordloom-hard-04": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        35,
+        35
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "12831bc0de9a287dbb307fc89b748d0ef5fbb742125c1eb839a8e13577782975",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-hard-04",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "9 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 4 局"
+    },
+    "p0-wordloom-hard-05": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        35,
+        35
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "14644b5398ebf727b79e68d1d159765f26c3a95730195a7b6b5dc319a1801528",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-hard-05",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "9 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 5 局"
+    },
+    "p0-wordloom-normal-01": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        39,
+        39
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "057bec556e05e04059bc07cde6aa1a899ad422526da00dbc18bd50db17923ecd",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-normal-01",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "12 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 1 局"
+    },
+    "p0-wordloom-normal-02": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        39,
+        39
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "18d8529b7e008e6d9210b19f61412cff516cc631f92c4ed0882568e6ce4226f5",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-normal-02",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "12 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 2 局"
+    },
+    "p0-wordloom-normal-03": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        38,
+        38
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "52bf5a830054d5e128ae6ded77dc6c19c4f0d0ea0cd3e188ec782882efd7ac6e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-normal-03",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "12 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 3 局"
+    },
+    "p0-wordloom-normal-04": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        38,
+        38
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "8259b5731d41a15a8499d1d377bc4f488876003b0443daee3cbd46db403664c9",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-normal-04",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "12 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 4 局"
+    },
+    "p0-wordloom-normal-05": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        41,
+        41
+      ],
+      "adapter": "xr-p0",
+      "card_sha256": "1a98930ccf5923a97ec98390b2950b1d81a7fd36b0a9ad43034f14169701dd06",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "p0-wordloom-normal-05",
+      "kind": "Match",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "12 步内抵达终点并取得胜利。",
+      "status": "工程通过",
+      "title": "第 5 局"
+    },
+    "slide-depth": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        1,
+        1
+      ],
+      "adapter": "q99-plan",
+      "card_sha256": "3f5f4884ef7bd4edf5e2e8eb9781ec50e4c4bda270abb8d0a7000b6db212cbdd",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "slide-depth",
+      "kind": "Level",
+      "method": "Q99 原版判分器",
+      "note": "一次提交，完整解通过，少末步不通过。",
+      "requires": [],
+      "rule": "按行复原1至8，空格0在右下。用 U D L R 表示空格上、下、左、右移动。 一次提交，计划长度不能超过 budget。",
+      "status": "工程通过",
+      "title": "深层复原"
+    },
+    "slide-remap": {
+      "ability": "学习与记忆",
+      "accepted": true,
+      "actions": [
+        1,
+        1
+      ],
+      "adapter": "q99-plan",
+      "card_sha256": "84a6ff36551e1871e2b130a600f5e03b32f7c07babdd77043e59b60f6f47a53a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "slide-remap",
+      "kind": "Skill",
+      "method": "Q99 原版判分器",
+      "note": "一次提交，完整解通过，少末步不通过。",
+      "requires": [],
+      "rule": "观察四次独立示范中空格从中心4移到的格号，推断四个字母键的含义。在新棋盘上按行复原1至8，空格0在右下。格号按行从0开始。 一次提交，计划长度不能超过 budget。",
+      "status": "工程通过",
+      "title": "陌生键位迁移"
+    },
+    "sliding-puzzle-3x3-0001": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "7b143b9f30bf083c7bd0ab0f8a5ed8b4507efefd3f6a15c20a9915def200ad46",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "sliding-puzzle-3x3-0001",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "3×3 复原"
+    },
+    "sliding-puzzle-4x4-0001": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "5fbab9a6446291acc2cde37e6a564dad87c013520912ee86f073eded1580fc2c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "sliding-puzzle-4x4-0001",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "4×4 复原"
+    },
+    "sliding-puzzle-depth-16-pilot-v1": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "d9db0e8c9909f60f4dc65667babe9617b2fe6f4c0d943c987dc91b212497832d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "sliding-puzzle-depth-16-pilot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "4×4 · 最短 16 步"
+    },
+    "sliding-puzzle-depth-24-pilot-v1": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "186140fee0008bf0b6ca8bfc408224097487c06ab2f3c5cf4889dc1d737ba0d8",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "sliding-puzzle-depth-24-pilot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "4×4 · 最短 24 步"
+    },
+    "sliding-puzzle-depth-32-pilot-v1": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "board",
+      "card_sha256": "4773a3f0845e6b17e0294ce63deec57b984ec4d6ee92d789326c785ec58634bf",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "sliding-puzzle-depth-32-pilot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "4×4 · 最短 32 步"
+    },
+    "sokoban-lmgame-level-1": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "27a2b9da5081c156e36c5c7090468338062197f76eb4428ccc8265ea3d51bd62",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-lmgame-level-1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "第 1 关"
+    },
+    "sokoban-lmgame-level-2": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "2b60f17de116968b0d8a2a5546e3818cb726509b150d5c829d3a269ab9d530b7",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-lmgame-level-2",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "第 2 关"
+    },
+    "sokoban-lmgame-level-3": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "5a4094f9b324a8a33ef2bd59b85683901f6c9dd907325bdb217859aaedab3480",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-lmgame-level-3",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "第 3 关"
+    },
+    "sokoban-lmgame-level-4": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "board",
+      "card_sha256": "65bf6a350eeaece7055215c11729835bff6e54d9ee65a19831932bb762d3bbbc",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-lmgame-level-4",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "第 4 关"
+    },
+    "sokoban-lmgame-level-5": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        12
+      ],
+      "adapter": "board",
+      "card_sha256": "1f2822114968b9e84cc4a6716a0d08d5b45566ba7be45f9a8e2f12078456ca65",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-lmgame-level-5",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "第 5 关"
+    },
+    "sokoban-lmgame-level-6": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        5
+      ],
+      "adapter": "board",
+      "card_sha256": "bc94cb016f750f9e3a624d95aff3870b072b6739eaf5f6bdb532f6f543934b3d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-lmgame-level-6",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "第 6 关"
+    },
+    "sokoban-two-push-depot-v1": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "27ffc4653f93aa9ca529186a75e82a697a4be60bb3ba8533817a94a9a1bba02c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "sokoban-two-push-depot-v1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部箱子同时在目标上且实际推箱不超过两次。",
+      "status": "工程通过",
+      "title": "双箱两推仓库"
+    },
+    "stk-lighthouse-180s": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        136,
+        135
+      ],
+      "adapter": "desktop",
+      "card_sha256": "865cf1001d37f9ba57dda006d79782de3ad139f68a9b85123c2639d8f2beeb65",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "SuperTuxKart",
+      "id": "stk-lighthouse-180s",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_stk_scoring / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "驾驶 Tux 在灯塔赛道正向单车计时赛完成一圈并留下合法计时。游戏计时不得超过 180 秒。",
+      "status": "工程通过",
+      "title": "灯塔一圈 ≤180 秒"
+    },
+    "stk-lighthouse-finish": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        139,
+        134
+      ],
+      "adapter": "desktop",
+      "card_sha256": "9401bdd5d68693c15104755ea4389342ba9a54b90fedc2461f3a7ccc2cf1fba0",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "SuperTuxKart",
+      "id": "stk-lighthouse-finish",
+      "kind": "Level",
+      "method": "原生运行 + 判分器反例 · test_stk_scoring / test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "驾驶 Tux 在灯塔赛道正向单车计时赛完成一圈并留下合法计时。",
+      "status": "工程通过",
+      "title": "灯塔完成一圈"
+    },
+    "supertux_welcome_finish": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        16,
+        16
+      ],
+      "adapter": "desktop",
+      "card_sha256": "edcc24313cc6945d5f8777d1fc16b4043c879fd25b7340d1da200f0f5c066cfc",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "SuperTux",
+      "id": "supertux_welcome_finish",
+      "kind": "Skill",
+      "method": "原生运行 + 判分器反例 · test_v5_boundaries",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。 共记录 2 轮，采用最新整轮 secondary。",
+      "requires": [],
+      "rule": "从末段起点到达终点",
+      "status": "工程通过",
+      "title": "末段到终点"
+    },
+    "teeworlds_dm1_armor_shotgun": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2,
+        2
+      ],
+      "adapter": "desktop",
+      "card_sha256": "d7d04aa6616537e8cac4e04538276070606649f75a6c98e21490e4e41dc1d762",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Teeworlds",
+      "id": "teeworlds_dm1_armor_shotgun",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_teeworlds",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "在 dm1 预热地图中先拾取护甲，再拾取霰弹枪。",
+      "status": "工程通过",
+      "title": "先护甲再霰弹枪"
+    },
+    "v3-circuit-1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        8
+      ],
+      "adapter": "board",
+      "card_sha256": "10d241c009dbe67d8c8f121acb7d7ab7299cdb01d52c52556d732c6b5caf0305",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "v3-circuit-1",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "斜线联动"
+    },
+    "v3-circuit-2": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        11
+      ],
+      "adapter": "board",
+      "card_sha256": "1a9e5f9c0267ee8e426207aabb29d7630aec3c6f8db2cac15d2863e14613a174",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "v3-circuit-2",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "环面电路"
+    },
+    "v3-circuit-3": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        9
+      ],
+      "adapter": "board",
+      "card_sha256": "c042e0cdbedb52828ed27a529d3b4f52b65517e00eb06a321802b5793a1567b0",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "v3-circuit-3",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "隔列开关"
+    },
+    "v3-circuit-4": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        12
+      ],
+      "adapter": "board",
+      "card_sha256": "84a9aedd2e4842783b61d91836fe38bd1af3f02c8a75f4bf9b99bafcb42c4425",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "关灯谜题",
+      "id": "v3-circuit-4",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有灯同时熄灭。",
+      "status": "工程通过",
+      "title": "双步电路"
+    },
+    "v3-clue-1": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "a51e487e64d53676faed2cc4e827449b983c13ef3c1fd049265e71d77983ac56",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "v3-clue-1",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "双写线索"
+    },
+    "v3-clue-2": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "61eecf126d881294a04deab8eb720beae0fa9a2e186e1c57b3e0aae69a2ef715",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "v3-clue-2",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "语境消歧"
+    },
+    "v3-clue-3": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "b455eaa01cb0845ae7e12b9b08b4ba9f45aaa81f864b3b572dd8cb5ee1894d1c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "v3-clue-3",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "例外货物"
+    },
+    "v3-clue-4": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "991ae35c8b5c1edf4192f71b7298cf0ac292132ef85379e587d72adbda7a7e5b",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "v3-clue-4",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "倒序读单"
+    },
+    "v3-depot-cross": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "0947eaff222580bbee3dd4c20047f290fc5abb4594f1d87609a3ff1765516357",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "v3-depot-cross",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "错位通道"
+    },
+    "v3-depot-fork": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "13157efd9bce049a8b7f593cccff78c5f07694759fe2781252fda38f88ed4ca6",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "v3-depot-fork",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "分流入库"
+    },
+    "v3-depot-gate": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "ebddc7eaf43119b2edbc7ac5c369946ea7fa4d19a9ec42c44d582fb433d13bdc",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "v3-depot-gate",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "门口换位"
+    },
+    "v3-depot-three": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "da172b9e1959e0ab72379bc30382d56596edc2773505e3914fa3e8caa23b1326",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "推箱子",
+      "id": "v3-depot-three",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "所有目标格同时被箱子占据。",
+      "status": "工程通过",
+      "title": "三箱分拣"
+    },
+    "v3-merge-bank": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        2
+      ],
+      "adapter": "board",
+      "card_sha256": "a74d01079228be506b002869181956f8e03a9453cd25f01f81f10816f81954f7",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "2048",
+      "id": "v3-merge-bank",
+      "kind": "Mission",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "方向键滑动，11 次有效移动内完成。禁止向下，累计合并得分达到 256。 按产生新块后的盘面核验，仅改变盘面的滑动计步。",
+      "status": "工程通过",
+      "title": "限向得分"
+    },
+    "v3-merge-corner": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "9f475d190f65db4f02fcdec2a2846e4bb67677b842eb45d97acb01f49e3b1b77",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "2048",
+      "id": "v3-merge-corner",
+      "kind": "Mission",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "方向键滑动，10 次有效移动内完成。在左上角合成至少 128。 按产生新块后的盘面核验，仅改变盘面的滑动计步。",
+      "status": "工程通过",
+      "title": "定点合并"
+    },
+    "v3-merge-pair": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "2bebe0f2e88b30a502cc339fec1bc870a803c1780960ee7251c1784f4547b7f8",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "2048",
+      "id": "v3-merge-pair",
+      "kind": "Mission",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "方向键滑动，8 次有效移动内完成。同时留下至少两个 64 或更大的数字。 按产生新块后的盘面核验，仅改变盘面的滑动计步。",
+      "status": "工程通过",
+      "title": "双仓储备"
+    },
+    "v3-merge-room": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "30c6ded192869bb9776a6180f19756d0274ec468ea2f222c5689c07604ec335a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "2048",
+      "id": "v3-merge-room",
+      "kind": "Mission",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "方向键滑动，9 次有效移动内完成。清出至少 8 个空位。 按产生新块后的盘面核验，仅改变盘面的滑动计步。",
+      "status": "工程通过",
+      "title": "清理拥堵"
+    },
+    "v3-mine-1": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        64
+      ],
+      "adapter": "board",
+      "card_sha256": "25fa1b3a981071480327603ab7bf532e64317f2c766adf96db1191df1db502f8",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "v3-mine-1",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。",
+      "status": "工程通过",
+      "title": "边缘开局"
+    },
+    "v3-mine-2": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        57
+      ],
+      "adapter": "board",
+      "card_sha256": "977d87aa0285a7dc7cb308db465c2f39f1a9e1cb2556c716e98c87f340d598dd",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "v3-mine-2",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。",
+      "status": "工程通过",
+      "title": "左上角扫雷"
+    },
+    "v3-mine-3": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        80
+      ],
+      "adapter": "board",
+      "card_sha256": "46b92d3eb6e53fedfd3548a92d86b6f331ca87409477bbf5c1bf67ba3ad6d47a",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "v3-mine-3",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。揭开最后一个安全格时须恰好标出所有地雷，不能误标。",
+      "status": "工程通过",
+      "title": "全雷标定"
+    },
+    "v3-mine-4": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        79
+      ],
+      "adapter": "board",
+      "card_sha256": "4923b9594fc4d7a7b41fcd53d29eeb5889a2769e2a8512138e8cf77ceb957836",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "扫雷",
+      "id": "v3-mine-4",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "揭开所有安全格。揭开最后一个安全格时须恰好标出所有地雷，不能误标。",
+      "status": "工程通过",
+      "title": "侧翼排障"
+    },
+    "v3-slide-anchor": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "6a81e0f6946767b0a8354f435233bbc0c3f6287308af378d29bfa57a1ad94c0e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "v3-slide-anchor",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "固定角块"
+    },
+    "v3-slide-deep": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "board",
+      "card_sha256": "50133b169e1f8251f5619423b164d31f9dc09a8d01800a4fdc2d7e4c899e211d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "v3-slide-deep",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "极限复位"
+    },
+    "v3-slide-reverse": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "b1ff506efbc37c5a69dcf5c3f2e5dfc5b8151ff4d2ab351ecdaf3ccc83e407ec",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "v3-slide-reverse",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "左上留空"
+    },
+    "v3-slide-spiral": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        3
+      ],
+      "adapter": "board",
+      "card_sha256": "e2ac91bccfea7c1c08744718ccad1a20b21452852701b344e9039e4fcad8310d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "数字华容道",
+      "id": "v3-slide-spiral",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部格子同时符合目标排列。",
+      "status": "工程通过",
+      "title": "螺旋终盘"
+    },
+    "v3-tower-detour": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        9
+      ],
+      "adapter": "board",
+      "card_sha256": "8173f418273ed5f003d95ab5b7eb315bb03e0f3db4cf1bb2218e90e5d94646ba",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "v3-tower-detour",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部圆盘同时位于第三柱。",
+      "status": "工程通过",
+      "title": "单向缺桥"
+    },
+    "v3-tower-recover": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "board",
+      "card_sha256": "12b4d50a5aa367e9eefc46285f86575071840b5b225067da0deb706046419109",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "v3-tower-recover",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部圆盘同时位于第三柱。",
+      "status": "工程通过",
+      "title": "分塔接管"
+    },
+    "v3-tower-relay": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        7
+      ],
+      "adapter": "board",
+      "card_sha256": "1ff15a6c4b137b4ae86408839369212254ecec7b5416a850c2493e87cfbc6399",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "v3-tower-relay",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部圆盘同时位于第三柱。",
+      "status": "工程通过",
+      "title": "中转塔"
+    },
+    "v3-tower-ring": {
+      "ability": "推理与规划",
+      "accepted": true,
+      "actions": [
+        15
+      ],
+      "adapter": "board",
+      "card_sha256": "71312f3f5113a99ad4e863033859032380b195edf86597eeb61f2e682beebb99",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "汉诺塔",
+      "id": "v3-tower-ring",
+      "kind": "Level",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "全部圆盘同时位于第三柱。",
+      "status": "工程通过",
+      "title": "单向环"
+    },
+    "v3-xr-bay": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        15
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "fd52fa2ff8cac85940149d5d1bd1bee33a149f510bee71bb5d71a9bb162e2a65",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "密室逃脱",
+      "id": "v3-xr-bay",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "出生点为原点，坐标为向右、向后，单位厘米。依次经过 (-40, 0) → (-40, -80) → (40, -80) → (40, 0)，各轴误差 ≤ 8 厘米。到达末点后，另有一拍在末点容差内且左摇杆回中。",
+      "status": "工程通过",
+      "title": "窄道折返"
+    },
+    "v3-xr-brake": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        5
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "faab0bc6950a1ec705bdecadf6fb0b1653b1c604c0fa6f08ad70739fb82f54e7",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Ape Climb VR",
+      "id": "v3-xr-brake",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "以首次双手触地时的视点为基准。连续 2 拍双手都接触且视点升高量在 24 至 30 之间（含边界） 厘米。",
+      "status": "工程通过",
+      "title": "控高停稳"
+    },
+    "v3-xr-cross": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        66
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "6ea7041302cff3f724650760d100e3cccf72beb4affb715899d25cb93d315773",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "QuestBox",
+      "id": "v3-xr-cross",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "按左、右、左、右依次命中，无漏击。",
+      "status": "工程通过",
+      "title": "交替出拳"
+    },
+    "v3-xr-inhibit": {
+      "ability": "响应速度",
+      "accepted": true,
+      "actions": [
+        66
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "cfc37e0abc1ec646de455feef197cb3f297fcbfc10694f210430087ee23d3411",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "QuestBox",
+      "id": "v3-xr-inhibit",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "先漏过两次，再依次用左、右手命中，不能多漏或提前命中。",
+      "status": "工程通过",
+      "title": "让过勾拳"
+    },
+    "v3-xr-patrol": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        13
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "83c5381264ef7fd997bf80ab39f03a69874a4ac1c2abf4940377e73331d83eaa",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "密室逃脱",
+      "id": "v3-xr-patrol",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "出生点为原点，坐标为向右、向后，单位厘米。依次经过 (0, -60) → (60, -60) → (0, 0)，各轴误差 ≤ 9 厘米。到达末点后，另有一拍在末点容差内且左摇杆回中。",
+      "status": "工程通过",
+      "title": "书房三角巡查"
+    },
+    "v3-xr-reaim": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "3289e95a03d43a347b4a365432715bf1d7f68569660c58b00d8b9df460043b1e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "v3-xr-reaim",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "右扳机由松到按仅 1 次（大于 0.5 算按下）。松开后剩余 11 步且游戏得分大于 0。",
+      "status": "工程通过",
+      "title": "偏转射线"
+    },
+    "v3-xr-rise": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        6
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "6b5f0f1a2d69deb2b4f67a4492549aa7b591138f05f3ed8ec5a67fb718cc05df",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Ape Climb VR",
+      "id": "v3-xr-rise",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "以首次双手触地时的视点为基准。连续 2 拍双手都接触且视点升高量≥ 35 厘米。",
+      "status": "工程通过",
+      "title": "双手起撑"
+    },
+    "v3-xr-shelf": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        5
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "9165f8151240ec03ac1f170cf53701697b0118d46fb8f0fad01f13a582647a5c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "v3-xr-shelf",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "以首次抓住时的位置为原点。抬高至少 99 mm并连续保持 2 拍。松手前最后抓持位置各轴误差均 ≤ 40 mm。",
+      "status": "工程通过",
+      "title": "悬停后归位"
+    },
+    "v3-xr-side": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        5
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "77ec43fbb8e99a13cdfd805599b03ac21f92374f41ef84eb7334ea38b2d464ef",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "万象归形",
+      "id": "v3-xr-side",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "以首次抓住时的位置为原点。抬高至少 99 mm时先满足左右偏移绝对值 < 45 mm，随后在高处向左偏移至少 119 mm。松手前最后抓持位置仍须左移至少 119 mm，高度和前后误差分别 ≤ 40 mm。",
+      "status": "工程通过",
+      "title": "避障搬运"
+    },
+    "v3-xr-steady": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        4
+      ],
+      "adapter": "xr-motion",
+      "card_sha256": "af336c0b2fc0a42993c085d97492903d640672c46dcca13642adb0653638a872",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "拾径",
+      "id": "v3-xr-steady",
+      "kind": "Skill",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "右扳机由松到按仅 1 次（大于 0.5 算按下）。松开后剩余 11 步且游戏得分大于 0。按住期间至少一拍须同时剩余 11 步且右腕相对初始的俯仰或偏航累计净变化绝对值 ≥ 5°。验收时两轴均须回到 ±1° 内。",
+      "status": "工程通过",
+      "title": "定位后复腕"
+    },
+    "wesnoth_recruit_patrol": {
+      "ability": "知识应用",
+      "accepted": true,
+      "actions": [
+        13,
+        13
+      ],
+      "adapter": "desktop",
+      "card_sha256": "22bf67ef821402a0476fff85c694ef4c89632d45c832d8a2e739490f6d390f2c",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "韦诺之战",
+      "id": "wesnoth_recruit_patrol",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_wesnoth",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "第一回合内招募一名精灵弓箭手（Elvish Archer）和一名精灵萨满（Elvish Shaman），保留至少 8 金，精灵队长留在初始要塞，结束回合。 结束时红方共 3 人，恰好 8 金，两村仍为中立。",
+      "status": "工程通过",
+      "title": "招募巡逻队"
+    },
+    "wesnoth_two_villages": {
+      "ability": "视觉空间",
+      "accepted": true,
+      "actions": [
+        9,
+        9
+      ],
+      "adapter": "desktop",
+      "card_sha256": "91d3e2f7845af6499dcb8b21f3b013e5f2fd7ea9ce5461a393be8ddc3ed2011e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "韦诺之战",
+      "id": "wesnoth_two_villages",
+      "kind": "Mission",
+      "method": "原生运行 + 判分器反例 · test_wesnoth",
+      "note": "正例、空操作、截断、重开均符合预期。错误和临界条件另用判分器测试核对。",
+      "requires": [],
+      "rule": "第一回合内让红方同时占领地图东北和东南两座中立村庄，精灵队长留在初始要塞，结束回合。 结束时红方共 3 人，保留 40 金，无新增弓箭手或萨满。",
+      "status": "工程通过",
+      "title": "双村驻防"
+    },
+    "wordle-answer-0001": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "33de474fae7a12b3cd00946181ea0ae067ad9d4b40ff43d7ae727048b7399147",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "wordle-answer-0001",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "六猜英文词"
+    },
+    "wordle-v4-01": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "b9eb8a186d4459f13e1072ada54c97183e79ed354fc14ad5479b707a90827c91",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "wordle-v4-01",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "标准六猜 01"
+    },
+    "wordle-v4-02": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "73e52ea7cb9433c19a8ef3a6cc36e874364fd88aaa6abcf4fa614fcc700d332b",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "wordle-v4-02",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "标准六猜 02"
+    },
+    "wordle-v4-03": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "573a43101203cafc62615cb8cd6a4c81dcb01540943b4cbd5254ff15e6aa7f9e",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "wordle-v4-03",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "标准六猜 03"
+    },
+    "wordle-v4-04": {
+      "ability": "语言与情境",
+      "accepted": true,
+      "actions": [
+        1
+      ],
+      "adapter": "board",
+      "card_sha256": "ea2c92fdcf233d333cee2d9a0f6a13e8b7d3ace45a7eb48c4576aa75428cfae6",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Wordle",
+      "id": "wordle-v4-04",
+      "kind": "Match",
+      "method": "dev1 四项与入口复验",
+      "note": "沿用同一题目与判分器的工程记录。",
+      "requires": [],
+      "rule": "用完有效猜测前或最后一次猜中目标词。",
+      "status": "工程通过",
+      "title": "标准六猜 04"
+    },
+    "xr-ape-pilot-v1": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        115,
+        115
+      ],
+      "adapter": "xr-native",
+      "card_sha256": "84e2c05b5e6d8db852ad12d5af7c8fd5ce894078ecf8296d0727a88dff859284",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "Ape Climb VR",
+      "id": "xr-ape-pilot-v1",
+      "kind": "Level",
+      "method": "WebXR 原作控制与终态",
+      "note": "原生终态复验。未证明需要非视觉反馈。",
+      "requires": [],
+      "rule": "离开起点启动计时后，用手触碰高塔顶部的金色终点平台，取得有效完赛时间。",
+      "status": "工程通过",
+      "title": "攀登终点"
+    },
+    "xr-questbox-pilot-v1": {
+      "ability": "动作控制",
+      "accepted": true,
+      "actions": [
+        61,
+        61
+      ],
+      "adapter": "xr-native",
+      "card_sha256": "af5b5966941ea46f7aede735f76c346419a4072de4a98fd67ce9f4d76708c28d",
+      "checks": {
+        "dependency": "n/a",
+        "near": true,
+        "positive": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "wrong": true
+      },
+      "four": true,
+      "game": "QuestBox",
+      "id": "xr-questbox-pilot-v1",
+      "kind": "Skill",
+      "method": "WebXR 原作命中计数",
+      "note": "命中 3 次只算 Skill。480 秒训练仍在进行，不算整场胜利。",
+      "requires": [],
+      "rule": "在有氧训练中累计命中至少 3 次。这是专项技能目标，不要求完成整场训练。",
+      "status": "工程通过",
+      "title": "有氧拳击"
+    }
+  },
+  "version": "gamebench-v5-rc1.p1b"
+}

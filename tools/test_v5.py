@@ -46,7 +46,7 @@ class Review(unittest.TestCase):
             rows=list(csv.DictReader(f))
         stage=json.loads((root/'v5-checks.json').read_text())['status']
         checks=json.loads((root/'v5-vr-native.json').read_text())
-        with (root/'v5-current-acceptance.csv').open(encoding='utf-8-sig') as f:
+        with (root/'v5-vr-archive.csv').open(encoding='utf-8-sig') as f:
             current={r['任务ID']:r for r in csv.DictReader(f)}
         self.assertEqual(stage.keys(),current.keys())
         self.assertEqual(Counter(r['状态'] for r in current.values()),checks['counts'])
@@ -78,3 +78,22 @@ class Review(unittest.TestCase):
                 self.assertEqual(key,'xr-ape-pilot-v1')
                 self.assertEqual([float(r['原生计时秒']) for r in pair],result['seconds'])
         self.assertCountEqual([r['试验'] for r in rows if r['原生通关']=='否'],['原地等待','走错路线'])
+
+
+    def test_p1b(self):
+        root=Path(__file__).resolve().parents[1]
+        data=json.loads((root/'v5-p1b.json').read_text())
+        ids=json.loads((root/'v5-checks.json').read_text())['status']
+        self.assertEqual(set(data['tasks']),set(ids))
+        self.assertFalse(data['eligible_for_score'])
+        with (root/'v5-current-acceptance.csv').open(encoding='utf-8-sig') as f:
+            rows=list(csv.DictReader(f))
+        self.assertCountEqual([r['任务ID'] for r in rows],ids.keys())
+        self.assertEqual(Counter(r['状态'] for r in rows),data['counts'])
+        for row in rows:
+            rec=data['tasks'][row['任务ID']]
+            self.assertEqual(row['状态'],rec['status'])
+            self.assertEqual(row['代码版本'],data['commit'])
+            self.assertEqual(row['任务卡SHA256'],rec['card_sha256'])
+            self.assertEqual(rec['accepted'],all(row[k] in ('通过','不适用')
+                             for k in ('正例','错误操作','近失','复位','前置防跳','规则等价')))
