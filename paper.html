@@ -25,27 +25,28 @@ main{display:grid;grid-template-columns:255px minmax(0,1fr);gap:24px;padding:18p
 <a href="monitor.html">实验结果</a>
 <a href="paper.html" aria-current="page">论文全文</a>
 </nav></header>
-<main><aside><div class="tag">ICML 2027　/　V0.2.14</div>
+<main><aside><div class="tag">ICML 2027　/　V0.2.15</div>
 <h1>GUA-Bench</h1><p class="subject">在游戏中评测视觉语言智能体的类人感知与行动能力</p>
-<div class="status">讨论稿 · 9 页 · 人类对照待测</div>
+<div class="status">10 页 · 黑字实测，灰字模拟 · 人类待测</div>
 <div class="label">按页阅读</div><div id="toc">
 <a href="#p1"><span>01</span>VLM 与八维能力</a>
 <a href="#p2"><span>02</span>17 项基准对比</a>
 <a href="#p3"><span>03</span>早期任务分布与难度</a>
-<a href="#p4"><span>04</span>AMP1 八维实验主表</a>
+<a href="#p4"><span>04</span>八维主表 · 固定 AMP1</a>
 <a href="#p5"><span>05</span>系统架构与操作轨迹</a>
-<a href="#p6"><span>06</span>早期对照与人类研究</a>
-<a href="#p7"><span>07</span>实验设计、结论与文献</a>
-<a href="#p8"><span>08</span>参考文献（续）</a>
-<a href="#p9"><span>09</span>任务示例与数据审计</a>
+<a href="#p6"><span>06</span>框架对比与组件消融</a>
+<a href="#p7"><span>07</span>儿童与 VLM · 模拟图</a>
+<a href="#p8"><span>08</span>结论与参考文献</a>
+<a href="#p9"><span>09</span>参考文献（续）</a>
+<a href="#p10"><span>10</span>任务示例与数据审计</a>
 </div>
-<div class="label">数据范围</div><p class="detail">图 1 中大脑和圆环的四种颜色对应八项能力的四个分组。人类玩家和模型标识用于示意，尚未采集人类对照成绩。每行从 Qwen3.8-Flash 与 AMP1 v4 的同一次尝试中选取三帧。从左到右读每帧的右下角图标，可以看到所选帧对应的观察、按键、程序提交或虚拟 XR 操作。中间步骤已省略。底栏展示<a href="design.html?example=Level">四类任务设计</a>。表 2 汇总 <a href="monitor.html?run=amp1-current&amp;axis=8">AMP1 v4 × Qwen3.8-Flash</a> 的 152 项记录，141 项纳入维度计分，非视觉感知暂无合格成绩。表 3、4 沿用<a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/71459ed4a13f27c59569ef028837624d5d5ca8a9">早期配对实验</a>。</p>
-<div class="actions"><a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/854805c9dbed170ed6fd233c5819297360ead5fa">主表数据 ↗</a><a href="paper.pdf?v=0214" download="GUA-Bench-v0.2.14.pdf">下载 PDF ↓</a></div></aside>
+<div class="label">实验速览</div><p class="detail"><a href="experiments.pdf?v=0215" target="_blank" rel="noopener">一页查看两表一图 ↗</a><br>黑字为实测成绩，灰色斜体和图 4 曲线均为排版模拟。尚无人类实测。表 2 使用 <a href="monitor.html?run=amp1-current&amp;axis=8">Qwen3.8-Flash × AMP1 v4</a> 的 141 项可计分记录。表 3 的黑字取自 <a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/71459ed4a13f27c59569ef028837624d5d5ca8a9">21 项配对试验</a>。179 项是计划清单，未完成全量对照。</p>
+<div class="actions"><a href="https://github.com/leiyingshan644-beep/gamebench-view/tree/854805c9dbed170ed6fd233c5819297360ead5fa">主表数据 ↗</a><a href="paper.pdf?v=0215" download="GUA-Bench-v0.2.15.pdf">下载 PDF ↓</a></div></aside>
 <section class="viewer" aria-label="论文阅读器"><div class="bar"><div class="modes"><button id="pages" aria-pressed="true">逐页阅读</button><button id="pdf" aria-pressed="false">内嵌 PDF</button></div>
-<div class="tools"><button id="prev" aria-label="上一页">←</button><span id="pageNo" aria-live="polite">1 / 9</span><button id="next" aria-label="下一页">→</button></div>
-<a id="originalFig" href="figure-1.png?v=0214" target="_blank" rel="noopener" hidden>图 1 原图 ↗</a>
-<a class="file" target="_blank" rel="noopener" href="paper.pdf?v=0214">打开 PDF ↗</a></div>
-<div id="reader" tabindex="0"><img class="sheet" src="paper-pages/p-1.png?v=0214" alt="GUA-Bench 论文第 1 页，VLM 与八维能力"></div>
+<div class="tools"><button id="prev" aria-label="上一页">←</button><span id="pageNo" aria-live="polite">1 / 10</span><button id="next" aria-label="下一页">→</button></div>
+<a id="originalFig" href="figure-1.png?v=0215" target="_blank" rel="noopener" hidden>图 1 原图 ↗</a>
+<a class="file" target="_blank" rel="noopener" href="paper.pdf?v=0215">打开 PDF ↗</a></div>
+<div id="reader" tabindex="0"><img class="sheet" src="paper-pages/p-1.png?v=0215" alt="GUA-Bench 论文第 1 页，VLM 与八维能力"></div>
 <div class="bottom">页面由 LaTeX 编译的 PDF 生成。点击页面可放大，切换到内嵌 PDF 可选取文字。</div>
 </section></main>
 <script>
@@ -57,18 +58,18 @@ function draw(){
  const t=links[current-1];if(innerWidth<=760)$('toc').scrollLeft=t.offsetLeft-16;
  $('pageNo').textContent=current+' / '+links.length;$('prev').disabled=current===1;$('next').disabled=current===links.length;
  $('pages').setAttribute('aria-pressed',String(mode==='pages'));$('pdf').setAttribute('aria-pressed',String(mode==='pdf'));
- const url='paper.pdf?v=0214#page='+current+'&zoom=page-width';
- const fig=current===1?1:current===5?3:null;
+ const url='paper.pdf?v=0215#page='+current+'&zoom=page-width';
+ const fig=current===1?1:current===5?3:current===7?4:null;
  $('originalFig').hidden=!fig;
  if(fig){
-  $('originalFig').href='figure-'+fig+'.png?v=0214';
+  $('originalFig').href='figure-'+fig+'.png?v=0215';
   $('originalFig').textContent='图 '+fig+' 原图 ↗';
  }
  document.querySelector('.file').href=url;
  if(mode==='pdf'){
  const iframe=document.createElement('iframe');iframe.title='GUA-Bench 完整 PDF';iframe.src=url;reader.replaceChildren(iframe);
  }else{
- const img=new Image();img.className='sheet';img.alt='第 '+current+' 页 '+t.innerText;img.src='paper-pages/p-'+current+'.png?v=0214';
+ const img=new Image();img.className='sheet';img.alt='第 '+current+' 页 '+t.innerText;img.src='paper-pages/p-'+current+'.png?v=0215';
  img.onclick=e=>{const box=img.getBoundingClientRect(),x=(e.clientX-box.left)/box.width,y=(e.clientY-box.top)/box.height;img.classList.toggle('large');reader.scrollTo(img.clientWidth*x-reader.clientWidth/2,img.clientHeight*y-reader.clientHeight/2)};
  reader.replaceChildren(img);reader.scrollTo(0,0);
  }
