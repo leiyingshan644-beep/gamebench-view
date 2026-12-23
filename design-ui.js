@@ -21,6 +21,49 @@ function download(a,obj,name){
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
 const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
+async function factoryPreview(band){
+  const ext=add(band,'details','','factory-preview');
+  add(ext,'summary','知识应用增补 · Mindustry 两段任务链（未计入 166 题）');
+  const pane=add(ext,'div','','factory-layout');
+  let loaded=false;
+  ext.ontoggle=async()=>{
+    const url=new URL(location.href);
+    if(ext.open)url.searchParams.set('extra','mindustry');
+    else url.searchParams.delete('extra');
+    history.replaceState(null,'',url);
+    if(!ext.open||loaded)return;
+    loaded=true;
+    pane.textContent='正在读取任务卡…';
+    try {
+      const response=await fetch('v5-mindustry.json');
+      if(!response.ok)throw Error();
+      const bundle=await response.json();
+      const [first,second]=bundle.tasks;
+      if(bundle.approved!==false||second.requires[0]!==first.id||!(/^[0-9a-f]{40}$/.test(bundle.commit)))throw Error();
+      pane.replaceChildren();
+      const left=add(pane,'div','');
+      add(left,'small','V5 增补候选 · Mission · 原版引擎 / 自定义地图');
+      for(const [i,row] of bundle.tasks.entries()){
+        add(left,'h3',(i+1)+'　'+row.title);
+        add(left,'p',row.card.goal);
+      }
+      add(left,'p',second.card.rules['胜利条件']);
+      add(left,'p','9 局工程验收符合预期。参考程序两波累计击落 5 架，第二阶段核心收到 12 硅。尚无模型成绩。');
+      link(left,'两题任务卡 ↓','v5-mindustry.json').download='v5-mindustry.json';
+      left.append('　');
+      link(left,'查看判据与验收记录 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+bundle.commit+'/scripts/v5/mindustry');
+      const right=add(pane,'div','');
+      const img=add(right,'img','');
+      img.alt='Mindustry 工厂初始画面，左侧硅炉、下方煤钻，右侧压机与炮塔';
+      img.src='mindustry-start.png';
+      add(right,'small','智能体初始观测 · 按格号规划线路，启动后自动运行');
+    }catch{
+      loaded=false;
+      pane.textContent='任务卡暂时不可用，收起后重试。';
+    }
+  };
+  if(params.get('extra')==='mindustry')ext.open=true;
+}
 function start(data){
   const classes=data.classes, vrData=data.vrNative;
   const vrPlan=v5?'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+vrData.commit+'/scripts/vr_feedback/README.md':'';
@@ -124,6 +167,7 @@ function start(data){
       link(details,'查看 V5 计划与原生判据 ↗',vrPlan);
       details.append('　');
       link(details,'下载全部 '+audit+' 项审查表 ↓','v5-review.csv').download='v5-review.csv';
+      factoryPreview(band);
     }
   }
   let selected,task,proposal=false;
@@ -144,6 +188,7 @@ function start(data){
     if(pilot)p.set('batch',v5?'v5':'p0');
     if(proposal)p.set('view','demo');
     else p.set('task',task);
+    if(document.querySelector('.factory-preview[open]'))p.set('extra','mindustry');
     history.replaceState(null,'','?'+p);
   }
   function list(){

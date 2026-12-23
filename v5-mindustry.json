@@ -1,0 +1,77 @@
+{
+  "version": "gamebench-v5-mindustry.dev1",
+  "commit": "6509c29bdc4dca3a4ade8331fe33c0d3491c4742",
+  "jar": "6ba1e7d9464d212eba7b1aa1808a1812b9924c0be766faa4a54a2f1511fb31a1",
+  "approved": false,
+  "evidence_sha256": "6b7c6ebabb91ca1bd1fe37aca7716d9f5561455e3e4e94be6b950782bc5dbc55",
+  "tasks": [
+    {
+      "id": "mindustry-graphite-defense",
+      "game": "Mindustry",
+      "title": "石墨供弹",
+      "kind": "Mission",
+      "ability": "知识应用",
+      "family": "供弹与分流",
+      "requires": [],
+      "continuation": "same_episode",
+      "adapter": "mindustry",
+      "card": {
+        "task_id": "mindustry-graphite-defense",
+        "game_id": "mindustry",
+        "display_name": "Mindustry",
+        "goal": "用煤制石墨为 Duo 供弹，守住第一波。",
+        "controls": [
+          "plan",
+          "launch"
+        ],
+        "card_version": "gamebench.task-card/1",
+        "card_mode": "instructed",
+        "rules": {
+          "游戏介绍": "Mindustry 固定工厂。石墨压机用 2 煤制 1 石墨，Duo 每份石墨可发射 4 次。硅炉用 1 煤和 2 沙制 1 硅，已有电源和沙钻。传送带从邻接设备取货，向箭头方向送出。路由器向可接收的邻格轮流分配。",
+          "观测与图例": "原生画面加格号，右为东，上为北。煤钻左下角 (15,5)，石墨压机 (20,12)，硅炉 (10,12)，各占 2×2。Duo (24,17)，核心中心 (14,17) 占 3×3。蓝墙不可改。每次提交后查看当前地图与阶段。",
+          "操作方式": "用 {\"plan\":[[x,y,\"E\"],...]} 一次编辑 1 到 12 格。E/N/W/S 为传送方向，router 分流，erase 移除。每格只写一次，可分批修改。单独发 {\"launch\":true} 锁定线路，自动生产 30 秒后出敌，再运行 25 秒，期间不能操作。",
+          "当前任务": "用煤制石墨为 Duo 供弹，守住第一波。",
+          "胜利条件": "每波需击落当波全部敌机（首波 2 架），核心和 Duo 存活，炮塔开火。每阶段压制至少 4 份石墨，炮塔新收至少 16 发弹药，其中出敌后至少 8 发。",
+          "失败与限制": "任一波未达标即结束。只能编辑空地或自己的线路。首波 x=14…26，y=4…19。",
+          "资源预算": "首波最多 21 格线路，含路由器。规划时暂停，单局最多 160 个动作块、20 轮模型调用，每题最多 3 试。"
+        },
+        "card_sha256": "e6a93ef0b4f6a557598368bcb626fa0ef6b3a81e375f5212d09ed6fdfd9ebd1d"
+      }
+    },
+    {
+      "id": "mindustry-silicon-split",
+      "game": "Mindustry",
+      "title": "分煤炼硅",
+      "kind": "Mission",
+      "ability": "知识应用",
+      "family": "供弹与分流",
+      "requires": [
+        "mindustry-graphite-defense"
+      ],
+      "continuation": "same_episode",
+      "adapter": "mindustry",
+      "card": {
+        "task_id": "mindustry-silicon-split",
+        "game_id": "mindustry",
+        "display_name": "Mindustry",
+        "goal": "从空线开始，先通过第一波，再在同一地图分流煤。第二波守住防线，同时将硅运回核心。",
+        "controls": [
+          "plan",
+          "launch"
+        ],
+        "card_version": "gamebench.task-card/1",
+        "card_mode": "instructed",
+        "rules": {
+          "游戏介绍": "Mindustry 固定工厂。石墨压机用 2 煤制 1 石墨，Duo 每份石墨可发射 4 次。硅炉用 1 煤和 2 沙制 1 硅，已有电源和沙钻。传送带从邻接设备取货，向箭头方向送出。路由器向可接收的邻格轮流分配。",
+          "观测与图例": "原生画面加格号，右为东，上为北。煤钻左下角 (15,5)，石墨压机 (20,12)，硅炉 (10,12)，各占 2×2。Duo (24,17)，核心中心 (14,17) 占 3×3。蓝墙不可改。每次提交后查看当前地图与阶段。",
+          "操作方式": "用 {\"plan\":[[x,y,\"E\"],...]} 一次编辑 1 到 12 格。E/N/W/S 为传送方向，router 分流，erase 移除。每格只写一次，可分批修改。单独发 {\"launch\":true} 锁定线路，自动生产 30 秒后出敌，再运行 25 秒，期间不能操作。",
+          "当前任务": "从空线开始，先通过第一波，再在同一地图分流煤。第二波守住防线，同时将硅运回核心。",
+          "胜利条件": "每波需击落当波全部敌机（首波 2 架，第二波 3 架），核心和 Duo 存活，炮塔开火。每阶段压制至少 4 份石墨，炮塔新收至少 16 发弹药，其中出敌后至少 8 发。第二阶段核心净增至少 10 硅。",
+          "失败与限制": "任一波未达标即结束。只能编辑空地或自己的线路。首波 x=14…26，第二波 x=6…26，沿用之前全部线路、库存与损伤。y=4…19。",
+          "资源预算": "首波最多 21 格线路，第二波共 30 格，含路由器。规划时暂停，单局最多 160 个动作块、20 轮模型调用，每题最多 3 试。"
+        },
+        "card_sha256": "efbd0857d9e4debb6de29725023705cfe8f2748b56d6aed99ac2b9ae0045b965"
+      }
+    }
+  ]
+}

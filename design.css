@@ -87,3 +87,9 @@ footer{margin-top:16px;padding:13px 18px}footer details+details{margin-top:8px}f
   .abilities{grid-template-columns:repeat(2,1fr)}
   .task-views a{padding:5px 6px;font-size:12px}
 }
+.factory-preview summary{color:var(--mint)}
+.factory-layout{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:20px;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+.factory-layout img{display:block;width:100%;border-radius:7px;margin-bottom:5px}
+.factory-layout h3{color:#edf5fc;margin:10px 0 3px}
+.factory-layout p{margin-bottom:9px}
+@media(max-width:760px){.factory-layout{grid-template-columns:1fr;gap:12px;padding:12px}}
