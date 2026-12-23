@@ -21,15 +21,64 @@ function download(a,obj,name){
 const v5=params.get('batch')==='v5';
 const pilot=v5||params.get('batch')==='p0';
 const stageNames={local:'本地四项通过',startup:'仅启动与复位',pending:'待验收'};
+function freePreview(band){
+  const ext=add(band,'details','','free-preview');
+  add(ext,'summary','免费游戏增补 · 逐款进度与判据（独立开发版）');
+  const pane=add(ext,'div','','free-layout');
+  let loaded=false;
+  ext.ontoggle=async()=>{
+    const url=new URL(location.href);
+    if(ext.open)url.searchParams.set('extra','free');
+    else if(url.searchParams.get('extra')==='free')url.searchParams.delete('extra');
+    history.replaceState(null,'',url);
+    if(!ext.open||loaded)return;
+    loaded=true;
+    pane.textContent='正在读取验收记录…';
+    try{
+      const res=await fetch('v5-free.json');
+      if(!res.ok)throw Error();
+      const data=await res.json();
+      if(data.approved!==false||!(/^[0-9a-f]{40}$/.test(data.commit))||data.games.some(
+        g=>g.met!==(g.verified>g.quota)||g.verified>g.tasks.length))throw Error();
+      pane.replaceChildren();
+      add(pane,'h3',data.met+' / '+data.games.length+' 款超过原配额　·　'+data.verified+' 项重复通过');
+      add(pane,'p','共登记 '+data.tasks+' 项。按每款游戏的原配额加一验收，合计至少 '+data.minimum+' 项。各款缺口合计 '+data.shortfall+' 项，超额不抵扣。重复通过指在原作环境或原作判分器中至少两次达到目标。单次通过和本地模拟检查单列。');
+      add(pane,'p','开发记录独立于 166 题候选集，未计入八维分数。点开游戏查看目标与判据。');
+      for(const g of data.games){
+        const row=add(pane,'details','','free-game');
+        const heading=add(row,'summary','');
+        add(heading,'b',g.game);
+        add(heading,'span','复验 '+g.verified+' · 目标 ≥'+(g.quota+1)+(g.met?' ✓':''),g.met?'done':'pending');
+        add(heading,'small',g.tasks.length+' 项登记 · '+g.kind+' · '+g.ability);
+        add(row,'p',g.note);
+        for(const t of g.tasks){
+          const item=add(row,'div','','free-item');
+          add(item,'small',t.id+'　·　'+t.state);
+          add(item,'div',t.goal);
+          if(!t.win.startsWith(t.goal))add(item,'p','判据 · '+t.win);
+          else if(t.win!==t.goal)add(item,'p',t.win.slice(t.goal.length));
+        }
+      }
+      const refs=add(pane,'div','','links');
+      link(refs,'下载逐题清单 ↓','v5-free.json').download='v5-free.json';
+      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+data.commit+'/scripts/v5/free');
+      add(refs,'small','代码版本 '+data.commit.slice(0,8));
+    }catch{
+      loaded=false;
+      pane.textContent='暂时无法读取任务记录，请收起后重试。';
+    }
+  };
+  if(params.get('extra')==='free')ext.open=true;
+}
 async function factoryPreview(band){
   const ext=add(band,'details','','factory-preview');
-  add(ext,'summary','知识应用增补 · Mindustry 两段任务链（未计入 166 题）');
+  add(ext,'summary','知识应用增补 · Mindustry 供弹与两个分支（未计入 166 题）');
   const pane=add(ext,'div','','factory-layout');
   let loaded=false;
   ext.ontoggle=async()=>{
     const url=new URL(location.href);
     if(ext.open)url.searchParams.set('extra','mindustry');
-    else url.searchParams.delete('extra');
+    else if(url.searchParams.get('extra')==='mindustry')url.searchParams.delete('extra');
     history.replaceState(null,'',url);
     if(!ext.open||loaded)return;
     loaded=true;
@@ -38,8 +87,8 @@ async function factoryPreview(band){
       const response=await fetch('v5-mindustry.json');
       if(!response.ok)throw Error();
       const bundle=await response.json();
-      const [first,second]=bundle.tasks;
-      if(bundle.approved!==false||second.requires[0]!==first.id||!(/^[0-9a-f]{40}$/.test(bundle.commit)))throw Error();
+      const [first]=bundle.tasks;
+      if(bundle.approved!==false||bundle.tasks.length!==3||bundle.tasks.slice(1).some(t=>t.requires[0]!==first.id)||!(/^[0-9a-f]{40}$/.test(bundle.commit)))throw Error();
       pane.replaceChildren();
       const left=add(pane,'div','');
       add(left,'small','V5 增补候选 · Mission · 原版引擎 / 自定义地图');
@@ -47,9 +96,9 @@ async function factoryPreview(band){
         add(left,'h3',(i+1)+'　'+row.title);
         add(left,'p',row.card.goal);
       }
-      add(left,'p',second.card.rules['胜利条件']);
-      add(left,'p','9 局工程验收符合预期。参考程序两波累计击落 5 架，第二阶段核心收到 12 硅。尚无模型成绩。');
-      link(left,'两题任务卡 ↓','v5-mindustry.json').download='v5-mindustry.json';
+      add(left,'p','两个分支都从第一波开始，保留线路和库存。分支目标各自独立。');
+      add(left,'p','14 局工程检查符合预期。两个分支分别入库 12 硅、6 石墨。尚无模型成绩。');
+      link(left,'三题任务卡 ↓','v5-mindustry.json').download='v5-mindustry.json';
       left.append('　');
       link(left,'查看判据与验收记录 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+bundle.commit+'/scripts/v5/mindustry');
       const right=add(pane,'div','');
@@ -167,6 +216,7 @@ function start(data){
       link(details,'查看 V5 计划与原生判据 ↗',vrPlan);
       details.append('　');
       link(details,'下载全部 '+audit+' 项审查表 ↓','v5-review.csv').download='v5-review.csv';
+      freePreview(band);
       factoryPreview(band);
     }
   }
@@ -188,7 +238,8 @@ function start(data){
     if(pilot)p.set('batch',v5?'v5':'p0');
     if(proposal)p.set('view','demo');
     else p.set('task',task);
-    if(document.querySelector('.factory-preview[open]'))p.set('extra','mindustry');
+    if(document.querySelector('.free-preview[open]'))p.set('extra','free');
+    else if(document.querySelector('.factory-preview[open]'))p.set('extra','mindustry');
     history.replaceState(null,'','?'+p);
   }
   function list(){
