@@ -1,5 +1,5 @@
 {
-  "version": "gamebench-v5-rc2.engineering.3",
+  "version": "gamebench-v5-rc2.engineering.4",
   "base": "gamebench-v5-rc1.p1b",
   "eligible_for_score": false,
   "base_cards": {
@@ -1440,6 +1440,996 @@
       "goal": "跳过第一靶，从第二靶起连续单发命中 11 个随机新靶并完成原生关卡。",
       "win": "各靶须在生成后 1300 毫秒内命中，提交对应靶的画面编号，原生显示 LEVEL COMPLETE! 且有剩余时间。",
       "protocol": "rapid.md"
+    },
+    "drops-dice-2": {
+      "game": "GCompris",
+      "family": "单骰点数",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "f525140ce6b4191bd243679af72aa0805e6cf5c5b4090f3ed9030be8330e69b0",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-dice-2",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "单骰第 2 组。连续正确响应 12 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-dice-4": {
+      "game": "GCompris",
+      "family": "单骰点数",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "a26873e9559bc2b7985784a9df4a18e055af8673ffb0226ed1836304dccc7de4",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-dice-4",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "单骰第 4 组。连续正确响应 16 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-dice-6": {
+      "game": "GCompris",
+      "family": "单骰点数",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "566fbdb890a29b33640fad5c836366f7554cbbe06591ee811e6aca4f9080b77f",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-dice-6",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "单骰第 6 组。连续正确响应 20 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-dice-7": {
+      "game": "GCompris",
+      "family": "单骰点数",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "1c7d33c887927c86dcbfe4ee5b6025c4f7450c2f775f329660aeedd755928844",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-dice-7",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "单骰第 7 组。连续正确响应 22 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-dice-8": {
+      "game": "GCompris",
+      "family": "单骰点数",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "09811233453d7a2c866dcfbaa08a3ca8a9101e4083b2d1fd2453252cfa4cd5df",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-dice-8",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "单骰第 8 组。连续正确响应 24 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-domino-2": {
+      "game": "GCompris",
+      "family": "骨牌求和",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "ca301993f33417f29b63237634d261e2131034af00bea05dad36c16763f5cf8f",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-domino-2",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "双格骨牌第 2 组。连续正确响应 12 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-domino-4": {
+      "game": "GCompris",
+      "family": "骨牌求和",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "eab8f5eaf4425039715465392627f747b96a1369c829a63830d6b4d2a86078ee",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-domino-4",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "双格骨牌第 4 组。连续正确响应 16 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-domino-6": {
+      "game": "GCompris",
+      "family": "骨牌求和",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "fdfe06ccf57733d9c10826c6e425c025fc1260d9f577709c0b5f9fd71d8485cd",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-domino-6",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "双格骨牌第 6 组。连续正确响应 20 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "drops-domino-8": {
+      "game": "GCompris",
+      "family": "骨牌求和",
+      "kind": "Skill",
+      "ability": "响应速度",
+      "card_sha256": "d17cd1f8e00655534bcebde4354a516ab5efe17730843715a7e6e862287d1ae9",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "drops-domino-8",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "reset": true,
+        "near": true,
+        "wrong": true,
+        "dependency": "n/a",
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "drops-v5.jsonl",
+      "score_eligible": false,
+      "goal": "双格骨牌第 8 组。连续正确响应 24 次，单次不超过 1500 毫秒。",
+      "win": "每帧按时答对，取得原作整关 lion 奖励。",
+      "protocol": "drops.md"
+    },
+    "gcompris-instruments-3": {
+      "game": "GCompris",
+      "family": "乐器听辨",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "6792f6e91fa41eeaa1a8dba50a271f4dd43cd8d78ecfdddb77d2617dc4313a86",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-instruments-3",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "第 3 关 · 依次识别八种乐器，完成全部八轮。",
+      "win": "连续八轮均选对并触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-mazehold-3": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "064510beca7c4d862c67ac4a0410188df8eface95483642cb44c6607f505a707",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-3",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 3 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-mazehold-5": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "bfe3c3cfabc17f6fd31fc4f6c07862feafce43fa4268e51cc54338ed4667886a",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-5",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 5 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-mazehold-7": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "20cc82e82579d2fe7a316e233de3e5fc2dd21e02a839525421b044d71ae4ab71",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-7",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 7 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-mazehold-8": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "d7044889f97970eb4483029ddb7f4c5c2696fcd9cef67389ab5d8c446f13cb04",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-8",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 8 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-mazehold-9": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "acb215a5ca3e4b5483f8a409b05df61060bdec1154f640213d51ce1f9fde976a",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-9",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 9 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-mazehold-11": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "d87c2e20f224b9f9b78f87ca9ed8b1d4c9400854bff4c631b4edaeb8318b2770",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-11",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 11 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-mazehold-13": {
+      "game": "GCompris",
+      "family": "隐形迷宫",
+      "kind": "Level",
+      "ability": "学习与记忆",
+      "card_sha256": "d6f2ffa1a45e7c8f9582819204e1e7689e0feb24b2d69ad3bbca7d64851679f9",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-mazehold-13",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "mazehold-v5.jsonl",
+      "score_eligible": false,
+      "goal": "隐形迷宫第 13 关，沿简单路径从 S 到 E。",
+      "win": "在最后一步到达出口并触发原作通关奖励。整条路径不得撞墙或重复经过格子。",
+      "protocol": "mazehold.md"
+    },
+    "gcompris-melody-1": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "30dc19d880ed7daf1db63e5cd14e9336e18806c1a605bdec5d2027a755c92a6b",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-1",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 1 关 · 复奏完整 5 段，每段 3 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-2": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "37e6734586eee5f735082ec524a9461e81423baeef9e05781c26d506014a3cca",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-2",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 2 关 · 复奏完整 5 段，每段 4 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-3": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "76d3bbb174212a06eb28d59efa26f994f8807dfe6ed7c7c984dca0e2accba245",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-3",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 3 关 · 复奏完整 5 段，每段 5 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-4": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "b115a69eec4eb495da2d3173d930942eabe27558a0859ac03aeb2856ebee412f",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-4",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 4 关 · 复奏完整 5 段，每段 6 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-5": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "34b8d1882dd1d89ee13c97fffc7be7141b287646df37e9992507f0dbdc8bf08c",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-5",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 5 关 · 复奏完整 5 段，每段 7 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-6": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "ba44ac4be3aa67df01db487f4ef38d69a17c668b992a6638b7de3524ec2c1a37",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-6",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 6 关 · 复奏完整 5 段，每段 8 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-7": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "c6bf9b8684dd134576b96d162af8af53067caa757b8112ac3cc1342d66c3701b",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-7",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 7 关 · 复奏完整 5 段，每段 9 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-8": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "d61d08908ae08928a617572a8bd0e56c2a11bb2c2cd9c1b92017c005e2d86754",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-8",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 8 关 · 复奏完整 5 段，每段 10 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-9": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "ad9dc05fd4df915ad1593970195cd07f532710958473d10c8c37fe0e6c884f62",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-9",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 9 关 · 复奏完整 5 段，每段 11 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "gcompris-melody-10": {
+      "game": "GCompris",
+      "family": "旋律复奏",
+      "kind": "Skill",
+      "ability": "非视觉感知",
+      "card_sha256": "195fd52101ba571d2a3c1fa721ef40335baf0cfde83fbf5f3244dd6482497034",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "gcompris-melody-10",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "wrong": true,
+        "near": true,
+        "reset": true,
+        "dependency": true,
+        "rule_equivalence": true
+      },
+      "accepted": true,
+      "evidence": "timbre-v5.jsonl",
+      "score_eligible": false,
+      "goal": "Melody 第 10 关 · 复奏完整 5 段，每段 12 音。",
+      "win": "五段均与原作目标顺序相同且触发原作通关奖励。",
+      "protocol": "timbre.md"
+    },
+    "reactnow-fish-1": {
+      "game": "GCompris",
+      "family": "游鱼点击",
+      "kind": "Level",
+      "ability": "响应速度",
+      "card_sha256": "14c2ff408b58dd7b4c6aebd35008672cd12397e0c44e6abb5340a416c5845e6d",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reactnow-fish-1",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "reactnow-v5.jsonl",
+      "score_eligible": false,
+      "goal": "游鱼第 1 关。连续点中全部 5 条鱼。",
+      "win": "首个命中在 1500 毫秒内，所有点击都要命中，12 秒内触发原作通关奖励。",
+      "protocol": "reactnow.md"
+    },
+    "reactnow-fish-2": {
+      "game": "GCompris",
+      "family": "游鱼点击",
+      "kind": "Level",
+      "ability": "响应速度",
+      "card_sha256": "ee1a2dc88046febc1ecf4678a93221f571a927b95b71efc77c6a928d54e6bf62",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reactnow-fish-2",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "reactnow-v5.jsonl",
+      "score_eligible": false,
+      "goal": "游鱼第 2 关。连续点中全部 7 条鱼。",
+      "win": "首个命中在 1500 毫秒内，所有点击都要命中，12 秒内触发原作通关奖励。",
+      "protocol": "reactnow.md"
+    },
+    "reactnow-fish-3": {
+      "game": "GCompris",
+      "family": "游鱼点击",
+      "kind": "Level",
+      "ability": "响应速度",
+      "card_sha256": "8c6cfa451cee2daeab6197c73ca8b48ca6a6d41a08ef090ef8e50d8e5bd81f64",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reactnow-fish-3",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "reactnow-v5.jsonl",
+      "score_eligible": false,
+      "goal": "游鱼第 3 关。连续点中全部 10 条鱼。",
+      "win": "首个命中在 1500 毫秒内，所有点击都要命中，12 秒内触发原作通关奖励。",
+      "protocol": "reactnow.md"
+    },
+    "reactnow-fish-4": {
+      "game": "GCompris",
+      "family": "游鱼点击",
+      "kind": "Level",
+      "ability": "响应速度",
+      "card_sha256": "9aa6cb94b837ecdbb1d6deef17e78d7e1073da28f4ea2c5ec1f01d2d0f965287",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reactnow-fish-4",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "reactnow-v5.jsonl",
+      "score_eligible": false,
+      "goal": "游鱼第 4 关。连续点中全部 12 条鱼。",
+      "win": "首个命中在 1500 毫秒内，所有点击都要命中，12 秒内触发原作通关奖励。",
+      "protocol": "reactnow.md"
+    },
+    "reactnow-fish-5": {
+      "game": "GCompris",
+      "family": "游鱼点击",
+      "kind": "Level",
+      "ability": "响应速度",
+      "card_sha256": "3b977819f367c1687f6a43b5dbc05cbbd7feb6a2368a5769b1b7c1261f46ce92",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reactnow-fish-5",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "reactnow-v5.jsonl",
+      "score_eligible": false,
+      "goal": "游鱼第 5 关。连续点中全部 15 条鱼。",
+      "win": "首个命中在 1500 毫秒内，所有点击都要命中，12 秒内触发原作通关奖励。",
+      "protocol": "reactnow.md"
+    },
+    "reactnow-fish-6": {
+      "game": "GCompris",
+      "family": "游鱼点击",
+      "kind": "Level",
+      "ability": "响应速度",
+      "card_sha256": "b409e5e0f4b592ab86348d87a428d41a986d4402d3e1a95af369832b9aded5cc",
+      "entry": [
+        "python",
+        "-m",
+        "scripts.v5",
+        "play",
+        "reactnow-fish-6",
+        "--assets",
+        "<assets>"
+      ],
+      "checks": {
+        "positive": true,
+        "near": true,
+        "wrong": true,
+        "reset": true,
+        "rule_equivalence": true,
+        "dependency": "n/a"
+      },
+      "accepted": true,
+      "evidence": "reactnow-v5.jsonl",
+      "score_eligible": false,
+      "goal": "游鱼第 6 关。连续点中全部 18 条鱼。",
+      "win": "首个命中在 1500 毫秒内，所有点击都要命中，12 秒内触发原作通关奖励。",
+      "protocol": "reactnow.md"
     }
   },
   "counts": {
@@ -1448,28 +2438,51 @@
     "推理与规划": 30,
     "语言与情境": 20,
     "知识应用": 22,
-    "学习与记忆": 18,
-    "响应速度": 8,
-    "非视觉感知": 9
+    "学习与记忆": 25,
+    "响应速度": 23,
+    "非视觉感知": 20
   },
-  "accepted": 207,
-  "total": 212,
-  "remaining": 25,
-  "review_sha256": "caf6516b9ed1a75541fe4dcb4c1eeb9b029688a9336275253773fe537c67638e",
-  "previous": "gamebench-v5-rc2.engineering.2",
+  "accepted": 240,
+  "total": 245,
+  "remaining": 0,
+  "review_sha256": "4bda90817f67ca6126f8a3f3a81e6304411432afbd148f9377b48aee8bbdd737",
+  "previous": "gamebench-v5-rc2.engineering.3",
   "increment": [
-    "gcompris-sound-1",
-    "gcompris-sound-2",
-    "gcompris-sound-3",
-    "gcompris-sound-4",
-    "gcompris-sound-5",
-    "gcompris-sound-6",
-    "gcompris-sound-7",
-    "pysol-families",
-    "listen-line-volley",
-    "rapid-aim-switch"
+    "drops-dice-2",
+    "drops-dice-4",
+    "drops-dice-6",
+    "drops-dice-7",
+    "drops-dice-8",
+    "drops-domino-2",
+    "drops-domino-4",
+    "drops-domino-6",
+    "drops-domino-8",
+    "gcompris-instruments-3",
+    "gcompris-mazehold-3",
+    "gcompris-mazehold-5",
+    "gcompris-mazehold-7",
+    "gcompris-mazehold-8",
+    "gcompris-mazehold-9",
+    "gcompris-mazehold-11",
+    "gcompris-mazehold-13",
+    "gcompris-melody-1",
+    "gcompris-melody-2",
+    "gcompris-melody-3",
+    "gcompris-melody-4",
+    "gcompris-melody-5",
+    "gcompris-melody-6",
+    "gcompris-melody-7",
+    "gcompris-melody-8",
+    "gcompris-melody-9",
+    "gcompris-melody-10",
+    "reactnow-fish-1",
+    "reactnow-fish-2",
+    "reactnow-fish-3",
+    "reactnow-fish-4",
+    "reactnow-fish-5",
+    "reactnow-fish-6"
   ],
-  "previous_review_sha256": "acf7719f371b9e8fa19b1989c6892482e17d1a2a616b7fbd1fd2b16c34e3d221",
+  "previous_review_sha256": "05d31f5c5d7acac05e69e14ca62283e9c4d2b4a18b6033570b9d95de7f935b3a",
   "simulations": [
     "chc-gwm",
     "chc-gs",
@@ -1484,11 +2497,11 @@
     "推理与规划": 30,
     "语言与情境": 20,
     "知识应用": 22,
-    "学习与记忆": 15,
-    "响应速度": 5,
-    "非视觉感知": 9
+    "学习与记忆": 22,
+    "响应速度": 20,
+    "非视觉感知": 20
   },
-  "game_remaining": 31,
+  "game_remaining": 0,
   "previous_increment": [
     "pysol-memory16",
     "pysol-memory24",
@@ -1499,7 +2512,17 @@
     "pysol-sequence",
     "retention-home",
     "echo-take-cover",
-    "reflex-intercept"
+    "reflex-intercept",
+    "gcompris-sound-1",
+    "gcompris-sound-2",
+    "gcompris-sound-3",
+    "gcompris-sound-4",
+    "gcompris-sound-5",
+    "gcompris-sound-6",
+    "gcompris-sound-7",
+    "pysol-families",
+    "listen-line-volley",
+    "rapid-aim-switch"
   ],
-  "commit": "966143931e9d1b74e61b92362350887d09a8a23e"
+  "commit": "e7bf388ae5aa5207e797da13cb8750c668364d6e"
 }

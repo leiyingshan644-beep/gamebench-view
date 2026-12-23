@@ -33,7 +33,7 @@ function coverageTable(pane,review,data,eng){
   const latest=eng.increment.map(id=>({id,...eng.tasks[id]}));
   const earlier=eng.previous_increment.map(id=>({id,...eng.tasks[id]}));
   const batches=new Set([...eng.previous_increment,...eng.increment]);
-  const practice=new Set(latest.filter(t=>!t.accepted&&t.checks.dependency===false).map(t=>t.id));
+  const practice=new Set([...earlier,...latest].filter(t=>!t.accepted&&t.checks.dependency===false).map(t=>t.id));
   const sims=Object.entries(review.tasks).filter(([,r])=>r.accepted&&r.adapter==='q99-simulation').map(([id])=>id);
   if([...sims].sort().join()!==[...eng.simulations].sort().join())throw Error('仿真记录不匹配');
   for(const t of [...tasks,...data.pilots,...earlier,...latest]){
@@ -96,13 +96,13 @@ function coverageTable(pane,review,data,eng){
   function draw(mode){
     const {rows,left,ready,count,base}=modes[mode];
     buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(mode===i)));
-    score.textContent=count+' 题通过 · '+ready+'/8 维达标 · 还缺 '+left+' 题';
+    score.textContent=count+' 题通过 · '+ready+'/8 维达到数量门槛'+(left?' · 还缺 '+left+' 题':'');
     context.textContent='候选 '+(eng.total-(mode?sims.length:0))+' 题，参考程序验收，暂无模型分数。';
     body.replaceChildren();
     foot.replaceChildren();
     for(const fields of rows)line(body,fields);
     line(foot,['合计',base,passed.length,count,left,dev.length,pending.length]);
-    caption.textContent=(mode?'已排除':'含')+'响应速度和学习记忆各 3 道独立仿真。候选中有 4 题待复验、1 题仅练习。仅通过项抵扣缺口。';
+    caption.textContent=(mode?'已排除':'含')+'响应速度和学习记忆各 3 道独立仿真。候选中有 4 题待复验、1 题仅练习。开发中和待验收两列还包括候选外的储备题。';
   }
   draw(0);
   const docs='https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+eng.commit+'/scripts/v5/free/';
@@ -118,19 +118,29 @@ function coverageTable(pane,review,data,eng){
       add(item,'small',t.id);
     }
   }
+  add(pane,'p','本轮均来自 GCompris。同一任务族的不同关卡分别计数。非视觉感知目前只测听觉，尚无触觉、动觉或嗅觉成绩。');
   const news=add(pane,'details','','pilot-list latest-tasks');
-  add(news,'summary','本轮通过 '+passed.length+' 题 · 另有 '+practice.size+' 题仅练习');
-  add(news,'p','听觉新增 GCompris 声音配对第 2～7 关和 ViZDoom 双耳火力统计。六个配对关卡属于同一任务族。');
-  add(news,'p','响应速度新增 Aim Trainer 3D 实时换靶。学习与记忆新增 PySolFC 三张组牌，含重洗和双黑判负。');
-  showItems(news,latest);
+  const families=new Map();
+  for(const item of latest){
+    if(!item.family)throw Error('任务缺少所属任务族');
+    if(!families.has(item.family))families.set(item.family,[]);
+    families.get(item.family).push(item);
+  }
+  add(news,'summary','本轮通过 '+passed.length+' 题 · '+families.size+' 个任务族');
+  add(news,'p','听觉题遮去琴键动画或点名提示。迷宫只展示一次地图。游鱼和点数题使用评测附加时限，尚未用模型标定。');
+  for(const [name,items] of families){
+    const group=add(news,'details','','native-family');
+    add(group,'summary',items[0].ability+' · '+name+' · '+items.length+' 题');
+    showItems(group,items);
+  }
   const notes=add(pane,'details','','coverage-notes');
   add(notes,'summary','哪些任务暂时没算进去？');
-  add(notes,'p','非视觉感知当前只覆盖听觉。GCompris 第 1 关仅供练习。Impulse Response 的 6 项还没证明依赖声音。触觉、动觉和嗅觉仍无通过项。');
+  add(notes,'p','GCompris 声音配对第 1 关仅供练习。Impulse Response 的 6 项还没证明依赖声音。');
   add(notes,'p','RFLEX 的 5 关还缺有效游戏帧，Lift/Shift 的 5 题只做了本地单测。Memory Land Extreme 尚未确认原生通关记录，未登记题目。');
   add(notes,'p','动作控制待验收包含 RC1 的 4 道 Neverball 和 10 张 Quaver 谱面。谱面按暂停窗口编排，不能计入实时响应。');
   link(notes,'查看 VR 手柄反馈对照 ↗',docs+'touch.md');
   const prior=add(pane,'details','','pilot-list earlier-tasks');
-  add(prior,'summary','上轮增补 · '+earlier.length+' 题 · PySolFC 与 ViZDoom');
+  add(prior,'summary','往期增补 · '+earlier.length+' 题 · 含 '+practice.size+' 题仅练习');
   showItems(prior,earlier);
   const study=add(pane,'details','','pilot-list prior-tasks');
   add(study,'summary','首轮 ViZDoom 专项 · '+data.pilots.length+' 题 · 逐题查看判据');
@@ -158,7 +168,7 @@ function freePreview(band,review){
     pane.textContent='正在读取验收记录…';
     try{
       const [data,eng]=await Promise.all(['v5-free','v5-engineering'].map(async key=>{
-        const res=await fetch(key+'.json?v=9661439');
+        const res=await fetch(key+'.json?v=e7bf388');
         if(!res.ok)throw Error();
         return res.json();
       }));
@@ -188,7 +198,7 @@ function freePreview(band,review){
       const refs=add(pane,'div','','links');
       link(refs,'下载 RC2 验收记录 ↓','v5-engineering.json').download='v5-engineering.json';
       link(refs,'下载免费游戏清单 ↓','v5-free.json').download='v5-free.json';
-      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+data.commit+'/scripts/v5/free/sensory.md');
+      link(refs,'复核方法与证据 ↗','https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+data.commit+'/scripts/v5/free/native_review.md');
       add(refs,'small','代码版本 '+data.commit.slice(0,8));
       if(location.hash==='#coverage'&&ext.open)pane.scrollIntoView({block:'start'});
     }catch{

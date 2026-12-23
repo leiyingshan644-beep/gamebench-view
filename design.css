@@ -144,3 +144,4 @@ footer{margin-top:16px;padding:13px 18px}footer details+details{margin-top:8px}f
 
 .free-layout .pilot-list .free-item a,.coverage-notes a{display:inline-block;margin-right:12px;font-size:13px}
 .free-layout .free-item .why-held{color:#ffcb8d}
+.free-layout .native-family{padding:7px 0 7px 12px;border-left:2px solid var(--line);margin:6px 0}
