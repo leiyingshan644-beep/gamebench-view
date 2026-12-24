@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500" width="800" height="500" role="img">
+<title>文字情境示意 · 储物间的出口有破坏痕迹</title>
+<defs>
+ <radialGradient id="light" cx=".55" cy=".4" r=".68"><stop stop-color="#aa6871"/><stop offset=".67" stop-color="#4d394f"/><stop offset="1" stop-color="#1c1e37"/></radialGradient>
+ <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ffce76" stop-opacity=".86"/><stop offset="1" stop-color="#f29448" stop-opacity=".06"/></linearGradient>
+ <g id="crate" stroke="#352535" stroke-width="6" stroke-linejoin="round"><rect width="180" height="130" fill="#754042"/><path d="M0 0h180v130H0ZM15 16v98h150V16Z" fill="#b46b50" fill-rule="evenodd"/><path d="M15 16l150 98M15 114L165 16" stroke="#b46b50" stroke-width="16"/><path d="M1 0h175" stroke="#f5af69"/></g>
+ <g id="crack" stroke-linejoin="round"><path d="M-48-52L-15-9 -6-35 5-15 39-46 21-10 60 6 21 8 39 45 0 19 -33 57 -19 16 -56 23 -28-1Z" fill="#ffc26c"/><path d="M-38-36L-8-1 -5-25 5-6 24-26 15-4 45 4 12 7 27 29 -2 13 -24 40 -13 11 -42 18 -22 2Z" fill="#241d31"/></g>
+</defs>
+<rect width="800" height="500" fill="url(#light)"/>
+<path d="M0 396H800V500H0Z" fill="#262038"/><path d="M0 396H800M0 440H800M80 500l160-104M720 500L560 396M400 396v104" stroke="#54364a" fill="none" stroke-width="5"/>
+<rect x="266" y="38" width="268" height="360" rx="23" fill="#ffcc72" stroke="#251c30" stroke-width="16"/>
+<rect x="277" y="49" width="244" height="340" rx="16" fill="#874652" stroke="#4a2b41" stroke-width="7"/>
+<path d="M277 391h244l118 109H162Z" fill="url(#beam)"/>
+<rect x="313" y="78" width="174" height="106" rx="14" fill="#342339" stroke="#df8564" stroke-width="6"/>
+<rect x="322" y="87" width="156" height="88" rx="9" fill="url(#beam)"/>
+<path d="M337 161l74-74m-40 80l77-77" stroke="#ffe0a0" opacity=".48" stroke-width="10"/>
+<g fill="#ffc679" font-family="sans-serif" text-anchor="middle" font-weight="bold"><text x="400" y="235" font-size="29" letter-spacing="4">储物间</text></g>
+<circle cx="320" cy="280" r="15" fill="#f4a85e" stroke="#432037" stroke-width="6"/><use xlink:href="#crack" transform="translate(449 304) scale(.63)"/>
+<use xlink:href="#crate" x="-40" y="301"/><use xlink:href="#crate" transform="translate(74 222) scale(.78)"/><use xlink:href="#crate" x="97" y="326"/><use xlink:href="#crate" x="666" y="329"/>
+<path d="M471 302L596 204" stroke="#ffcf79" stroke-dasharray="9 6" stroke-width="4"/>
+<path d="M668 231l79 89" stroke="#20172a" stroke-width="40" stroke-linecap="round"/><path d="M668 231l79 89" stroke="#d17745" stroke-width="23" stroke-linecap="round"/>
+<circle cx="623" cy="168" r="92" fill="#9a5550" stroke="#281c2d" stroke-width="22"/><circle cx="623" cy="168" r="92" stroke="#ffd583" stroke-width="10" fill="none"/><use xlink:href="#crack" transform="translate(623 168) scale(1.26)"/>
+<g font-family="sans-serif"><text x="37" y="64" font-size="27" font-weight="bold" fill="#fff7ec">情境示意</text><text x="37" y="105" font-size="24" fill="#ffca92">出口受损</text></g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500" width="800" height="500" role="img">
+<title>牌面示意 · PySolFC 记忆翻牌，16 张牌中还有 8 张未配对</title>
+<defs>
+ <radialGradient id="felt"><stop stop-color="#237263"/><stop offset="1" stop-color="#0b3536"/></radialGradient>
+ <pattern id="weave" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 0l15 15M15 0L0 15" stroke="#3983a7" fill="none" stroke-width="1.8"/></pattern>
+ <g id="blank"><rect y="5" width="80" height="99" rx="8" fill="#09252d"/><rect width="80" height="99" rx="8" fill="#fff6da"/></g>
+ <g id="back"><use xlink:href="#blank"/><rect x="4" y="4" width="72" height="91" rx="6" fill="#174268"/><rect x="8" y="8" width="64" height="83" rx="4" fill="url(#weave)" stroke="#8abfce"/><path d="M40 24l20 26-20 26-20-26Z" fill="#153355" stroke="#aacdd8" stroke-width="2"/><path d="M40 36l10 14-10 14-10-14Z" fill="#86d6db"/></g>
+ <g id="six"><use xlink:href="#blank"/><text x="40" y="69" fill="#244366">6</text></g>
+ <g id="four"><use xlink:href="#blank"/><text x="40" y="69" fill="#ae3936">4</text></g>
+ <g id="seven"><use xlink:href="#blank"/><text x="40" y="69" fill="#ae3936">7</text></g>
+ <g id="one"><use xlink:href="#blank"/><text x="40" y="69" fill="#244366">1</text></g>
+</defs>
+<rect width="800" height="500" fill="url(#felt)"/>
+<g font-family="sans-serif" font-size="56" font-weight="bold" text-anchor="middle" transform="translate(215 31)">
+ <use xlink:href="#back"/><use xlink:href="#back" x="96"/><use xlink:href="#six" x="192"/><use xlink:href="#four" x="288"/>
+ <use xlink:href="#seven" y="112"/><use xlink:href="#seven" x="96" y="112"/><use xlink:href="#one" x="192" y="112"/><use xlink:href="#back" x="288" y="112"/>
+ <use xlink:href="#six" y="224"/><use xlink:href="#four" x="96" y="224"/><use xlink:href="#one" x="192" y="224"/>
+ <use xlink:href="#blank" x="288" y="224"/><rect x="288" y="224" width="80" height="99" rx="8" fill="#ffd78a"/><text x="328" y="293" fill="#602d24">5</text>
+ <use xlink:href="#back" y="336"/><use xlink:href="#back" x="96" y="336"/><use xlink:href="#back" x="192" y="336"/><use xlink:href="#back" x="288" y="336"/>
+</g>
+<g font-family="sans-serif" fill="#f3fff7" font-size="26"><text x="40" y="65" font-weight="bold">牌面示意</text><text x="40" y="104" fill="#a4dccc">记忆翻牌</text><text x="635" y="388" fill="#a4dccc">剩余</text><text x="635" y="445" font-size="46">8 张</text></g>
+</svg>

@@ -30,3 +30,22 @@ class Catalog(TestCase):
         for name in ('games.html','design.html','evaluation.html'):
             self.assertIn('src="rc2.js?',(ROOT/name).read_text())
         self.assertIn(build()['commit'][:7],(ROOT/'rc2.js').read_text())
+
+    def test_gallery_observations_and_example(self):
+        from tools.build_library import embedded
+        page = (ROOT / 'games.html').read_text()
+        data = json.loads((ROOT / 'rc2-catalog.json').read_text())
+        example = json.loads(embedded(page, 'taskExample'))
+        task = next(g['nodes'][example['task_id']] for c in data['classes'].values()
+                    for g in c['games'] if example['task_id'] in g['nodes'])
+        self.assertEqual(task['card_sha256'], example['card_sha256'])
+        self.assertEqual(task['evidence'], example['rules']['胜利条件'])
+        self.assertEqual(len(example['rules']), 7)
+        for game in ['clickerheroes', 'mindustry', 'aim-trainer', 'gw-tetris',
+                     'shapez', 'gcompris', 'emoji-match', 'vizdoom', 'sonic', 'pysolfc']:
+            ext = 'svg' if game in ('sonic', 'pysolfc') else 'png'
+            cover = ROOT / 'game-library' / f'rc2-{game}.{ext}'
+            if ext == 'svg':
+                self.assertIn('示意', cover.read_text())
+            else:
+                self.assertTrue(cover.read_bytes().startswith(b'\x89PNG\r\n\x1a\n'))
