@@ -9,7 +9,7 @@ const taskReview=(()=>{
   return n;
  };
  async function attach(d){
-  const response=await fetch('review-cases.json?v=b970e68');
+  const response=await fetch('review-cases.json?v=review0160');
   if(!response.ok)throw Error('Missing task reviews');
   const {items,code}=await response.json();
   const ball=d.classes.Level.games.find(g=>g.game==='Neverball');
@@ -91,11 +91,14 @@ const taskReview=(()=>{
   add(box,'summary',r.reference?'任务示例 · 未解锁 · 查看参考程序验收':'任务示例 · 目标与实际结果 · 历史'+r.status);
   const host=add(box,'div',undefined,'review-body');
   add(host,'div',r.place+' · '+(r.reference?'无模型验收':'AMP1 v4 × Qwen3.8 Flash · '+r.batch+' · 单次诊断'),'review-meta');
+  if(!r.reference)add(host,'p','历史单局上限为 20 轮、160 个动作块。下方当前任务卡的预算仅用于新实验。','review-meta');
+  if(r.measures.some(row=>row[0]==='拼图归位'))
+   add(host,'p','归位比例表示完成进度。原生通关要求全部拼好，进度未计入历史分数。','review-meta');
   if(r.speed){
    speedPanel(host,r.speed);
    add(host,'h4','旧版 Qwen 记录 · 仅供诊断，须按 RC3 重跑');
   }else if(r.changed)add(host,'div','判据已更新。下表按 RC2.2 对照旧记录，原判保留。','review-alert');
-  if(r.missing)add(host,'div','证据不全 · 不能从历史记录逐项复算','review-alert');
+  if(r.missing)add(host,'div','缺证表示该项无法复算，不等同于未达标。','review-alert');
   const table=add(host,'div',undefined,'check-grid');
   table.setAttribute('role','table');table.setAttribute('aria-label','逐项核对目标与结果');
   function row(a,b,c,z,head=false){
