@@ -18,7 +18,7 @@ const rc2 = (() => {
     el.hidden=false;
     el.classList.add('version-note');
     const line=document.createElement('b');
-    line.textContent=d?'V5.1 RC1 · '+d.total+' 项审查':'V4 · 历史目录';
+    line.textContent=d?'V5.1 RC2 · '+d.total+' 项审查':'V4 · 历史目录';
     el.append(line);
     function link(title,href){
       const a=document.createElement('a');
@@ -55,7 +55,7 @@ const rc2 = (() => {
   }
   function evidence(d,t){
     if(t.id.startsWith('neverball_v4_'))return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/scripts/v5/evidence/p3_ball.jsonl';
-    if(d.reviews[t.id]?.speed)return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/docs/evaluations/v5-1-response-execution/README.md';
+    if(d.reviews[t.id]?.speed)return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/docs/evaluations/v5-1-live-execution/README.md';
     if(d.reviews[t.id]?.changed)return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/docs/development-log/2026-12-24-mission-review.md';
     return t.record?'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.commit+'/scripts/v5/evidence/'+t.record:
       'design.html?batch=v5&task='+encodeURIComponent(t.id);

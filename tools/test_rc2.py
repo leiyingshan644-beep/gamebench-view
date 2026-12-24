@@ -38,13 +38,13 @@ class Catalog(TestCase):
         self.assertEqual(Counter(c['place'] for c in cases.values()),{'主表候选':235,'补充仿真':6,'任务链':2})
         self.assertEqual(sum(c['changed'] for c in cases.values()),26)
         speed=[r['speed'] for r in cases.values() if 'speed' in r]
-        self.assertEqual(Counter(r['family'] for r in speed),{'gcompris':15,'aim':1,'doom':3,'virtual':1})
+        self.assertEqual(Counter(r['family'] for r in speed),{'gcompris':15,'aim':1,'doom':3,'xr':1})
         self.assertEqual(cases['reactnow-fish-1']['speed']['example']['score'],80.8333)
         self.assertEqual(cases['reactnow-fish-1']['status'],'未通过')
         for r in speed:
-            if r['family']!='virtual':
-                self.assertEqual(r['points'],[100,85,70,50,30,15,5])
-                self.assertEqual(len(set(r['edges'])),7)
+            self.assertEqual(r['example']['clock'],'real')
+            self.assertEqual(r['points'],[100,85,70,50,30,15,5])
+            self.assertEqual(len(set(r['edges'])),7)
         for t,c in cases.items():
             self.assertEqual(len(c['rules']),7)
             self.assertEqual(c['status']=='未解锁','reference' in c)
