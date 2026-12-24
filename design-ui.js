@@ -284,7 +284,7 @@ function start(data){
   if(!pilot){
     rc2.banner($('batch'),latest?data:null,'design.html');
     if(!latest)document.querySelector('.task-views a:nth-child(2)').href='evaluation.html?batch=v4';
-    if(latest)document.title='V5 RC2 · 任务与判分 · GameBench';
+    if(latest)document.title='V5 RC2.2 · 任务与判分 · GameBench';
   }
   if(pilot){
     document.body.classList.add(v5?'review':'pilot');
@@ -462,6 +462,7 @@ function start(data){
     if(n.note&&!(v5&&describeProof(id)))add(inspect,'p',n.note,'warn');
     const links=add(inspect,'div','','links');
     if(latest){
+      inspect.insertBefore(taskReview.example(data.reviews[id]),links);
       link(links,'逐题判据 ↗','evaluation.html?task='+encodeURIComponent(id));
       link(links,'验收记录 ↗',rc2.evidence(data,{...n,id}));
       for(const parent of n.requires){
@@ -587,7 +588,7 @@ function start(data){
     const more=games.filter(o=>o.game===g.game&&o!==g);
     if(latest){
       link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
-      link(other,'下载 RC2 目录 ↓','rc2-catalog.json').download='rc2-catalog.json';
+      link(other,'下载审查表 ↓','review-tasks.csv').download='review-tasks.csv';
     }else if(v5){
       link(other,'下载候选目录 ↓','v5-structures.json').download='v5-structures.json';
       link(other,'下载逐项审查表 ↓','v5-review.csv').download='v5-review.csv';

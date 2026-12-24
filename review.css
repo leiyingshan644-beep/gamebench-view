@@ -1,0 +1,28 @@
+.task-review{margin:12px 0 5px;border:1px solid #365361;border-radius:10px;background:#0e1922;color:#e0edf6;font:14px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+.task-review>summary{color:#86e4c1;cursor:pointer;font-weight:650;padding:11px 14px}
+.task-review>summary:hover{color:#c6f9e8}
+.task-review .review-body{padding:0 14px 12px}
+.task-review .review-body h4{color:#8ee7c8;border-top:1px solid #2d414e;font-size:15px;margin:14px 0 9px;padding-top:12px}
+.task-review .review-body p{margin:8px 0;line-height:1.65;font-size:14px}
+.task-review .review-body .review-meta{color:#a6bdcb;font-size:13px}
+.task-review .review-alert,.check-row .unknown{color:#ffd08c}
+.task-review .review-alert{margin-top:6px}
+.check-grid{border:1px solid #2c4350;border-radius:8px;overflow:hidden;margin:10px 0;background:#13212c}
+.check-row,.check-head{display:grid;grid-template-columns:18% 32% 33% 17%;font-variant-numeric:tabular-nums}
+.check-head{font-weight:600;color:#b3c9d6;background:#192e3a}
+.check-grid span{padding:8px 9px;color:inherit;line-height:1.55}
+.check-row{border-top:1px solid #293e4a}
+.check-row .yes{color:#87e5bf}.check-row .no{color:#ffa695}
+.review-body dl{display:grid;grid-template-columns:max-content 1fr;gap:9px 14px;margin:9px 0}
+.review-body dt{color:#90c4f3;font-weight:600}.review-body dd{margin:0;white-space:pre-line}
+@media(max-width:580px){
+ .task-review .review-body{padding:0 8px 10px}.task-review>summary{padding:10px 8px}
+ .check-row,.check-head{font-size:13px;grid-template-columns:19% 30% 32% 19%}
+ .check-grid span{padding:6px 4px}
+ .review-body dl{display:block}.review-body dt{margin-top:10px}
+ .more>td:has(.task-review){padding:7px}
+}
+@media(max-width:760px){.review-index td:nth-child(3):before{content:"收录与复核 · "}}
+.case-nav{display:flex;align-items:center;gap:14px;color:#abc3d1;font-variant-numeric:tabular-nums}
+.case-nav button{margin:0}.case-nav button:disabled{opacity:.4;cursor:default}
+.review-index tr{scroll-margin-top:14px}

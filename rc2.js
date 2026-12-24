@@ -5,6 +5,8 @@ const rc2 = (() => {
   const catalog=latest ? fetch('rc2-catalog.json?v=e7bf388').then(async response=>{
     if(!response.ok)throw Error('Missing RC2 catalog');
     const d=await response.json();
+    if(!d.commit.startsWith('e7bf388')||d.total!==240)throw Error('Unknown historical cohort');
+    await taskReview.attach(d);
     const rows=Object.values(d.classes).flatMap(c=>c.games.flatMap(g=>
       Object.entries(g.nodes).map(([id,n])=>({...n,id,game:g.game,source:g.source,kind:g.kind}))));
     if(!d.commit.startsWith('e7bf388')||d.eligible_for_score!==false||new Set(rows.map(t=>t.id)).size!==d.total||
@@ -16,7 +18,7 @@ const rc2 = (() => {
     el.hidden=false;
     el.classList.add('version-note');
     const line=document.createElement('b');
-    line.textContent=d?'V5 RC2 · '+d.total+' 题工程通过':'V4 · 历史目录';
+    line.textContent=d?'V5 RC2.2 · '+d.total+' 项审查':'V4 · 历史目录';
     el.append(line);
     function link(title,href){
       const a=document.createElement('a');
@@ -24,9 +26,9 @@ const rc2 = (() => {
     }
     if(d){
       const caption=document.createElement('span');
-      caption.textContent=d.games+' 款游戏 · '+d.candidates+' 题候选 · 尚无本版模型成绩';
+      caption.textContent=d.games+' 款游戏 · 235 主表候选 · 6 补充仿真 · 2 依赖分支';
       el.append(caption);
-      link('验收进度 ↗','design.html?batch=v5&extra=free#coverage');
+      link('逐题对照 ↗','evaluation.html');
       link('查看 V4',legacy+'?batch=v4');
     }else link('返回 V5 RC2 →',legacy);
   }
@@ -52,6 +54,8 @@ const rc2 = (() => {
     return Object.entries(names).map(([key,label])=>label+(t.checks[key]===true?' ✓':' 不适用')).join('　');
   }
   function evidence(d,t){
+    if(t.id.startsWith('neverball_v4_'))return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/scripts/v5/evidence/p3_ball.jsonl';
+    if(d.reviews[t.id]?.changed)return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/docs/development-log/2026-12-24-mission-review.md';
     return t.record?'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.commit+'/scripts/v5/evidence/'+t.record:
       'design.html?batch=v5&task='+encodeURIComponent(t.id);
   }

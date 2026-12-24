@@ -32,15 +32,27 @@ class Catalog(TestCase):
         self.assertIn(build()['commit'][:7],(ROOT/'rc2.js').read_text())
 
     def test_gallery_observations_and_example(self):
-        from tools.build_library import embedded
-        page = (ROOT / 'games.html').read_text()
-        data = json.loads((ROOT / 'rc2-catalog.json').read_text())
-        example = json.loads(embedded(page, 'taskExample'))
-        task = next(g['nodes'][example['task_id']] for c in data['classes'].values()
-                    for g in c['games'] if example['task_id'] in g['nodes'])
-        self.assertEqual(task['card_sha256'], example['card_sha256'])
-        self.assertEqual(task['evidence'], example['rules']['胜利条件'])
-        self.assertEqual(len(example['rules']), 7)
+        cases = json.loads((ROOT/'review-cases.json').read_text())['items']
+        nodes = {k:n for c in build()['classes'].values() for g in c['games'] for k,n in g['nodes'].items()}
+        self.assertEqual(set(cases),set(nodes)|{'neverball_v4_easyhalfpipe','neverball_v4_roundlaby','neverball_v4_slalom'})
+        self.assertEqual(Counter(c['place'] for c in cases.values()),{'主表候选':235,'补充仿真':6,'任务链':2})
+        self.assertEqual(sum(c['changed'] for c in cases.values()),6)
+        for t,c in cases.items():
+            self.assertEqual(len(c['rules']),7)
+            self.assertEqual(c['status']=='未解锁','reference' in c)
+            if 'reference' in c:
+                self.assertFalse(c['measures'])
+            else:
+                self.assertTrue(c['measures'])
+                self.assertTrue(all(len(m)==4 for m in c['measures']))
+                self.assertLessEqual(c['actions'],160)
+                self.assertLessEqual(c['turns'],20)
+            if c['changed']:
+                self.assertNotEqual(nodes[t]['card_sha256'],c['card'])
+                self.assertNotEqual(c['old'],c['rules']['胜利条件'])
+        self.assertEqual(cases['clickerheroes_early_investment']['status'],'未通过')
+        from tools.review_csv import render
+        self.assertEqual((ROOT/'review-tasks.csv').read_text(encoding='utf-8-sig'),render())
         for game in ['clickerheroes', 'mindustry', 'aim-trainer', 'gw-tetris',
                      'shapez', 'gcompris', 'emoji-match', 'vizdoom', 'sonic', 'pysolfc']:
             ext = 'svg' if game in ('sonic', 'pysolfc') else 'png'
