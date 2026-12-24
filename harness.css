@@ -74,3 +74,8 @@ dialog::backdrop{background:#000b}
  #guide h2,#guide>p{margin-top:6px}
  .compare{padding:14px}
 }
+#guide small a{text-decoration:underline;text-underline-offset:4px}
+#guide small a:hover{color:white}
+#legend .delta{margin-left:auto;color:#ddcbff}
+#legend .delta i{background:#c8a7ff;width:9px;height:9px;transform:rotate(45deg);border-radius:1px}
+@media(max-width:680px){#legend .delta{margin-left:0}}

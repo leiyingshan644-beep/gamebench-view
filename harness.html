@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Harness 版本 · GameBench</title>
 <link rel="stylesheet" href="site-nav.css">
-<link rel="stylesheet" href="harness.css">
-<script defer src="harness.js"></script>
+<link rel="stylesheet" href="harness.css?v=2">
+<script defer src="harness.js?v=2"></script>
 </head>
 <body>
 <header><nav class="site-nav" aria-label="主导航">
@@ -24,7 +24,7 @@
       <a href="#hybrid">自研版本</a><a href="#freefall">移植对照</a>
     </nav>
   </div>
-  <p class="intro">Harness 负责把游戏画面交给模型，将决策转成操作，再把执行结果送回模型。</p>
+  <p class="intro">Harness 把游戏画面交给模型，将模型决策转成动作，再把执行反馈送回模型。</p>
   <nav id="versions" aria-label="选择架构"></nav>
   <noscript>请启用 JavaScript 查看版本图。</noscript>
   <article>
@@ -40,8 +40,8 @@
     <section aria-live="polite" id="guide"></section>
   </article>
   <section class="compare">
-    <h2>版本对照</h2>
-    <div class="table-scroll" tabindex="0"><table><thead><tr><th>版本</th><th>模型如何决策</th><th>谁能提交操作</th><th>关键变化</th></tr></thead>
+    <h2 id="compare-title">版本演进</h2>
+    <div class="table-scroll" tabindex="0"><table><thead><tr id="columns"></tr></thead>
     <tbody id="matrix"></tbody></table></div>
     <p id="scope"></p>
   </section>
