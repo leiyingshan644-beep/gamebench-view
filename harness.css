@@ -1,0 +1,76 @@
+:root{color-scheme:dark;--mint:#86e4c1;--edge:#2b3b49;--card:#151f29;--muted:#afc2d1;color:#f3f7fb;background:#0d141b;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p{margin:0}
+header{background:#101922;border-bottom:1px solid var(--edge)}
+a{color:var(--mint);text-decoration:none}
+button{border:0;background:transparent;color:inherit;cursor:pointer;font:inherit}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid #76dcd7;outline-offset:2px}
+main{max-width:1256px;margin:auto;padding:30px clamp(15px,3.3vw,42px) 60px}
+.heading,.toolbar,.switch,#versions,.toolbar button,figcaption{display:flex;align-items:center}
+.heading{justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(27px,3.2vw,36px);line-height:1.3;letter-spacing:-.8px}
+h2{font-size:20px}
+.intro,#scope{color:var(--muted);margin-top:8px}
+.switch{border:1px solid #344756;background:#111c26;padding:4px;border-radius:10px;gap:4px}
+.switch a{font-size:14px;padding:5px 15px;color:var(--muted);border-radius:7px}
+.switch a[aria-current]{background:#214239;color:var(--mint);font-weight:650}
+#versions{margin:20px 0 22px;border-bottom:1px solid var(--edge);gap:clamp(10px,2.2vw,36px);flex-wrap:wrap}
+#versions a{color:var(--muted);font-size:15px;font-weight:600;white-space:nowrap;padding:9px 3px 12px;border-bottom:3px solid transparent;margin-bottom:-1px}
+#versions a[aria-current]{border-color:var(--mint);color:var(--mint)}
+#versions a:hover,.switch a:hover,td a:hover{color:white}
+article{display:grid;grid-template-columns:minmax(0,2.32fr) minmax(295px,1fr);align-items:start;gap:clamp(20px,2.6vw,38px)}
+figure,.compare,dialog{border-radius:15px;border:1px solid var(--edge);background:var(--card);overflow:hidden}
+.toolbar{padding:11px 16px 11px 20px;gap:4px}
+.toolbar h2{font-size:16px;margin-right:auto}
+.toolbar button{color:#bdd1e0;font-size:13px;font-weight:500;gap:6px;border-radius:6px;padding:5px 8px;white-space:nowrap}
+.toolbar button:hover{background:#293947;color:white}
+.toolbar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+#diagram,#large{background:#f7fafc}
+#diagram{cursor:zoom-in}
+#diagram svg,#large svg{display:block;width:100%;height:auto}
+figcaption{gap:8px 20px;padding:12px 20px;color:#c6d6e2;font-size:13px;flex-wrap:wrap}
+figcaption span{display:flex;gap:7px;align-items:center}
+figcaption i{display:inline-block;width:10px;height:10px;border-radius:3px}
+#guide{padding:4px 0}
+#guide small{color:var(--mint);font-size:13px;font-weight:650;letter-spacing:.5px}
+#guide h2{margin-top:8px;font-size:clamp(21px,2vw,25px);line-height:1.4}
+#guide p{color:#c4d3df;line-height:1.75;margin-top:7px}
+#guide h3{font-size:15px;color:#edf4fa;display:flex;align-items:center;gap:9px}
+#guide h3:before{content:"";width:4px;height:16px;border-radius:3px;background:var(--accent)}
+#guide div{border-top:1px solid var(--edge);padding-top:16px;margin-top:16px}
+.compare{margin-top:30px;padding:20px}
+.table-scroll{overflow:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px}
+td,th{padding:12px 14px;border-bottom:1px solid var(--edge)}
+th{font-size:13px;color:#abc2d4;background:#1b2936}
+td{color:#d3dfe9}
+td a{font-weight:600}
+tr.current{background:#193338}
+#scope{font-size:13px;margin-top:14px}
+dialog{width:min(1220px,96vw);max-width:96vw;max-height:95dvh;padding:0}
+dialog::backdrop{background:#000b}
+#large{overflow:auto;max-height:calc(95dvh - 62px)}
+#large svg{min-width:800px;max-width:max(800px,calc(140dvh - 90px));margin:auto}
+@media(max-width:960px){
+ article{grid-template-columns:1fr}
+ #versions{gap:5px 19px}
+ #guide{display:grid;grid-template-columns:1fr 1fr;gap:15px 25px}
+ #guide small,#guide h2,#guide>p{grid-column:1/-1;margin:0}
+ #guide div{margin:0}
+}
+@media(max-width:640px){
+ main{padding-top:18px}
+ .intro{font-size:14px}
+ .switch a{padding:5px 9px;font-size:13px}
+ #versions{gap:6px;margin:15px 0;border:0}
+ #versions a{font-size:13px;padding:5px 8px;border:1px solid #304355;border-radius:7px;margin:0}
+ #versions a[aria-current]{background:#1b3839;border-color:#418574}
+ .toolbar{padding:10px;gap:0}
+ .toolbar h2{font-size:14px}
+ .toolbar button{padding:5px;font-size:12px;gap:4px}
+ figcaption{font-size:12px;padding:10px 12px;gap:5px 12px}
+ #guide{display:block}
+ #guide div{margin-top:14px}
+ #guide h2,#guide>p{margin-top:6px}
+ .compare{padding:14px}
+}

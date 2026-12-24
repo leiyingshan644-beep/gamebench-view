@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harness 版本 · GameBench</title>
+<link rel="stylesheet" href="site-nav.css">
+<link rel="stylesheet" href="harness.css">
+<script defer src="harness.js"></script>
+</head>
+<body>
+<header><nav class="site-nav" aria-label="主导航">
+<a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
+<a href="games.html">游戏库</a>
+<a href="design.html">任务与判分</a>
+<a href="harness.html" aria-current="page">Harness 版本</a>
+<a href="monitor.html">实验结果</a>
+<a href="paper.html">论文全文</a>
+</nav></header>
+<main>
+  <div class="heading">
+    <h1>Harness 版本</h1>
+    <nav class="switch" aria-label="架构系列">
+      <a href="#hybrid">自研版本</a><a href="#freefall">移植对照</a>
+    </nav>
+  </div>
+  <p class="intro">Harness 负责把游戏画面交给模型，将决策转成操作，再把执行结果送回模型。</p>
+  <nav id="versions" aria-label="选择架构"></nav>
+  <noscript>请启用 JavaScript 查看版本图。</noscript>
+  <article>
+    <figure>
+      <div class="toolbar">
+        <h2 id="caption">架构图</h2>
+        <button id="expand" type="button" aria-label="放大架构图"><svg viewBox="0 0 24 24"><path d="M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14"/></svg>放大</button>
+        <button id="save" type="button" aria-label="下载 SVG 架构图"><svg viewBox="0 0 24 24"><path d="M12 3V16M6 10L12 16L18 10M4 16V21H20V16"/></svg>下载 SVG</button>
+      </div>
+      <div id="diagram"></div>
+      <figcaption id="legend"></figcaption>
+    </figure>
+    <section aria-live="polite" id="guide"></section>
+  </article>
+  <section class="compare">
+    <h2>版本对照</h2>
+    <div class="table-scroll" tabindex="0"><table><thead><tr><th>版本</th><th>模型如何决策</th><th>谁能提交操作</th><th>关键变化</th></tr></thead>
+    <tbody id="matrix"></tbody></table></div>
+    <p id="scope"></p>
+  </section>
+</main>
+<dialog aria-labelledby="large-title">
+  <div class="toolbar"><h2 id="large-title">架构图</h2><button type="button" id="close">关闭 ×</button></div>
+  <div id="large" tabindex="0"></div>
+</dialog>
+</body></html>

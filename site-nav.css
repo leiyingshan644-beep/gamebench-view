@@ -15,10 +15,13 @@ header .site-nav a.brand {
 header .site-nav .brand svg {width:30px; height:30px}
 header .site-nav a:hover {color:#a0f4d9}
 header .site-nav a[aria-current] {color:#86e4c1; background:#1c3939; font-weight:650}
-@media(max-width:680px) {
+@media(max-width:800px) {
   header .site-nav {gap:6px 0; justify-content:space-between; padding:12px}
   header .site-nav a.brand {width:100%; font-size:19px}
-  header .site-nav a:not(.brand) {font-size:clamp(12px,3.55vw,15px); padding:7px 1.8vw}
+  header .site-nav a:not(.brand) {font-size:clamp(12px,3.35vw,15px); padding:7px 1.1vw}
+}
+@media(max-width:359px){
+  header .site-nav a:not(.brand){font-size:11px;padding:7px 2px}
 }
 .task-views{display:inline-flex;gap:3px;background:#0e1821;border:1px solid #354b5d;border-radius:10px;padding:4px}
 .task-views a{font-size:14px;padding:5px 15px;color:#b5c9da;border-radius:7px;text-decoration:none}
