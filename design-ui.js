@@ -284,7 +284,7 @@ function start(data){
   if(!pilot){
     rc2.banner($('batch'),latest?data:null,'design.html');
     if(!latest)document.querySelector('.task-views a:nth-child(2)').href='evaluation.html?batch=v4';
-    if(latest)document.title='V5.1 RC2 · 任务与判分 · GameBench';
+    if(latest)document.title='V5.1 RC2.1 · 任务与判分 · GameBench';
   }
   if(pilot){
     document.body.classList.add(v5?'review':'pilot');

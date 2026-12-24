@@ -18,7 +18,7 @@ const rc2 = (() => {
     el.hidden=false;
     el.classList.add('version-note');
     const line=document.createElement('b');
-    line.textContent=d?'V5.1 RC2 · '+d.total+' 项审查':'V4 · 历史目录';
+    line.textContent=d?'V5.1 RC2.1 · '+d.total+' 项审查':'V4 · 历史目录';
     el.append(line);
     function link(title,href){
       const a=document.createElement('a');

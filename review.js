@@ -9,7 +9,7 @@ const taskReview=(()=>{
   return n;
  };
  async function attach(d){
-  const response=await fetch('review-cases.json?v=610dc65');
+  const response=await fetch('review-cases.json?v=b6f499c');
   if(!response.ok)throw Error('Missing task reviews');
   const {items,code}=await response.json();
   const ball=d.classes.Level.games.find(g=>g.game==='Neverball');
@@ -41,11 +41,11 @@ const taskReview=(()=>{
   for(const r of Object.values(items)){
    r.missing=!r.reference&&(r.note.startsWith('本局保留')||r.measures.some(x=>x[3]===null||/无法核定|无法独立复算/.test(String(x[2]))));
   }
-  Object.assign(d,{version:'V5.1 RC2',catalog:'review',reviewCode:code,total:seen.size,reviews:items});
+  Object.assign(d,{version:'V5.1 RC2.1',catalog:'review',reviewCode:code,total:seen.size,reviews:items});
  }
  function speedPanel(host,{edges,points,example:g,family}){
   const panel=add(host,'div',undefined,'speed-panel');
-  add(panel,'strong','V5.1 RC2 · 真实耗时分档');
+  add(panel,'strong','V5.1 RC2.1 · 真实耗时分档');
   {
    const floor=family==='xr'?1835:0;
    const unit=family==='gcompris'?1000:1;
@@ -136,7 +136,7 @@ const taskReview=(()=>{
       '。计数来自环境，不能推断模型逐帧读取。','review-meta');
    add(host,'p',r.method+' · 终局事件 '+r.event+' · 帧号 '+r.frame+' · '+(r.same?'环境卡版本一致':'环境卡已调整'),'review-meta');
   }
-  add(host,'p','任务卡 '+r.public.slice(0,12)+' · 判据版本 610dc65','review-meta');
+  add(host,'p','任务卡 '+r.public.slice(0,12)+' · 判据版本 b6f499c','review-meta');
   return box;
  }
  return {attach,example};
