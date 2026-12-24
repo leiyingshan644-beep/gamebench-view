@@ -21,7 +21,7 @@ input,button,select{background:#0e1821;border:1px solid #3b5264;border-radius:8p
 <a href="monitor.html">实验结果</a>
 <a href="paper.html">论文全文</a>
 </nav></header>
-<main><div class="line"><h1>任务与判分</h1><div class="task-views"><a id="structure" href="design.html">结构图</a><a aria-current="page" href="evaluation.html">逐题表</a></div></div>
+<main><div class="line"><h1>任务与判分</h1><div class="task-views"><a id="structure" href="design.html">结构图</a><a id="dimensions" href="dimensions.html">维度图</a><a aria-current="page" href="evaluation.html">逐题表</a></div></div>
 
 
 <div id="release" hidden></div>
@@ -175,10 +175,11 @@ function show(){
 for(const k in modes)add($('tags'),'button',k).onclick=()=>{mode=k;show()};
 for(const id of ['kind','family','track','design'])$(id).onchange=show;
 const focusTask=data.find(r=>params.get('task')&&(r.id===params.get('task')||r.source===params.get('task')));
+if(d && focusTask?.place==='主表候选') $('dimensions').href='dimensions.html?task='+encodeURIComponent(focusTask.id);
 if(focusTask)$('structure').href=structure+'task='+encodeURIComponent(focusTask.id);
 else if(params.get('game'))$('structure').href=structure+'game='+encodeURIComponent(params.get('game'));
 $('q').oninput=show;$('q').value=params.get('task')||params.get('game')||params.get('q')||'';
-$('clear').onclick=()=>{for(const k of ['q','kind','family','track','design'])$(k).value='';mode='全部';$('structure').href=d?'design.html':'design.html?batch=v4';show()};
+$('clear').onclick=()=>{for(const k of ['q','kind','family','track','design'])$(k).value='';mode='全部';$('dimensions').href='dimensions.html';$('structure').href=d?'design.html':'design.html?batch=v4';show()};
 if(location.hash==='#method')$('method').open=true;
 if(d&&Object.hasOwn(modes,params.get('filter')))mode=params.get('filter');
 show();

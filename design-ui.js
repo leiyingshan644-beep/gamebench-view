@@ -283,7 +283,7 @@ function start(data){
   const groups=Object.keys(classes);
   if(!pilot){
     rc2.banner($('batch'),latest?data:null,'design.html');
-    if(!latest)document.querySelector('.task-views a:nth-child(2)').href='evaluation.html?batch=v4';
+    if(!latest)$('table-link').href='evaluation.html?batch=v4';
     if(latest)document.title='V5.1 RC3 · 任务与判分 · GameBench';
   }
   if(pilot){
@@ -295,7 +295,7 @@ function start(data){
     $('batch').hidden=false;
     $('batch').textContent='P0 试验 · '+games.length+' 款游戏 / '+count+' 个配置，含旧任务改版。独立验收，不计入原版 179 题或实验得分。';
     document.querySelector('.task-views a').textContent='RC2 结构图';
-    document.querySelector('.task-views a:nth-child(2)').textContent='RC2 逐题表';
+    $('table-link').textContent='RC2 逐题表';
     document.title=(v5?'V5 候选':'P0 试验')+' · GameBench';
     if(v5){
       const audit=Object.values(data.counts).reduce((s,v)=>s+v,0);
@@ -383,6 +383,8 @@ function start(data){
     const p=new URLSearchParams({example:selected.kind,game:selected.game});
     if(pilot)p.set('batch',v5?'v5':'p0');
     if(!pilot&&!latest)p.set('batch','v4');
+    $('dimensions').href=latest&&selected.nodes[task]?.place==='主表候选'
+      ?'dimensions.html?task='+encodeURIComponent(task):'dimensions.html';
     if(proposal)p.set('view','demo');
     else p.set('task',task);
     if(document.querySelector('.free-preview[open]'))p.set('extra','free');
