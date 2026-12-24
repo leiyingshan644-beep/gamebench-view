@@ -9,7 +9,7 @@ const taskReview=(()=>{
   return n;
  };
  async function attach(d){
-  const response=await fetch('review-cases.json?v=b097b7c-1');
+  const response=await fetch('review-cases.json?v=7f9e4f9');
   if(!response.ok)throw Error('Missing task reviews');
   const {items,code}=await response.json();
   const ball=d.classes.Level.games.find(g=>g.game==='Neverball');
@@ -28,7 +28,12 @@ const taskReview=(()=>{
    n.evidence=r.rules['胜利条件'];
    n.card_sha256=r.card;
    n.place=r.place;
-   if(r.changed)n.note='RC2.2 已改判据 · 旧成绩保留，新版待实跑';
+   if(r.speed){
+    n.evidence=r.rules['胜利条件'].split(' 反应时间上限')[0];
+    if(r.speed.family==='gcompris')n.evidence+=' 整局 90 秒，单目标按速度和精度计分。';
+    n.note=r.speed.family==='virtual'?'仿真动作顺序分 · 历史成绩保留':'单目标分档 · 通关单列 · 历史成绩保留';
+    n.method=r.speed.family==='virtual'?'仿真节拍':'实时分档';
+   }else if(r.changed)n.note='RC2.2 已改判据 · 旧成绩保留，新版待实跑';
    if(n.rules)n.rules=r.rules['操作方式'];
   }
   if(seen.size!==243||Object.keys(items).length!==seen.size||Object.values(items).filter(x=>x.place==='主表候选').length!==235)
@@ -36,7 +41,43 @@ const taskReview=(()=>{
   for(const r of Object.values(items)){
    r.missing=!r.reference&&(r.note.startsWith('本局保留')||r.measures.some(x=>x[3]===null||/无法核定|无法独立复算/.test(String(x[2]))));
   }
-  Object.assign(d,{version:'V5 RC2.2',catalog:'review',reviewCode:code,total:seen.size,reviews:items});
+  Object.assign(d,{version:'V5.1 RC1',catalog:'review',reviewCode:code,total:seen.size,reviews:items});
+ }
+ function speedPanel(host,{edges,points,example:g,family}){
+  const panel=add(host,'div',undefined,'speed-panel');
+  add(panel,'strong',edges.length?'V5.1 · 单目标速度分':'V5.1 · 动作顺序分');
+  if(edges.length){
+   const unit=family==='gcompris'?1000:1;
+   const label=x=>(x/unit)+(unit===1000?' 秒':' ms');
+   const output=add(panel,'output','','speed-value');
+   const bands=add(panel,'div',undefined,'speed-bands');
+   bands.setAttribute('aria-hidden','true');
+   edges.forEach((edge,i)=>{
+    const bar=add(bands,'span');
+    bar.style.flexGrow=edge-(edges[i-1]||0);
+    bar.title=label(edges[i-1]||0)+' – '+label(edge)+' · '+points[i]+' 分';
+   });
+   const slider=add(panel,'input');
+   slider.type='range';slider.min=0;slider.max=edges.at(-1);slider.step=1;slider.value=edges[3]*.75;
+   slider.setAttribute('aria-label','试算单个有效响应的耗时（毫秒）');
+   const update=()=>{
+    const ms=Number(slider.value), index=edges.findIndex(x=>ms<=x);
+    output.textContent=label(ms)+'  →  '+points[index]+' 分';
+    slider.setAttribute('aria-valuetext',output.textContent);
+    [...bands.children].forEach((b,i)=>b.classList.toggle('active',i===index));
+   };
+   slider.oninput=update;update();
+   const labels=add(panel,'div',undefined,'speed-labels');
+   for(const i of [0,2,3,6])add(labels,'span',label(edges[i])+' 内 · '+points[i]+' 分');
+   add(panel,'p','拖动试算。超过 '+label(edges.at(-1))+' 或未完成的目标得 0 分。分档上限包含端点。');
+   if(family==='gcompris')add(panel,'p','整局 90 秒。错答和刷新不重置计时。所有目标分数之和 ÷ 目标数 × 命中率。');
+   if(family==='aim')add(panel,'p','整局 42 秒。首靶禁射，后续 11 靶取平均。命中率按命中数除以射击数与漏靶数之和计算。');
+   if(family==='doom')add(panel,'p','须满足本题的单发击杀和方向或信号要求。游戏内能命中的时间可能更短。');
+  }else add(panel,'p','先避开两个勾拳，再用左手命中得 50 分，接着右手命中得 100 分。仅等待得 0 分。使用虚拟时钟。');
+  const calc=family==='gcompris'||family==='aim'?
+   g.target_scores.reduce((sum,x)=>sum+x,0)+' ÷ '+g.slots+' × '+g.credited+'/'+g.attempts+' = ':'';
+  add(panel,'p','参考程序实测 · '+calc+Number(g.score.toFixed(2))+' 分 · '+(g.completed?'已通关':'未通关'),'speed-proof');
+  add(panel,'div','模型待复跑。响应分取首次尝试，先在游戏内平均，再按四款游戏等权汇总。','review-meta');
  }
  function example(r,opened=false){
   const box=document.createElement('details');
@@ -44,7 +85,10 @@ const taskReview=(()=>{
   add(box,'summary',r.reference?'任务示例 · 未解锁 · 查看参考程序验收':'任务示例 · 目标与实际结果 · 历史'+r.status);
   const host=add(box,'div',undefined,'review-body');
   add(host,'div',r.place+' · '+(r.reference?'无模型验收':'AMP1 v4 × Qwen3.8 Flash · '+r.batch+' · 单次诊断'),'review-meta');
-  if(r.changed)add(host,'div','判据已更新。下表按 RC2.2 对照旧记录，原判保留。','review-alert');
+  if(r.speed){
+   speedPanel(host,r.speed);
+   add(host,'h4','旧版 Qwen 记录 · 未按新规则重算');
+  }else if(r.changed)add(host,'div','判据已更新。下表按 RC2.2 对照旧记录，原判保留。','review-alert');
   if(r.missing)add(host,'div','证据不全 · 不能从历史记录逐项复算','review-alert');
   const table=add(host,'div',undefined,'check-grid');
   table.setAttribute('role','table');table.setAttribute('aria-label','逐项核对目标与结果');
@@ -58,7 +102,7 @@ const taskReview=(()=>{
     cell.setAttribute('role',head?'columnheader':'cell');
    });
   }
-  row('检查项','当前目标',r.reference?'原生验收示例':'Qwen 实际结果','核对',true);
+  row('检查项',r.speed?'当时目标':'当前目标',r.reference?'原生验收示例':'Qwen 实际结果','核对',true);
   if(r.reference){
    row('前置条件','先采集原木','Qwen 未解锁','未运行');
    row('参考程序',r.rules['胜利条件'],r.reference,'不计分');
@@ -87,7 +131,7 @@ const taskReview=(()=>{
       '。计数来自环境，不能推断模型逐帧读取。','review-meta');
    add(host,'p',r.method+' · 终局事件 '+r.event+' · 帧号 '+r.frame+' · '+(r.same?'环境卡版本一致':'环境卡已调整'),'review-meta');
   }
-  add(host,'p','任务卡 '+r.public.slice(0,12)+' · 判据版本 b097b7c','review-meta');
+  add(host,'p','任务卡 '+r.public.slice(0,12)+' · 判据版本 7f9e4f9','review-meta');
   return box;
  }
  return {attach,example};
