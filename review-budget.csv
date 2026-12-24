@@ -28,15 +28,15 @@ doom-basic-6,ViZDoom,动作控制,工程参考路径,p1b.snapshot,6,1,18,500,500
 doom-simpler_basic-1,ViZDoom,动作控制,工程参考路径,p1b.snapshot,4,1,13,500,500
 doom-simpler_basic-10,ViZDoom,动作控制,工程参考路径,p1b.snapshot,6,1,18,500,500
 doom-simpler_basic-5,ViZDoom,动作控制,工程参考路径,p1b.snapshot,6,1,18,500,500
-drops-dice-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,1,33,500,500
-drops-dice-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,16,1,43,500,500
-drops-dice-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,20,1,53,500,500
-drops-dice-7,GCompris,响应速度,实时参考路径,gcompris.jsonl,22,1,58,500,500
-drops-dice-8,GCompris,响应速度,实时参考路径,gcompris.jsonl,24,1,63,500,500
-drops-domino-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,1,33,500,500
-drops-domino-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,16,1,43,500,500
-drops-domino-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,20,1,53,500,500
-drops-domino-8,GCompris,响应速度,实时参考路径,gcompris.jsonl,24,1,63,500,500
+drops-dice-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,0,30,500,500
+drops-dice-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,16,0,40,500,500
+drops-dice-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,20,0,50,500,500
+drops-dice-7,GCompris,响应速度,实时参考路径,gcompris.jsonl,22,0,55,500,500
+drops-dice-8,GCompris,响应速度,实时参考路径,gcompris.jsonl,24,0,60,500,500
+drops-domino-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,0,30,500,500
+drops-domino-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,16,0,40,500,500
+drops-domino-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,20,0,50,500,500
+drops-domino-8,GCompris,响应速度,实时参考路径,gcompris.jsonl,24,0,60,500,500
 echo-take-cover,ViZDoom,非视觉感知,规则上限,420拍每3拍刷新及最终选择,141,1,355,500,500
 emoji-match-round1-v1,Emoji Match,语言与情境,工程参考路径,p1b.snapshot,4,1,13,500,500
 endlesssky_medical_freight,Endless Sky,知识应用,工程参考路径,p1b.snapshot,40,1,103,500,500
@@ -138,18 +138,18 @@ pysol-memory30,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,48,1,12
 pysol-memory40,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,70,1,178,500,500
 pysol-memory52,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,86,1,218,500,500
 pysol-sequence,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,27,1,70,500,500
-rapid-aim-switch,Aim Trainer 3D,响应速度,实时参考路径,aim.jsonl,33,1,85,500,500
-reactnow-fish-1,GCompris,响应速度,实时参考路径,gcompris.jsonl,5,1,15,500,500
-reactnow-fish-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,7,1,20,500,500
-reactnow-fish-3,GCompris,响应速度,实时参考路径,gcompris.jsonl,10,1,28,500,500
-reactnow-fish-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,1,33,500,500
-reactnow-fish-5,GCompris,响应速度,实时参考路径,gcompris.jsonl,15,1,40,500,500
-reactnow-fish-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,18,1,48,500,500
+rapid-aim-switch,Aim Trainer 3D,响应速度,实时参考路径,aim.jsonl,33,0,83,500,500
+reactnow-fish-1,GCompris,响应速度,实时参考路径,gcompris.jsonl,5,0,13,500,500
+reactnow-fish-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,7,0,18,500,500
+reactnow-fish-3,GCompris,响应速度,实时参考路径,gcompris.jsonl,10,0,25,500,500
+reactnow-fish-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,0,30,500,500
+reactnow-fish-5,GCompris,响应速度,实时参考路径,gcompris.jsonl,15,0,38,500,500
+reactnow-fish-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,18,0,45,500,500
 recall-bind,ViZDoom,学习与记忆,规则推导,学习与检索,8,1,23,500,500
 recall-order,ViZDoom,学习与记忆,规则推导,学习与检索,8,1,23,500,500
 recall-reverse,ViZDoom,学习与记忆,规则推导,学习与检索,8,1,23,500,500
 recall-update,ViZDoom,学习与记忆,规则推导,学习与检索,10,1,28,500,500
-reflex-intercept,ViZDoom,响应速度,实时参考路径,doom.jsonl,43,1,110,500,500
+reflex-intercept,ViZDoom,响应速度,实时参考路径,doom.jsonl,43,0,108,500,500
 retention-home,ViZDoom,学习与记忆,规则推导,学习与检索,16,1,43,500,500
 shapez-hub-1,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
 shapez-hub-2,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
@@ -181,8 +181,8 @@ sonic-distraction,The Murder of Sonic the Hedgehog,语言与情境,规则推导,
 sonic-exit,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
 sonic-guard-plan,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
 sonic-witness,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
-speed-doom-basic,ViZDoom,响应速度,实时参考路径,doom.jsonl,21,1,55,500,500
-speed-doom-simpler,ViZDoom,响应速度,实时参考路径,doom.jsonl,25,1,65,500,500
+speed-doom-basic,ViZDoom,响应速度,实时参考路径,doom.jsonl,21,0,53,500,500
+speed-doom-simpler,ViZDoom,响应速度,实时参考路径,doom.jsonl,25,0,63,500,500
 stk-lighthouse-180s,SuperTuxKart,动作控制,工程参考路径,p1b.snapshot,136,1,343,500,500
 stk-lighthouse-finish,SuperTuxKart,动作控制,工程参考路径,p1b.snapshot,139,1,350,500,500
 supertux_welcome_finish,SuperTux,动作控制,工程参考路径,p1b.snapshot,16,1,43,500,500
@@ -218,7 +218,7 @@ v3-tower-ring,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,15,1,40,
 v3-xr-bay,密室逃脱,动作控制,工程参考路径,p1b.snapshot,15,1,40,500,500
 v3-xr-brake,Ape Climb VR,动作控制,工程参考路径,p1b.snapshot,5,1,15,500,500
 v3-xr-cross,QuestBox,动作控制,工程参考路径,p1b.snapshot,66,1,168,500,500
-v3-xr-inhibit,QuestBox,响应速度,实时参考路径,quest.jsonl,3,1,10,500,500
+v3-xr-inhibit,QuestBox,响应速度,实时参考路径,quest.jsonl,3,0,8,500,500
 v3-xr-patrol,密室逃脱,视觉空间,工程参考路径,p1b.snapshot,13,1,35,500,500
 v3-xr-reaim,拾径,视觉空间,工程参考路径,p1b.snapshot,4,1,13,500,500
 v3-xr-rise,Ape Climb VR,动作控制,工程参考路径,p1b.snapshot,6,1,18,500,500

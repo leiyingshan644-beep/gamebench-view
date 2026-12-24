@@ -9,7 +9,7 @@ const taskReview=(()=>{
   return n;
  };
  async function attach(d){
-  const response=await fetch('review-cases.json?v=b6f499c');
+  const response=await fetch('review-cases.json?v=b970e68');
   if(!response.ok)throw Error('Missing task reviews');
   const {items,code}=await response.json();
   const ball=d.classes.Level.games.find(g=>g.game==='Neverball');
@@ -31,7 +31,7 @@ const taskReview=(()=>{
    if(r.speed){
     n.evidence=r.rules['胜利条件'].split(' 反应时间上限')[0];
     if(r.speed.family==='gcompris')n.evidence+=' 整局 90 秒，单目标按速度和精度计分。';
-    n.note='单目标分档 · 通关单列 · 历史成绩保留';
+    n.note='自动开局 · 通关单列 · 旧成绩仅供诊断';
     n.method='实时分档';
    }else if(r.changed)n.note='RC2.2 已改判据 · 旧成绩保留，新版待实跑';
    if(n.rules)n.rules=r.rules['操作方式'];
@@ -41,11 +41,12 @@ const taskReview=(()=>{
   for(const r of Object.values(items)){
    r.missing=!r.reference&&(r.note.startsWith('本局保留')||r.measures.some(x=>x[3]===null||/无法核定|无法独立复算/.test(String(x[2]))));
   }
-  Object.assign(d,{version:'V5.1 RC2.1',catalog:'review',reviewCode:code,total:seen.size,reviews:items});
+  Object.assign(d,{version:'V5.1 RC3',catalog:'review',reviewCode:code,total:seen.size,reviews:items});
  }
  function speedPanel(host,{edges,points,example:g,family}){
   const panel=add(host,'div',undefined,'speed-panel');
-  add(panel,'strong','V5.1 RC2.1 · 真实耗时分档');
+  add(panel,'strong','V5.1 RC3 · 真实耗时分档');
+  add(panel,'p','游戏先启动，再交付任务卡和首帧。首次推理、编程和通信期间游戏持续运行，不能暂停或重新开始。');
   {
    const floor=family==='xr'?1835:0;
    const unit=family==='gcompris'?1000:1;
@@ -78,7 +79,7 @@ const taskReview=(()=>{
   }
   const calc=family==='gcompris'||family==='aim'?
    g.target_scores.reduce((sum,x)=>sum+x,0)+' ÷ '+g.slots+' × '+g.credited+'/'+g.attempts+' = ':family==='xr'?'('+g.target_scores.join(' + ')+') ÷ 2 = ':'';
-  add(panel,'p','参考程序实测 · '+calc+Number(g.score.toFixed(2))+' 分 · '+(g.completed?'已通关':'未通关'),'speed-proof');
+  add(panel,'p','原分档参考程序 · '+calc+Number(g.score.toFixed(2))+' 分 · '+(g.completed?'已通关':'未通关'),'speed-proof');
   const pct=v=>v==null?'—':Number((v*100).toFixed(1))+'%';
   add(panel,'p','首档及时率 '+pct(g.timely_rate)+' · 准确率 '+pct(g.accuracy)+' · 完成度 '+pct(g.completion_rate));
   add(panel,'div','有效目标耗时　P50 '+Number(g.p50_ms.toFixed(2))+' ms · P90 '+Number(g.p90_ms.toFixed(2))+' ms','review-meta');
@@ -92,7 +93,7 @@ const taskReview=(()=>{
   add(host,'div',r.place+' · '+(r.reference?'无模型验收':'AMP1 v4 × Qwen3.8 Flash · '+r.batch+' · 单次诊断'),'review-meta');
   if(r.speed){
    speedPanel(host,r.speed);
-   add(host,'h4','旧版 Qwen 记录 · 未按新规则重算');
+   add(host,'h4','旧版 Qwen 记录 · 仅供诊断，须按 RC3 重跑');
   }else if(r.changed)add(host,'div','判据已更新。下表按 RC2.2 对照旧记录，原判保留。','review-alert');
   if(r.missing)add(host,'div','证据不全 · 不能从历史记录逐项复算','review-alert');
   const table=add(host,'div',undefined,'check-grid');
@@ -136,7 +137,7 @@ const taskReview=(()=>{
       '。计数来自环境，不能推断模型逐帧读取。','review-meta');
    add(host,'p',r.method+' · 终局事件 '+r.event+' · 帧号 '+r.frame+' · '+(r.same?'环境卡版本一致':'环境卡已调整'),'review-meta');
   }
-  add(host,'p','任务卡 '+r.public.slice(0,12)+' · 判据版本 b6f499c','review-meta');
+  add(host,'p','任务卡 '+r.public.slice(0,12)+' · 判据版本 b970e68','review-meta');
   return box;
  }
  return {attach,example};

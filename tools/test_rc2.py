@@ -47,6 +47,8 @@ class Catalog(TestCase):
             self.assertEqual(len(set(r['edges'])),7)
         for t,c in cases.items():
             self.assertEqual(len(c['rules']),7)
+            if 'speed' in c:
+                self.assertIn('无准备或暂停阶段',c['rules']['资源预算'])
             self.assertEqual(c['status']=='未解锁','reference' in c)
             if 'reference' in c:
                 self.assertFalse(c['measures'])
