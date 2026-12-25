@@ -284,7 +284,7 @@ function start(data){
   if(!pilot){
     rc2.banner($('batch'),latest?data:null,'design.html');
     if(!latest)$('table-link').href='evaluation.html?batch=v4';
-    if(latest)document.title='V5.1 RC3 · 任务与判分 · GameBench';
+    if(latest)document.title=data.version+' · 任务与判分 · GameBench';
   }
   if(pilot){
     document.body.classList.add(v5?'review':'pilot');
@@ -390,7 +390,7 @@ function start(data){
     else p.set('task',task);
     if(document.querySelector('.free-preview[open]'))p.set('extra','free');
     else if(document.querySelector('.factory-preview[open]'))p.set('extra','mindustry');
-    history.replaceState(null,'','?'+p);
+    history.replaceState(null,'','?'+p+(location.hash==='#score'?'#score':''));
   }
   function list(){
     const q=$('search').value.trim().toLowerCase();
@@ -467,7 +467,7 @@ function start(data){
     if(latest){
       inspect.insertBefore(taskReview.example(data.reviews[id]),links);
       link(links,'逐题判据 ↗','evaluation.html?'+(data.archive?'batch=archive&':'')+'task='+encodeURIComponent(id));
-      link(links,'验收记录 ↗',rc2.evidence(data,{...n,id}));
+      link(links,n.rc4?'判分代码 ↗':'验收记录 ↗',rc2.evidence(data,{...n,id}));
       for(const parent of n.requires){
         add(links,'button','前置 · '+selected.nodes[parent].title).onclick=()=>selectNode(parent);
       }
@@ -591,7 +591,7 @@ function start(data){
     const more=games.filter(o=>o.game===g.game&&o!==g);
     if(latest){
       link(other,'该游戏逐题表 ↗','evaluation.html?'+(data.archive?'batch=archive&':'')+'game='+encodeURIComponent(g.game));
-      const csv=data.archive?'review-tasks.csv':'single-tasks.csv';
+      const csv=data.archive?'review-tasks.csv':'rc4-tasks.csv';
       link(other,'下载审查表 ↓',csv).download=csv;
     }else if(v5){
       link(other,'下载候选目录 ↓','v5-structures.json').download='v5-structures.json';
@@ -624,6 +624,7 @@ function start(data){
   $('loading').hidden=true;
   document.querySelector('.workspace').hidden=false;
   choose(g,id,params.get('view')==='demo');
+  if(location.hash==='#score')scoreView();
 }
 (latest?rc2.catalog:fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json').then(r=>{
   if(!r.ok)throw Error(r.status);

@@ -46,23 +46,16 @@
     const owner = owners.get(t.game);
     const review = catalog.reviews[t.id];
     const speed = t.ability === '响应速度';
-    const wins = split.speedFirstWins[t.id];
-    if (!owner || !axes.includes(t.ability) || speed !== Boolean(review.speed) ||
-        (speed && (owner !== 'A' || !Number.isInteger(wins) || wins < 0 || wins > 4))) {
-      throw Error('Invalid assignment for ' + t.id);
-    }
-    const priority = !speed && review.status === '未通过';
+    if (!owner || !axes.includes(t.ability)) throw Error('Assignment '+t.id);
+    const priority = t.rc4 ? !t.rc4.verified : review.status === '未通过';
+    const wins = null;
     const label = series.get(t.id);
     const title = label && !axes.includes(label) && !t.title.includes(label) && label.length <= 8
       ? label+' · '+t.title : t.title;
     return {...t, title, owner, review, priority, wins, speed};
   });
   const games = list => new Set(list.map(t => t.game));
-  if (rows.length !== 170 || games(rows).size !== 36 || rows.filter(t => t.owner === 'A').length !== 88 ||
-      rows.filter(t => t.speed).length !== 20 || Object.keys(split.speedFirstWins).length !== 20) {
-    throw Error('Unexpected RC3 candidate set');
-  }
-
+  if(rows.length!==252||games(rows).size!==35)throw Error('Invalid current set');
   let team = ['A','B'].includes(params.get('group')) ? params.get('group') : '';
   let axis = params.get('axis');
   let game = params.get('game');
@@ -94,10 +87,8 @@
     el(summary,'span',t.kind,t.kind+' kind');
     el(summary,'b',t.title);
     const flags = el(summary,'span',null,'flags');
-    if (t.review.changed && !t.speed) el(flags,'span','规则已改','changed');
-    el(flags,'span',t.speed ? '首试 '+t.wins+'/4' : t.priority?'单次未过':'单次通过',
-       t.priority?'flag':'history');
-    if (t.speed) el(flags,'span','已审','reviewed');
+    if(t.rc4)el(flags,'span',t.rc4.verified?'有通关正例':'待通关验证',t.rc4.verified?'reviewed':'flag');
+    else el(flags,'span',t.priority?'单次未过':'单次通过',t.priority?'flag':'history');
     const info = el(block,'div',null,'info');
     el(info,'code',t.id);
     const rules = t.review.rules;
@@ -115,11 +106,8 @@
     const desc = el(info,'details',null,'card');
     el(desc,'summary','玩法、操作与预算');
     for (const key of ['游戏介绍','观测与图例','操作方式','失败与限制','资源预算']) field(desc,key,rules[key]);
-    if (t.speed) {
-      el(info,'p','四种 AMP1 配置各取首试，通关次数与时间分分别统计。逐题表中的旧版单局仅供对照。','context');
-    } else {
-      info.append(taskReview.example(t.review));
-    }
+    if(t.rc4)field(info,'工程进度',t.rc4.status);
+    info.append(taskReview.example(t.review));
     const links = el(info,'div',null,'links');
     const id = encodeURIComponent(t.id);
     el(links,'a','查看逐题判据 ↗').href = 'evaluation.html?task='+id;
@@ -146,7 +134,7 @@
   }
 
   function render() {
-    $('export').href='single-'+(team||'tasks')+'.csv';
+    $('export').href=(team==='B'?'single-':'rc4-')+(team||'tasks')+'.csv';
     $('export').textContent=team?'下载 '+team+' 组审查表 ↓':'下载全部审查表 ↓';
     const pool = rows.filter(t => !team || team === t.owner);
     for (const button of $('teams').children) button.setAttribute('aria-pressed',button.dataset.team === team);
@@ -154,7 +142,9 @@
     const query = $('query').value.trim().toLowerCase();
     const matches = pool.filter(t => (!$('priority').checked || t.priority) &&
       [t.game,t.title,t.id,t.goal].some(s => s.toLowerCase().includes(query)));
-    $('total').textContent = games(matches).size+' 款游戏 · '+matches.length+' 题';
+    const aTasks=matches.filter(t=>t.rc4);
+    $('total').textContent = games(matches).size+' 款游戏 · '+matches.length+' 题'+
+      (aTasks.length?'　A 组通关正例 '+aTasks.filter(t=>t.rc4.verified).length+' / '+aTasks.length:'');
     const lists = axes.map(a => matches.filter(t => t.ability === a));
     const max = Math.max(1,...lists.map(list => list.length));
     if (!matches.some(t => t.ability === axis)) axis = axes.find((_,i) => lists[i].length);
@@ -165,7 +155,7 @@
       const label = byAxis.get(axes[i])+' 组 · ';
       button.setAttribute('aria-pressed',axes[i] === axis);
       button.querySelector('strong').textContent = list.length+' 题';
-      button.querySelector('small').textContent = label+(list.length ? games(list).size+' 款游戏'+(axes[i]==='响应速度'?' · 已审':'') :
+      button.querySelector('small').textContent = label+(list.length ? games(list).size+' 款游戏'+(byAxis.get(axes[i])==='A'?' · 正例 '+list.filter(t=>t.rc4?.verified).length:' · RC3') :
         pool.some(t => t.ability === axes[i]) ? '无匹配任务' : '待补独立游戏');
       button.querySelector('i').style.width = 100*list.length/max+'%';
     }
@@ -221,5 +211,5 @@
   $('browser').hidden = false;
 })().catch(error => {
   console.error(error);
-  document.getElementById('loading').textContent = '未能核对 RC3 分组与题库，请刷新重试或打开结构图。';
+  document.getElementById('loading').textContent = '未能核对当前 分组与题库，请刷新重试或打开结构图。';
 });

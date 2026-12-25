@@ -31,4 +31,5 @@ class SingleReview(TestCase):
         self.assertEqual(sum(r[1]=='已审' for r in active), 20)
         self.assertEqual({r[2] for r in active if r[1]=='已审'},set(split['speedFirstWins']))
         for page in ('design','games','index','dimensions','evaluation'):
-            self.assertIn('rc2.js?v=single1',(ROOT/(page+'.html')).read_text())
+            self.assertIn('rc2.js?v=rc4r1',(ROOT/(page+'.html')).read_text())
+            self.assertIn('group-a.js?v=rc4r1',(ROOT/(page+'.html')).read_text())

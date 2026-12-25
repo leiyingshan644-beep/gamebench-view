@@ -86,6 +86,7 @@ const taskReview=(()=>{
   add(panel,'div','模型待复跑。响应分取首次尝试，先在游戏内平均，再按四款游戏等权汇总。','review-meta');
  }
  function example(r,opened=false){
+  if(r.rc4)return currentExample(r.rc4,opened);
   const box=document.createElement('details');
   box.className='task-review';box.open=opened;
   add(box,'summary',r.reference?'任务示例 · 未解锁 · 查看参考程序验收':'任务示例 · 目标与实际结果 · 历史'+r.status);

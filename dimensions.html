@@ -19,15 +19,15 @@
 <div class="row"><h1>任务与判分</h1>
 <div class="task-views"><a href="design.html">结构图</a><a id="dimensions" aria-current="page" href="dimensions.html">维度图</a><a id="table-link" href="evaluation.html">逐题表</a><a id="pilot" href="design.html?batch=p0">P0 试验</a><a id="rc" href="design.html?batch=v5">RC1 存档</a></div></div>
 <div class="row intro">
-  <p><b>RC3 · 单维审查</b>　<span id="total" aria-live="polite"></span></p>
-  <small><a id="export" href="single-tasks.csv" download>下载审查表 ↓</a>　<a href="design.html?batch=archive">RC3 原始存档 ↗</a></small>
+  <p><b>A 组 RC4 · B 组 RC3</b>　<span id="total" aria-live="polite"></span></p>
+  <small><a id="export" href="rc4-tasks.csv" download>下载审查表 ↓</a>　<a href="design.html?batch=archive">RC3 原始存档 ↗</a></small>
 </div>
 <div id="loading" role="status">正在核对题目与分组…</div>
 <section id="browser" hidden>
   <details id="changes">
-    <summary>235 题中保留 170 题 · 查看 12 款跨维度游戏的取舍和 65 道移出题</summary>
-    <p>保留全部 20 道响应速度题。GCompris 和 ViZDoom 原有的 20 道听觉题移出，非视觉感知由 B 组负责补题。6 项仿真和 2 个依赖分支原本就不计入 235 题。</p>
-    <div class="links"><a href="single-excluded.csv" download>移出明细 ↓</a><a href="single-A.csv" download>A 组 CSV ↓</a><a href="single-B.csv" download>B 组 CSV ↓</a></div>
+    <summary>本次变化 · A 组 88 → 170 项，B 组保留 82 项</summary>
+    <p>A 组每款游戏只用一种题型。响应速度 36、动作控制 42、推理与规划 38、知识应用 54。Factorio Demo 暂有 5 个原生教程，还缺 2 关。Ape Climb VR 移出动作控制，非视觉感知仍待验证。候选数包含未接入任务。</p>
+    <div class="links"><a href="single-A.csv" download>旧版 A 组 ↓</a><a href="rc4-A.csv" download>A 组 CSV ↓</a><a href="single-B.csv" download>B 组 CSV ↓</a></div>
     <div id="decisions"></div>
   </details>
   <div class="row controls">
@@ -51,12 +51,12 @@
   </div>
   <footer><details><summary>如何分组与标记优先审查</summary>
     <p>同一游戏只分给一组，每题只计入一个主维度。每组负责 4 个完整维度，响应速度全部归 A 组。每张卡的横条表示该维度匹配的题数，按当前最多题数等比例显示。</p>
-    <p>优先待审只显示尚未审查且历史单次未过的题。响应速度 20 题已审，保留四种 AMP1 配置的首试通关次数，未改历史成绩。</p>
-    <p>规则变化单独标记，含历史已通过的题。需要重新核对时请先取消“仅优先待审”。</p>
+    <p>优先待审列出 A 组未取得实机正例的候选和 B 组历史单次未过的题。通关正例不等同于完整验收。</p>
+    <p>A 组计分详见<a href="design.html#score">逐题等权与维度公式 ↗</a>。</p>
   </details></footer>
 </section>
 </main>
-<script src="review.js?v=review0160"></script>
-<script src="rc2.js?v=single1"></script>
-<script src="dimensions.js?v=single1"></script>
+<script src="review.js?v=rc4r1"></script>
+<script src="group-a.js?v=rc4r1"></script><script src="rc2.js?v=rc4r1"></script>
+<script src="dimensions.js?v=rc4r1"></script>
 </html>

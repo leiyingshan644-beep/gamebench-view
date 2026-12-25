@@ -40,10 +40,14 @@
 </article>
 </div>
 <footer>
-<details><summary>计分与解锁说明</summary>
-<p><strong>每题一个主维度。</strong> 视觉空间、非视觉感知、语言与情境、学习与记忆、推理与规划、知识应用、动作控制、响应速度。四类共用一套计分方式。合格题在维度内先按游戏求均值，再按游戏等权汇总。Skill 不另算总分，也不重复计入多个维度。</p>
+<details id="score"><summary>A 组 RC4 · 如何计分与解锁</summary>
+<p><strong>候选范围</strong>　23 款游戏，170 项。Factorio Demo 仅有 5 关，仍缺 2 关。题量包含待接入场景，不能当作实机验收数。B 组与历史榜单沿用原版本。</p>
+<p><strong>基础分</strong>　Level 看原生通关，Match 看完整对局胜负，Skill 核对指定的操作，Mission 按独立节点判分。各项达标 1 分，否则 0 分。最多三试，首胜即停。</p>
+<p><strong>维度调整</strong>　响应速度取首试。每个正确目标按 1 / (1 + 秒数 / 3) 得分，漏答和错误计零，除以预定目标数。整局最多 90 秒，无准备或暂停。推理与规划试用基础分 / (1 + max(0, 累计调用数 − 1) / 500)。动作控制和知识应用保持基础分。</p>
+<p><strong>逐题等权</strong>　维度分或 A 组分 = 100 × 范围内单题分之和 / 该范围计划题量。缺证须复验，未冻结不发布正式成绩。<a href="rc4-A.json" download>下载 A 组判分清单 ↓</a></p>
+<p><strong>每题一个主维度。</strong> 视觉空间、非视觉感知、语言与情境、学习与记忆、推理与规划、知识应用、动作控制、响应速度。A 组每款只用一种题型。Skill 不另算总分，也不重复计入多个维度。</p>
 <p><strong>按证据归类。</strong> 例如记住封存订单考学习与记忆，交替出拳考动作控制。只有完成任务确实依赖声音、振动或姿态信号，且通过信号遮蔽对照与判据验收，才考虑计入非视觉感知。RC2 已验收听觉任务，触觉、动觉与嗅觉未测，调试题与代理向量不能填分。</p>
-<p><strong>新链的计分约定。</strong> Mission 必须通过父题才开放子题。继承同一份已验证的父状态，失败只阻断自己的后续分支。父题只计一次，未解锁不记零，保留在计划数中。展示有效题数、计划数和未解锁数，覆盖不全不发布整套正式总分。关卡序号、对局档位与树深均不作分数权重。</p>
+<p><strong>新链的计分约定。</strong> Mission 必须通过父题才开放子题。继承同一份已验证的父状态，失败只阻断自己的后续分支。父题只计一次，父题合法失败后未解锁的子题记零，环境异常则等待补跑。展示有效题数、计划数和未解锁数，覆盖不全不发布整套正式总分。关卡序号、对局档位与树深均不作分数权重。</p>
 <p>此页展示工程设计与现有目录的对应关系。模拟解锁只在本页生效，旧实验仍按各自版本独立运行与计分。<a href="design-examples.json">查看四例的节点定义 ↗</a></p>
 </details>
 <details><summary>数据下载与旧版索引</summary>
@@ -51,5 +55,5 @@
 <p>同一游戏可能出现在多个类。V4 历史目录含 36 款游戏、5 组规则练习和 16 个专项环境。模拟解锁与拟新增节点不计入 179 题。</p></details>
 </footer></main>
 <link rel="stylesheet" href="review.css?v=liveb970e68">
-<script src="review.js?v=review0160"></script>
-<script src="rc2.js?v=single1"></script><script src="design-ui.js?v=single1"></script></html>
+<script src="review.js?v=rc4r1"></script>
+<script>function scoreView(){if(location.hash==="#score"){const box=document.getElementById("score");box.open=true;box.scrollIntoView();}}addEventListener("hashchange",scoreView);addEventListener("load",scoreView)</script><script src="group-a.js?v=rc4r1"></script><script src="rc2.js?v=rc4r1"></script><script src="design-ui.js?v=rc4r1"></script></html>
