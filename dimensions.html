@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="site-nav.css?v=rc2a">
 <link rel="stylesheet" href="design.css?v=rc2a">
 <link rel="stylesheet" href="review.css?v=liveb970e68">
-<link rel="stylesheet" href="dimensions.css?v=d1">
+<link rel="stylesheet" href="dimensions.css?v=single1">
 <header><nav class="site-nav" aria-label="主导航">
 <a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
 <a href="games.html">游戏库</a>
@@ -19,11 +19,17 @@
 <div class="row"><h1>任务与判分</h1>
 <div class="task-views"><a href="design.html">结构图</a><a id="dimensions" aria-current="page" href="dimensions.html">维度图</a><a id="table-link" href="evaluation.html">逐题表</a><a id="pilot" href="design.html?batch=p0">P0 试验</a><a id="rc" href="design.html?batch=v5">RC1 存档</a></div></div>
 <div class="row intro">
-  <p><b>V5.1 RC3 · 主表候选</b>　<span id="total" aria-live="polite"></span></p>
-  <small>6 项补充仿真和 2 个依赖分支见<a href="design.html">结构图 ↗</a></small>
+  <p><b>RC3 · 单维审查</b>　<span id="total" aria-live="polite"></span></p>
+  <small><a id="export" href="single-tasks.csv" download>下载审查表 ↓</a>　<a href="design.html?batch=archive">RC3 原始存档 ↗</a></small>
 </div>
 <div id="loading" role="status">正在核对题目与分组…</div>
 <section id="browser" hidden>
+  <details id="changes">
+    <summary>235 题中保留 170 题 · 查看 12 款跨维度游戏的取舍和 65 道移出题</summary>
+    <p>保留全部 20 道响应速度题。GCompris 和 ViZDoom 原有的 20 道听觉题移出，非视觉感知由 B 组负责补题。6 项仿真和 2 个依赖分支原本就不计入 235 题。</p>
+    <div class="links"><a href="single-excluded.csv" download>移出明细 ↓</a><a href="single-A.csv" download>A 组 CSV ↓</a><a href="single-B.csv" download>B 组 CSV ↓</a></div>
+    <div id="decisions"></div>
+  </details>
   <div class="row controls">
     <div id="teams" role="group" aria-label="审查分组"></div>
     <label><input id="priority" type="checkbox"> <span id="count"></span></label>
@@ -31,6 +37,7 @@
   </div>
   <div id="axes" role="group" aria-label="按八维能力浏览"></div>
   <div id="empty" hidden>未找到匹配的题目。 <button id="clear">清空筛选</button></div>
+  <div id="archived" hidden></div>
   <div class="workspace">
     <aside>
       <h3 id="axis"></h3>
@@ -43,13 +50,13 @@
     </article>
   </div>
   <footer><details><summary>如何分组与标记优先审查</summary>
-    <p>同一游戏只分给一组，每题只计入一个主维度。A 组和 B 组各 18 款游戏。响应速度全部归 A 组。每张卡的横条表示该维度匹配的题数，按当前最多题数等比例显示。</p>
-    <p>优先审查沿用双人审查表的初筛。响应速度看 Qwen3.8 Flash 在 AMP1 v4、v5、v5.1 Fast、Hybrid 四种配置下的首试，通关至多 1 次就标记。其他维度标记历史单次未过的题。两种记录都只作排查线索，不能据此认定题目难度或正式得分。</p>
-    <p>规则变化单独标记，含历史已通过的题。需要重新核对时请先取消“仅优先审查”。</p>
+    <p>同一游戏只分给一组，每题只计入一个主维度。每组负责 4 个完整维度，响应速度全部归 A 组。每张卡的横条表示该维度匹配的题数，按当前最多题数等比例显示。</p>
+    <p>优先待审只显示尚未审查且历史单次未过的题。响应速度 20 题已审，保留四种 AMP1 配置的首试通关次数，未改历史成绩。</p>
+    <p>规则变化单独标记，含历史已通过的题。需要重新核对时请先取消“仅优先待审”。</p>
   </details></footer>
 </section>
 </main>
 <script src="review.js?v=review0160"></script>
-<script src="rc2.js?v=liveb970e68"></script>
-<script src="dimensions.js?v=d1"></script>
+<script src="rc2.js?v=single1"></script>
+<script src="dimensions.js?v=single1"></script>
 </html>

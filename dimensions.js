@@ -10,20 +10,27 @@
     host.append(node);
     return node;
   };
-  const [catalog, split] = await Promise.all([
-    rc2.catalog,
-    fetch('rc3-groups.json?v=d1').then(r => {
-      if (!r.ok) throw Error('Group manifest unavailable');
-      return r.json();
-    })
-  ]);
-  const owners = new Map();
-  for (const team of ['A','B']) {
-    if (split.groups[team].length !== 18) throw Error('Unexpected game count');
-    for (const game of split.groups[team]) {
-      if (owners.has(game)) throw Error('Duplicate game ownership');
-      owners.set(game, team);
+  const catalog = await rc2.catalog;
+  const split = catalog.split;
+  const byAxis = new Map(Object.entries(split.axes).flatMap(([team,list]) => list.map(a => [a,team])));
+  const owners = new Map(Object.entries(split.ability).map(([g,a]) => [g,byAxis.get(a)]));
+  axes.splice(0,axes.length,...split.axes.A,...split.axes.B);
+  for (const [name, reason] of Object.entries(split.reasons)) {
+    const removed = catalog.excluded.filter(t => t.game === name);
+    const kept = catalog.rows.filter(t => t.game === name);
+    const line = el($('decisions'),'details');
+    el(line,'summary',name+' · '+split.ability[name]+' · 保留 '+kept.length+' / 移出 '+removed.length);
+    el(line,'p',reason);
+    for (const t of removed) {
+      const ref = el(line,'a',t.ability+' · '+t.title+' · '+t.id+' ↗');
+      ref.href='evaluation.html?batch=archive&task='+encodeURIComponent(t.id);
     }
+  }
+  if (catalog.archivedTask) {
+    const previous=catalog.archivedTask;
+    $('archived').hidden=false;
+    el($('archived'),'span',previous.game+' · '+previous.title+' 已移出当前审查。');
+    el($('archived'),'a','查看原题与记录 ↗').href='evaluation.html?batch=archive&task='+encodeURIComponent(previous.id);
   }
   // Several games reuse the same local level number in different series.
   const series = new Map();
@@ -44,14 +51,14 @@
         (speed && (owner !== 'A' || !Number.isInteger(wins) || wins < 0 || wins > 4))) {
       throw Error('Invalid assignment for ' + t.id);
     }
-    const priority = speed ? wins <= 1 : review.status === '未通过';
+    const priority = !speed && review.status === '未通过';
     const label = series.get(t.id);
     const title = label && !axes.includes(label) && !t.title.includes(label) && label.length <= 8
       ? label+' · '+t.title : t.title;
     return {...t, title, owner, review, priority, wins, speed};
   });
   const games = list => new Set(list.map(t => t.game));
-  if (rows.length !== 235 || games(rows).size !== 36 || rows.filter(t => t.owner === 'A').length !== 118 ||
+  if (rows.length !== 170 || games(rows).size !== 36 || rows.filter(t => t.owner === 'A').length !== 88 ||
       rows.filter(t => t.speed).length !== 20 || Object.keys(split.speedFirstWins).length !== 20) {
     throw Error('Unexpected RC3 candidate set');
   }
@@ -60,6 +67,7 @@
   let axis = params.get('axis');
   let game = params.get('game');
   let task = params.get('task');
+  if (task && rows.some(t => t.id === task) && team) team = rows.find(t => t.id === task).owner;
   const focus = rows.find(t => t.id === task && (!team || t.owner === team));
   if (focus) { axis = focus.ability; game = focus.game; }
   $('priority').checked = params.get('priority') === '1';
@@ -87,8 +95,9 @@
     el(summary,'b',t.title);
     const flags = el(summary,'span',null,'flags');
     if (t.review.changed && !t.speed) el(flags,'span','规则已改','changed');
-    el(flags,'span',t.speed ? '首试通关 '+t.wins+'/4' : t.priority?'单次未过':'单次通过',
+    el(flags,'span',t.speed ? '首试 '+t.wins+'/4' : t.priority?'单次未过':'单次通过',
        t.priority?'flag':'history');
+    if (t.speed) el(flags,'span','已审','reviewed');
     const info = el(block,'div',null,'info');
     el(info,'code',t.id);
     const rules = t.review.rules;
@@ -137,9 +146,11 @@
   }
 
   function render() {
+    $('export').href='single-'+(team||'tasks')+'.csv';
+    $('export').textContent=team?'下载 '+team+' 组审查表 ↓':'下载全部审查表 ↓';
     const pool = rows.filter(t => !team || team === t.owner);
     for (const button of $('teams').children) button.setAttribute('aria-pressed',button.dataset.team === team);
-    $('count').textContent = '仅优先审查 · '+pool.filter(t => t.priority).length;
+    $('count').textContent = '仅优先待审 · '+pool.filter(t => t.priority).length;
     const query = $('query').value.trim().toLowerCase();
     const matches = pool.filter(t => (!$('priority').checked || t.priority) &&
       [t.game,t.title,t.id,t.goal].some(s => s.toLowerCase().includes(query)));
@@ -149,11 +160,13 @@
     if (!matches.some(t => t.ability === axis)) axis = axes.find((_,i) => lists[i].length);
     for (const [i,button] of [...$('axes').children].entries()) {
       const list = lists[i];
+      button.hidden = Boolean(team && byAxis.get(axes[i]) !== team);
       button.disabled = !list.length;
+      const label = byAxis.get(axes[i])+' 组 · ';
       button.setAttribute('aria-pressed',axes[i] === axis);
       button.querySelector('strong').textContent = list.length+' 题';
-      button.querySelector('small').textContent = list.length ? games(list).size+' 款游戏' :
-        pool.some(t => t.ability === axes[i]) ? '无匹配任务' : '本组无任务';
+      button.querySelector('small').textContent = label+(list.length ? games(list).size+' 款游戏'+(axes[i]==='响应速度'?' · 已审':'') :
+        pool.some(t => t.ability === axes[i]) ? '无匹配任务' : '待补独立游戏');
       button.querySelector('i').style.width = 100*list.length/max+'%';
     }
     $('empty').hidden = Boolean(matches.length);
@@ -188,6 +201,7 @@
     button.dataset.team = key;
     button.onclick = () => {
       team = key;
+      $('archived').hidden = true;
       render();
     };
   }

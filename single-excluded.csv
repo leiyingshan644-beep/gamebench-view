@@ -1,0 +1,66 @@
+﻿任务 ID,游戏,原维度,保留维度,类型,移出理由,旧版记录
+aim-hard-1,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-hard-1
+lights-memory,关灯谜题,学习与记忆,推理与规划,Skill,以推导开关组合为主，移出记忆变体。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=lights-memory
+slide-remap,数字华容道,学习与记忆,视觉空间,Skill,以布局复原与空间变换为主，移出记忆变体。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=slide-remap
+gcompris-sound-6,GCompris,非视觉感知,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-sound-6
+gcompris-sound-7,GCompris,非视觉感知,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-sound-7
+aim-easy-1,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-easy-1
+aim-easy-2,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-easy-2
+aim-easy-3,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-easy-3
+aim-easy-4,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-easy-4
+aim-easy-5,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-easy-5
+aim-hard-2,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-hard-2
+aim-hard-3,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-hard-3
+aim-hard-4,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-hard-4
+aim-hard-5,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-hard-5
+aim-medium-1,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-medium-1
+aim-medium-2,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-medium-2
+aim-medium-3,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-medium-3
+aim-medium-4,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-medium-4
+aim-medium-5,Aim Trainer 3D,动作控制,响应速度,Level,保留已接入的限时换靶。原生 6 关选关方案另存，待统一实施。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=aim-medium-5
+doom-basic-3,ViZDoom,动作控制,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=doom-basic-3
+doom-basic-4,ViZDoom,动作控制,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=doom-basic-4
+doom-basic-6,ViZDoom,动作控制,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=doom-basic-6
+doom-simpler_basic-1,ViZDoom,动作控制,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=doom-simpler_basic-1
+doom-simpler_basic-10,ViZDoom,动作控制,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=doom-simpler_basic-10
+doom-simpler_basic-5,ViZDoom,动作控制,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=doom-simpler_basic-5
+v3-xr-bay,密室逃脱,动作控制,推理与规划,Skill,以恢复供电、解锁和逃离的先后依赖为主，移出两个局部操作题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-xr-bay
+v3-xr-cross,QuestBox,动作控制,响应速度,Skill,保留实时让拳任务。移出累计命中与交替出拳两题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-xr-cross
+v3-xr-shelf,万象归形,动作控制,视觉空间,Skill,以形状、朝向与空间对位为主，移出悬停控制题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-xr-shelf
+v3-xr-steady,拾径,动作控制,视觉空间,Skill,以路径和空间定位为主，移出手腕稳定控制题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-xr-steady
+xr-questbox-pilot-v1,QuestBox,动作控制,响应速度,Skill,保留实时让拳任务。移出累计命中与交替出拳两题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=xr-questbox-pilot-v1
+gcompris-mazehold-11,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-11
+gcompris-mazehold-13,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-13
+gcompris-mazehold-3,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-3
+gcompris-mazehold-5,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-5
+gcompris-mazehold-7,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-7
+gcompris-mazehold-8,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-8
+gcompris-mazehold-9,GCompris,学习与记忆,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-mazehold-9
+recall-bind,ViZDoom,学习与记忆,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=recall-bind
+recall-order,ViZDoom,学习与记忆,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=recall-order
+recall-reverse,ViZDoom,学习与记忆,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=recall-reverse
+recall-update,ViZDoom,学习与记忆,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=recall-update
+retention-home,ViZDoom,学习与记忆,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=retention-home
+v3-merge-bank,2048,知识应用,推理与规划,Mission,以布局、合并顺序和空位管理为主，移出两个数量阈值任务。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-merge-bank
+v3-merge-pair,2048,知识应用,推理与规划,Mission,以布局、合并顺序和空位管理为主，移出两个数量阈值任务。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-merge-pair
+factorio_escape_pod,Factorio Demo,视觉空间,知识应用,Mission,保留按资源种类和数量备料，移出逃生舱定位题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=factorio_escape_pod
+v3-xr-patrol,密室逃脱,视觉空间,推理与规划,Skill,以恢复供电、解锁和逃离的先后依赖为主，移出两个局部操作题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=v3-xr-patrol
+wesnoth_two_villages,韦诺之战,视觉空间,知识应用,Mission,保留招募预算、兵种和队长位置约束，移出双村定位题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=wesnoth_two_villages
+echo-take-cover,ViZDoom,非视觉感知,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=echo-take-cover
+gcompris-instruments-3,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-instruments-3
+gcompris-melody-1,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-1
+gcompris-melody-10,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-10
+gcompris-melody-2,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-2
+gcompris-melody-3,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-3
+gcompris-melody-4,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-4
+gcompris-melody-5,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-5
+gcompris-melody-6,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-6
+gcompris-melody-7,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-7
+gcompris-melody-8,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-8
+gcompris-melody-9,GCompris,非视觉感知,响应速度,Skill,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-melody-9
+gcompris-sound-2,GCompris,非视觉感知,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-sound-2
+gcompris-sound-3,GCompris,非视觉感知,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-sound-3
+gcompris-sound-4,GCompris,非视觉感知,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-sound-4
+gcompris-sound-5,GCompris,非视觉感知,响应速度,Level,保留实时骰子、骨牌和游鱼。移出听辨及迷宫记忆题。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=gcompris-sound-5
+hearing-doom-basic,ViZDoom,非视觉感知,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=hearing-doom-basic
+listen-line-volley,ViZDoom,非视觉感知,响应速度,Skill,保留限时首击与拦截。射击控制、听觉与场景记忆题移出。,https://leiyingshan644-beep.github.io/gamebench-view/evaluation.html?batch=archive&task=listen-line-volley

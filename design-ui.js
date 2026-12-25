@@ -383,6 +383,7 @@ function start(data){
     const p=new URLSearchParams({example:selected.kind,game:selected.game});
     if(pilot)p.set('batch',v5?'v5':'p0');
     if(!pilot&&!latest)p.set('batch','v4');
+    if(latest&&data.archive)p.set('batch','archive');
     $('dimensions').href=latest&&selected.nodes[task]?.place==='主表候选'
       ?'dimensions.html?task='+encodeURIComponent(task):'dimensions.html';
     if(proposal)p.set('view','demo');
@@ -465,7 +466,7 @@ function start(data){
     const links=add(inspect,'div','','links');
     if(latest){
       inspect.insertBefore(taskReview.example(data.reviews[id]),links);
-      link(links,'逐题判据 ↗','evaluation.html?task='+encodeURIComponent(id));
+      link(links,'逐题判据 ↗','evaluation.html?'+(data.archive?'batch=archive&':'')+'task='+encodeURIComponent(id));
       link(links,'验收记录 ↗',rc2.evidence(data,{...n,id}));
       for(const parent of n.requires){
         add(links,'button','前置 · '+selected.nodes[parent].title).onclick=()=>selectNode(parent);
@@ -563,7 +564,7 @@ function start(data){
     planned.replaceChildren();
     const missing=games.filter(o=>o.source==='游戏'&&o.primary===g.kind&&
       !c.games.some(v=>v.game===o.game));
-    if(missing.length){
+    if(missing.length&&(!latest||data.archive)){
       add(planned,'p','以下游戏计划开发 '+g.kind+'，点击查看现有题型。');
       const links=add(planned,'div','','links');
       for(const o of missing)link(links,o.game+' · '+o.kind,'design.html?'+(latest?'':'batch=v4&')+'example='+o.kind+'&game='+encodeURIComponent(o.game));
@@ -589,8 +590,9 @@ function start(data){
     other.replaceChildren();
     const more=games.filter(o=>o.game===g.game&&o!==g);
     if(latest){
-      link(other,'该游戏逐题表 ↗','evaluation.html?game='+encodeURIComponent(g.game));
-      link(other,'下载审查表 ↓','review-tasks.csv').download='review-tasks.csv';
+      link(other,'该游戏逐题表 ↗','evaluation.html?'+(data.archive?'batch=archive&':'')+'game='+encodeURIComponent(g.game));
+      const csv=data.archive?'review-tasks.csv':'single-tasks.csv';
+      link(other,'下载审查表 ↓',csv).download=csv;
     }else if(v5){
       link(other,'下载候选目录 ↓','v5-structures.json').download='v5-structures.json';
       link(other,'下载逐项审查表 ↓','v5-review.csv').download='v5-review.csv';

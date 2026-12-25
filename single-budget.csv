@@ -1,0 +1,171 @@
+﻿task,game,ability,basis,source,actions,start_allowance,calls_250pct,model_calls,action_limit
+0ad_citizens,0 A.D.,知识应用,工程参考路径,p1b.snapshot,3,1,10,500,500
+0ad_mixed_patrol,0 A.D.,知识应用,工程参考路径,p1b.snapshot,3,1,10,500,500
+2048-target-512,2048,推理与规划,工程参考路径,p1b.snapshot,30,1,78,500,500
+clickerheroes_cash_reserve,Clicker Heroes,知识应用,工程参考路径,p1b.snapshot,16,1,43,500,500
+clickerheroes_early_investment,Clicker Heroes,知识应用,工程参考路径,p1b.snapshot,14,1,38,500,500
+ddnet_tutorial_descent,DDNet,动作控制,工程参考路径,p1b.snapshot,2,1,8,500,500
+ddnet_tutorial_return_ledge,DDNet,动作控制,工程参考路径,p1b.snapshot,3,1,10,500,500
+ddnet_tutorial_switchback,DDNet,动作控制,工程参考路径,p1b.snapshot,4,1,13,500,500
+drops-dice-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,0,30,500,500
+drops-dice-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,16,0,40,500,500
+drops-dice-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,20,0,50,500,500
+drops-dice-7,GCompris,响应速度,实时参考路径,gcompris.jsonl,22,0,55,500,500
+drops-dice-8,GCompris,响应速度,实时参考路径,gcompris.jsonl,24,0,60,500,500
+drops-domino-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,0,30,500,500
+drops-domino-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,16,0,40,500,500
+drops-domino-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,20,0,50,500,500
+drops-domino-8,GCompris,响应速度,实时参考路径,gcompris.jsonl,24,0,60,500,500
+emoji-match-round1-v1,Emoji Match,语言与情境,工程参考路径,p1b.snapshot,4,1,13,500,500
+endlesssky_medical_freight,Endless Sky,知识应用,工程参考路径,p1b.snapshot,40,1,103,500,500
+endlesssky_supply_reserve,Endless Sky,知识应用,工程参考路径,p1b.snapshot,20,1,53,500,500
+factorio_furnace_supplies,Factorio Demo,知识应用,工程参考路径,p1b.snapshot,7,1,20,500,500
+gw-astray-level-1,Astray,视觉空间,工程参考路径,p1b.snapshot,53,1,135,500,500
+gw-hextris-level-1-score-100,Hextris,视觉空间,工程参考路径,p1b.snapshot,41,1,105,500,500
+gw-tetris-seed42-score-200,俄罗斯方块,视觉空间,工程参考路径,p1b.snapshot,18,1,48,500,500
+hanoi-3-disks,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,2,1,8,500,500
+hanoi-4-disks,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,4,1,13,500,500
+hanoi-bridge,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,1,1,5,500,500
+hedgewars_crossfire,Hedgewars,动作控制,工程参考路径,p1b.snapshot,6,1,18,500,500
+hedgewars_field_medic,Hedgewars,动作控制,工程参考路径,p1b.snapshot,4,1,13,500,500
+lights-out-3x3-0001,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,3,1,10,500,500
+lights-out-5x5-0001,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,18,1,48,500,500
+lights-out-cross-11-pilot-v1,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,11,1,30,500,500
+lights-out-cross-14-pilot-v1,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,14,1,38,500,500
+lights-out-cross-8-pilot-v1,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,14,1,38,500,500
+lights-sealed,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,1,1,5,500,500
+mindustry-graphite-defense,Mindustry,知识应用,规则推导,按每批12格打包首波21格与续波9格，另计每波启动,3,1,10,500,500
+mindustry-graphite-reserve,Mindustry,知识应用,规则推导,按每批12格打包首波21格与续波9格，另计每波启动,5,1,15,500,500
+mindustry-silicon-split,Mindustry,知识应用,规则推导,按每批12格打包首波21格与续波9格，另计每波启动,5,1,15,500,500
+mineclonia_p0_collect,Mineclonia,动作控制,工程参考路径,p1b.snapshot,4,1,13,500,500
+minesweeper-beginner-0001,扫雷,推理与规划,工程参考路径,p1b.snapshot,64,1,163,500,500
+minesweeper-logic-14-pilot-v1,扫雷,推理与规划,工程参考路径,p1b.snapshot,67,1,170,500,500
+minesweeper-logic-18-pilot-v1,扫雷,推理与规划,工程参考路径,p1b.snapshot,58,1,148,500,500
+neverball_v4_bumper,Neverball,动作控制,工程参考路径,p1b.snapshot,125,1,315,500,500
+neverball_v4_coins,Neverball,动作控制,工程参考路径,p1b.snapshot,37,1,95,500,500
+neverball_v4_easy,Neverball,动作控制,工程参考路径,p1b.snapshot,83,1,210,500,500
+neverball_v4_easyhalfpipe,Neverball,动作控制,补验参考路径,p3_ball.jsonl,131,1,330,500,500
+neverball_v4_peasy,Neverball,动作控制,工程参考路径,p1b.snapshot,129,1,325,500,500
+neverball_v4_roundlaby,Neverball,动作控制,补验参考路径,p3_ball.jsonl,160,1,403,500,500
+neverball_v4_slalom,Neverball,动作控制,补验参考路径,p3_ball.jsonl,134,1,338,500,500
+openttd_first_delivery,OpenTTD,知识应用,工程参考路径,p1b.snapshot,13,1,35,500,500
+openttd_first_rail_station,OpenTTD,知识应用,工程参考路径,p1b.snapshot,3,1,10,500,500
+p0-escape-101,密室逃脱,推理与规划,工程参考路径,p1b.snapshot,155,1,390,500,500
+p0-escape-102,密室逃脱,推理与规划,工程参考路径,p1b.snapshot,155,1,390,500,500
+p0-escape-103,密室逃脱,推理与规划,工程参考路径,p1b.snapshot,155,1,390,500,500
+p0-wanxiang-penguin-2,万象归形,视觉空间,工程参考路径,p1b.snapshot,29,1,75,500,500
+p0-wanxiang-penguin-3,万象归形,视觉空间,工程参考路径,p1b.snapshot,50,1,128,500,500
+p0-wanxiang-penguin-4,万象归形,视觉空间,工程参考路径,p1b.snapshot,78,1,198,500,500
+p0-wanxiang-penguin-6,万象归形,视觉空间,工程参考路径,p1b.snapshot,115,1,290,500,500
+p0-wanxiang-pumpkin-2,万象归形,视觉空间,工程参考路径,p1b.snapshot,32,1,83,500,500
+p0-wanxiang-pumpkin-3,万象归形,视觉空间,工程参考路径,p1b.snapshot,48,1,123,500,500
+p0-wanxiang-pumpkin-4,万象归形,视觉空间,工程参考路径,p1b.snapshot,93,1,235,500,500
+p0-wanxiang-pumpkin-6,万象归形,视觉空间,工程参考路径,p1b.snapshot,139,1,350,500,500
+p0-wanxiang-rocket-2,万象归形,视觉空间,工程参考路径,p1b.snapshot,30,1,78,500,500
+p0-wanxiang-rocket-3,万象归形,视觉空间,工程参考路径,p1b.snapshot,49,1,125,500,500
+p0-wanxiang-rocket-4,万象归形,视觉空间,工程参考路径,p1b.snapshot,91,1,230,500,500
+p0-wanxiang-rocket-6,万象归形,视觉空间,工程参考路径,p1b.snapshot,148,1,373,500,500
+p0-wordloom-easy-01,拾径,视觉空间,工程参考路径,p1b.snapshot,63,1,160,500,500
+p0-wordloom-easy-02,拾径,视觉空间,工程参考路径,p1b.snapshot,54,1,138,500,500
+p0-wordloom-easy-03,拾径,视觉空间,工程参考路径,p1b.snapshot,53,1,135,500,500
+p0-wordloom-easy-04,拾径,视觉空间,工程参考路径,p1b.snapshot,50,1,128,500,500
+p0-wordloom-easy-05,拾径,视觉空间,工程参考路径,p1b.snapshot,53,1,135,500,500
+p0-wordloom-hard-01,拾径,视觉空间,工程参考路径,p1b.snapshot,36,1,93,500,500
+p0-wordloom-hard-02,拾径,视觉空间,工程参考路径,p1b.snapshot,37,1,95,500,500
+p0-wordloom-hard-03,拾径,视觉空间,工程参考路径,p1b.snapshot,33,1,85,500,500
+p0-wordloom-hard-04,拾径,视觉空间,工程参考路径,p1b.snapshot,35,1,90,500,500
+p0-wordloom-hard-05,拾径,视觉空间,工程参考路径,p1b.snapshot,35,1,90,500,500
+p0-wordloom-normal-01,拾径,视觉空间,工程参考路径,p1b.snapshot,39,1,100,500,500
+p0-wordloom-normal-02,拾径,视觉空间,工程参考路径,p1b.snapshot,39,1,100,500,500
+p0-wordloom-normal-03,拾径,视觉空间,工程参考路径,p1b.snapshot,38,1,98,500,500
+p0-wordloom-normal-04,拾径,视觉空间,工程参考路径,p1b.snapshot,38,1,98,500,500
+p0-wordloom-normal-05,拾径,视觉空间,工程参考路径,p1b.snapshot,41,1,105,500,500
+pysol-concentration,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,86,1,218,500,500
+pysol-families,PySolFC,学习与记忆,成功参考路径,families-v4.jsonl,216,1,543,500,500
+pysol-memory16,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,26,1,68,500,500
+pysol-memory24,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,40,1,103,500,500
+pysol-memory30,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,48,1,123,500,500
+pysol-memory40,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,70,1,178,500,500
+pysol-memory52,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,86,1,218,500,500
+pysol-sequence,PySolFC,学习与记忆,成功参考路径,pairs-v3.jsonl,27,1,70,500,500
+rapid-aim-switch,Aim Trainer 3D,响应速度,实时参考路径,aim.jsonl,33,0,83,500,500
+reactnow-fish-1,GCompris,响应速度,实时参考路径,gcompris.jsonl,5,0,13,500,500
+reactnow-fish-2,GCompris,响应速度,实时参考路径,gcompris.jsonl,7,0,18,500,500
+reactnow-fish-3,GCompris,响应速度,实时参考路径,gcompris.jsonl,10,0,25,500,500
+reactnow-fish-4,GCompris,响应速度,实时参考路径,gcompris.jsonl,12,0,30,500,500
+reactnow-fish-5,GCompris,响应速度,实时参考路径,gcompris.jsonl,15,0,38,500,500
+reactnow-fish-6,GCompris,响应速度,实时参考路径,gcompris.jsonl,18,0,45,500,500
+reflex-intercept,ViZDoom,响应速度,实时参考路径,doom.jsonl,43,0,108,500,500
+shapez-hub-1,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
+shapez-hub-2,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
+shapez-hub-3,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
+shapez-hub-4,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
+shapez-hub-5,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
+shapez-hub-6,shapez Demo,知识应用,规则上限,最多60步,60,1,153,500,500
+slide-depth,数字华容道,视觉空间,工程参考路径,p1b.snapshot,1,1,5,500,500
+sliding-puzzle-3x3-0001,数字华容道,视觉空间,工程参考路径,p1b.snapshot,1,1,5,500,500
+sliding-puzzle-4x4-0001,数字华容道,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+sliding-puzzle-depth-16-pilot-v1,数字华容道,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+sliding-puzzle-depth-24-pilot-v1,数字华容道,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+sliding-puzzle-depth-32-pilot-v1,数字华容道,视觉空间,工程参考路径,p1b.snapshot,4,1,13,500,500
+sokoban-lmgame-level-1,推箱子,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+sokoban-lmgame-level-2,推箱子,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+sokoban-lmgame-level-3,推箱子,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+sokoban-lmgame-level-4,推箱子,视觉空间,工程参考路径,p1b.snapshot,4,1,13,500,500
+sokoban-lmgame-level-5,推箱子,视觉空间,工程参考路径,p1b.snapshot,12,1,33,500,500
+sokoban-lmgame-level-6,推箱子,视觉空间,工程参考路径,p1b.snapshot,5,1,15,500,500
+sokoban-two-push-depot-v1,推箱子,视觉空间,工程参考路径,p1b.snapshot,1,1,5,500,500
+sonic-access,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-alibi,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-arcade,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-arms,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-blueprint,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-closet,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-distraction,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-exit,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-guard-plan,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+sonic-witness,The Murder of Sonic the Hedgehog,语言与情境,规则推导,单次提交,1,1,5,500,500
+speed-doom-basic,ViZDoom,响应速度,实时参考路径,doom.jsonl,21,0,53,500,500
+speed-doom-simpler,ViZDoom,响应速度,实时参考路径,doom.jsonl,25,0,63,500,500
+stk-lighthouse-180s,SuperTuxKart,动作控制,工程参考路径,p1b.snapshot,136,1,343,500,500
+stk-lighthouse-finish,SuperTuxKart,动作控制,工程参考路径,p1b.snapshot,139,1,350,500,500
+supertux_welcome_finish,SuperTux,动作控制,工程参考路径,p1b.snapshot,16,1,43,500,500
+teeworlds_dm1_armor_shotgun,Teeworlds,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+v3-circuit-1,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,8,1,23,500,500
+v3-circuit-2,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,11,1,30,500,500
+v3-circuit-3,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,9,1,25,500,500
+v3-circuit-4,关灯谜题,推理与规划,工程参考路径,p1b.snapshot,12,1,33,500,500
+v3-clue-1,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+v3-clue-2,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+v3-clue-3,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+v3-clue-4,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+v3-depot-cross,推箱子,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+v3-depot-fork,推箱子,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+v3-depot-gate,推箱子,视觉空间,工程参考路径,p1b.snapshot,2,1,8,500,500
+v3-depot-three,推箱子,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+v3-merge-corner,2048,推理与规划,工程参考路径,p1b.snapshot,1,1,5,500,500
+v3-merge-room,2048,推理与规划,工程参考路径,p1b.snapshot,1,1,5,500,500
+v3-mine-1,扫雷,推理与规划,工程参考路径,p1b.snapshot,64,1,163,500,500
+v3-mine-2,扫雷,推理与规划,工程参考路径,p1b.snapshot,57,1,145,500,500
+v3-mine-3,扫雷,推理与规划,工程参考路径,p1b.snapshot,80,1,203,500,500
+v3-mine-4,扫雷,推理与规划,工程参考路径,p1b.snapshot,79,1,200,500,500
+v3-slide-anchor,数字华容道,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+v3-slide-deep,数字华容道,视觉空间,工程参考路径,p1b.snapshot,4,1,13,500,500
+v3-slide-reverse,数字华容道,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+v3-slide-spiral,数字华容道,视觉空间,工程参考路径,p1b.snapshot,3,1,10,500,500
+v3-tower-detour,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,9,1,25,500,500
+v3-tower-recover,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,6,1,18,500,500
+v3-tower-relay,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,7,1,20,500,500
+v3-tower-ring,汉诺塔,推理与规划,工程参考路径,p1b.snapshot,15,1,40,500,500
+v3-xr-brake,Ape Climb VR,动作控制,工程参考路径,p1b.snapshot,5,1,15,500,500
+v3-xr-inhibit,QuestBox,响应速度,实时参考路径,quest.jsonl,3,0,8,500,500
+v3-xr-reaim,拾径,视觉空间,工程参考路径,p1b.snapshot,4,1,13,500,500
+v3-xr-rise,Ape Climb VR,动作控制,工程参考路径,p1b.snapshot,6,1,18,500,500
+v3-xr-side,万象归形,视觉空间,工程参考路径,p1b.snapshot,5,1,15,500,500
+wesnoth_recruit_patrol,韦诺之战,知识应用,工程参考路径,p1b.snapshot,13,1,35,500,500
+wordle-answer-0001,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+wordle-v4-01,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+wordle-v4-02,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+wordle-v4-03,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+wordle-v4-04,Wordle,语言与情境,工程参考路径,p1b.snapshot,1,1,5,500,500
+xr-ape-pilot-v1,Ape Climb VR,动作控制,工程参考路径,p1b.snapshot,115,1,290,500,500

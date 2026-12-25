@@ -66,3 +66,13 @@ main{--accent:var(--mint)}
 .links button{margin-left:0}
 }
 @media(max-width:380px){#teams{flex-basis:100%}#axes b,#axes strong{font-size:13px}}
+
+#changes{margin:0 0 16px;border-block:1px solid var(--line);padding:9px 0}
+#changes>summary,.reviewed{color:var(--mint)}
+#changes p,#changes .links{margin:8px 0;font-size:14px}
+#decisions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px;align-items:start}
+#decisions details,#archived{padding:10px 14px;border:1px solid var(--line);background:var(--panel);border-radius:9px}
+#decisions a{display:block;font-size:13px;overflow-wrap:anywhere;margin-block:4px}
+#archived{margin-bottom:12px;color:#ffbf88}
+#axes button:disabled{opacity:.8}
+@media(max-width:680px){#decisions{grid-template-columns:1fr}.flags{flex-wrap:wrap;max-width:150px}}
