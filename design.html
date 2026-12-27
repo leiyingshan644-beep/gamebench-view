@@ -13,7 +13,7 @@
 #latency th,#latency td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--line)}
 #latency th:first-child{text-align:left}
 #latency tbody th{font-weight:normal}
-#latency thead{color:var(--mint);background:var(--bg)}
+#latency thead,#latency th[scope="rowgroup"]{color:var(--mint);background:var(--bg)}
 </style>
 <header><nav class="site-nav" aria-label="主导航">
 <a class="brand" href="games.html"><svg viewBox="0 0 32 32" fill="none" stroke="#86e4c1" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h18l5 16-4 3-6-6h-8l-6 6-4-3z"/><path d="M8 14h7m-3.5-3.5v7M21 13h2m0 3h2"/></svg>GameBench</a>
@@ -57,20 +57,33 @@
 <p><strong>无模型检查</strong>　实时、暂停各 141 / 141 条路径收到终局。首轮 275 / 282，另 7 次游戏提前退出，复测后成功。每局提交一次操作，限时题等待宿主结算，其余请求结束。检查不代表模型通关或所有分支均已解锁。</p>
 <p>Factorio Demo 三次各等 2 秒，实时每次增加 119 个游戏刻，暂停每次增加 0 个。其他引擎仍须逐一核实内部计时。<a href="a-clock-paths.csv" download>下载双模式检查表 ↓</a>　<a href="dimensions.html?group=A">按游戏审查 ↗</a></p>
 <details id="latency"><summary>截图与输入延迟对照 · A-io-1</summary>
-<p>宿主机脚本分项测试，单位为毫秒。箭头从优化前指向优化后，P95 表示 95% 的样本耗时不超过该值。</p>
+<p>工程抽测，单位为毫秒。箭头从原方案指向测试方案。数据仅代表所测场景，不含模型推理，不计入模型得分。P95 表示 95% 的样本耗时不超过该值。</p>
 <div class="scroll" tabindex="0" role="region" aria-label="延迟对照表">
-<table aria-label="A-io-1 优化前后延迟（毫秒）">
+<table aria-label="A-io-1 新旧方案延迟（毫秒）">
 <thead><tr><th scope="col">测量内容</th><th scope="col">每版样本数</th><th scope="col">中位数</th><th scope="col">P95</th></tr></thead>
 <tbody>
+<tr><th scope="rowgroup" colspan="4">宿主机分项 · 不含网络与完整归档</th></tr>
 <tr><th scope="row">私有 Xvfb · 按键按下</th><td>32</td><td>18.576 → 0.086</td><td>18.984 → 0.139</td></tr>
 <tr><th scope="row">私有 Xvfb · 鼠标相对移动</th><td>32</td><td>4.456 → 0.044</td><td>6.306 → 0.063</td></tr>
 <tr><th scope="row">Neverball · 按键 50 毫秒至返回截图</th><td>20</td><td>139.823 → 69.832</td><td>143.496 → 72.075</td></tr>
 <tr><th scope="row">四款棋盘游戏 · 整步</th><td>64</td><td>54.18 → 24.26</td><td>60.26 → 26.76</td></tr>
-<tr><th scope="row">Aim Trainer 3D · 整步</th><td>40</td><td>136.95 → 124.17</td><td>311.76 → 234.27</td></tr>
+<tr><th scope="row">Aim Trainer 3D · 整步（实验未采用）</th><td>40</td><td>136.95 → 124.17</td><td>311.76 → 234.27</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="4">含归档 · 按键时长 20 毫秒，ViZDoom 仅观察</th></tr>
+<tr><th scope="row">Neverball · 整步</th><td>40</td><td>131.00 → 48.67</td><td>140.16 → 52.54</td></tr>
+<tr><th scope="row">DDNet · 整步</th><td>40</td><td>69.59 → 37.15</td><td>73.23 → 39.68</td></tr>
+<tr><th scope="row">Mineclonia · 整步</th><td>40</td><td>101.45 → 47.48</td><td>108.39 → 50.11</td></tr>
+<tr><th scope="row">2048 · 整步</th><td>40</td><td>65.92 → 31.17</td><td>72.25 → 34.45</td></tr>
+<tr><th scope="row">ViZDoom · 观察</th><td>40</td><td>20.39 → 3.48</td><td>30.69 → 6.41</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="4">同机并发 · 新旧方案各两路</th></tr>
+<tr><th scope="row">Aim Trainer 3D · 完整往返（实验未采用）</th><td>128</td><td>157.05 → 160.64</td><td>366.26 → 437.13</td></tr>
 </tbody>
 </table>
 </div>
-<p>前两项仅测输入。各项均不含模型推理、网络传输和完整归档。结果仅适用于所测场景，未重跑模型评测。QuestBox 保持原双目采集方式。</p>
+<p><strong>Aim Trainer 3D 维持原截图方式。</strong> CDP 截图在宿主机分项测试中较快，但并发测试的完整往返中位数与 P95 均上升，因此未启用。QuestBox 保持原双目采集方式。</p>
 </details>
 <p><strong>候选范围</strong>　23 款游戏，170 项。Factorio Demo 仅有 5 关，仍缺 2 关。题量包含待接入场景，不能当作实机验收数。B 组与历史榜单沿用原版本。</p>
 <p><strong>基础分</strong>　Level 看原生通关，Match 看完整对局胜负，Skill 核对指定的操作，Mission 按独立节点判分。各项达标 1 分，否则 0 分。最多三试，首胜即停。</p>

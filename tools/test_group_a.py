@@ -54,6 +54,8 @@ class GroupA(unittest.TestCase):
     def test_latency_review(self):
         design=(ROOT/'design.html').read_text()
         latency=design.split('<details id="latency">',1)[1].split('</details>',1)[0]
-        self.assertEqual(latency.count('<th scope="row">'),5)
-        for text in ['A-io-1','每版样本数','中位数','P95','139.823 → 69.832','不含模型推理','双目采集']:
+        self.assertEqual(latency.count('<th scope="row">'),11)
+        self.assertEqual(latency.count('实验未采用'),2)
+        for text in ['A-io-1','每版样本数','中位数','P95','139.823 → 69.832','不含模型推理','双目采集',
+                     '157.05 → 160.64','366.26 → 437.13','131.00 → 48.67','30.69 → 6.41','维持原截图方式']:
             self.assertIn(text,latency)
