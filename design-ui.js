@@ -390,7 +390,7 @@ function start(data){
     else p.set('task',task);
     if(document.querySelector('.free-preview[open]'))p.set('extra','free');
     else if(document.querySelector('.factory-preview[open]'))p.set('extra','mindustry');
-    history.replaceState(null,'','?'+p+(location.hash==='#score'?'#score':''));
+    history.replaceState(null,'','?'+p+(['#score','#latency'].includes(location.hash)?location.hash:''));
   }
   function list(){
     const q=$('search').value.trim().toLowerCase();
@@ -624,7 +624,7 @@ function start(data){
   $('loading').hidden=true;
   document.querySelector('.workspace').hidden=false;
   choose(g,id,params.get('view')==='demo');
-  if(location.hash==='#score')scoreView();
+  scoreView();
 }
 (latest?rc2.catalog:fetch(v5?'v5-structures.json':pilot?'p0-structures.json':'task-structures.json').then(r=>{
   if(!r.ok)throw Error(r.status);

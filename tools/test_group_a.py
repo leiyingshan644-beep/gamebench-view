@@ -50,3 +50,10 @@ class GroupA(unittest.TestCase):
         for text in ['--clock realtime','--clock paused','a-clock-paths.csv','141 / 141','7 次']:
             self.assertIn(text,design)
         self.assertIn('design.html#score',(ROOT/'dimensions.html').read_text())
+
+    def test_latency_review(self):
+        design=(ROOT/'design.html').read_text()
+        latency=design.split('<details id="latency">',1)[1].split('</details>',1)[0]
+        self.assertEqual(latency.count('<th scope="row">'),5)
+        for text in ['A-io-1','每版样本数','中位数','P95','139.823 → 69.832','不含模型推理','双目采集']:
+            self.assertIn(text,latency)
