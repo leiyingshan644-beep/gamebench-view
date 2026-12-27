@@ -1,0 +1,283 @@
+﻿维度,游戏,路径终点,该局任务ID（不代表已解锁）,时钟模式,测试次数,首次异常,最终状态,暂停进程数,等待ms,动作后帧号,下一帧环境读数ms
+知识应用,0 A.D.,ka-a4,ka-a1 / ka-a3 / ka-a4,realtime,1,,收到终局,0,1100,1,
+知识应用,0 A.D.,ka-a4,ka-a1 / ka-a3 / ka-a4,paused,1,,收到终局,7,1100,1,
+知识应用,0 A.D.,ka-a5,ka-a2 / ka-a5,realtime,1,,收到终局,0,1100,1,
+知识应用,0 A.D.,ka-a5,ka-a2 / ka-a5,paused,1,,收到终局,7,1100,1,
+知识应用,0 A.D.,ka-a7,ka-a1 / ka-a3 / ka-a6 / ka-a7,realtime,1,,收到终局,0,1100,1,
+知识应用,0 A.D.,ka-a7,ka-a1 / ka-a3 / ka-a6 / ka-a7,paused,1,,收到终局,7,1100,1,
+知识应用,Clicker Heroes,ka-c4,ka-c2 / ka-c4,realtime,1,,收到终局,0,1100,1,
+知识应用,Clicker Heroes,ka-c4,ka-c2 / ka-c4,paused,1,,收到终局,9,1100,1,
+知识应用,Clicker Heroes,ka-c7,ka-c1 / ka-c3 / ka-c5 / ka-c6 / ka-c7,realtime,1,,收到终局,0,1100,1,
+知识应用,Clicker Heroes,ka-c7,ka-c1 / ka-c3 / ka-c5 / ka-c6 / ka-c7,paused,1,,收到终局,9,1100,1,
+知识应用,Endless Sky,ka-e1,ka-e1,realtime,1,,收到终局,0,1100,1,
+知识应用,Endless Sky,ka-e1,ka-e1,paused,1,,收到终局,9,1100,1,
+知识应用,Endless Sky,ka-e4,ka-e3 / ka-e4,realtime,1,,收到终局,0,1100,1,
+知识应用,Endless Sky,ka-e4,ka-e3 / ka-e4,paused,2,"native host closed, see host.log",收到终局,9,1100,1,
+知识应用,Endless Sky,ka-e5,ka-e2 / ka-e5,realtime,1,,收到终局,0,1100,1,
+知识应用,Endless Sky,ka-e5,ka-e2 / ka-e5,paused,1,,收到终局,9,1100,1,
+知识应用,Endless Sky,ka-e7,ka-e3 / ka-e6 / ka-e7,realtime,1,,收到终局,0,1100,1,
+知识应用,Endless Sky,ka-e7,ka-e3 / ka-e6 / ka-e7,paused,1,,收到终局,9,1100,1,
+知识应用,Factorio Demo,ka-f1,ka-f1,realtime,1,,收到终局,0,1100,1,
+知识应用,Factorio Demo,ka-f1,ka-f1,paused,1,,收到终局,18,1100,1,
+知识应用,Factorio Demo,ka-f2,ka-f2,realtime,1,,收到终局,0,1100,1,
+知识应用,Factorio Demo,ka-f2,ka-f2,paused,1,,收到终局,18,1100,1,
+知识应用,Factorio Demo,ka-f3,ka-f3,realtime,1,,收到终局,0,1100,1,
+知识应用,Factorio Demo,ka-f3,ka-f3,paused,1,,收到终局,18,1100,1,
+知识应用,Factorio Demo,ka-f4,ka-f4,realtime,1,,收到终局,0,1100,1,
+知识应用,Factorio Demo,ka-f4,ka-f4,paused,1,,收到终局,19,1100,1,
+知识应用,Factorio Demo,ka-f5,ka-f5,realtime,1,,收到终局,0,1100,1,
+知识应用,Factorio Demo,ka-f5,ka-f5,paused,1,,收到终局,18,1100,1,
+知识应用,Mindustry,ka-m2,ka-m1 / ka-m2,realtime,1,,收到终局,0,1100,0,
+知识应用,Mindustry,ka-m2,ka-m1 / ka-m2,paused,1,,收到终局,4,1100,0,
+知识应用,Mindustry,ka-m3,ka-m1 / ka-m3,realtime,1,,收到终局,0,1100,0,
+知识应用,Mindustry,ka-m3,ka-m1 / ka-m3,paused,1,,收到终局,4,1100,0,
+知识应用,Mindustry,ka-m4,ka-m1 / ka-m4,realtime,1,,收到终局,0,1100,0,
+知识应用,Mindustry,ka-m4,ka-m1 / ka-m4,paused,1,,收到终局,4,1100,0,
+知识应用,Mindustry,ka-m5,ka-m1 / ka-m5,realtime,1,,收到终局,0,1100,0,
+知识应用,Mindustry,ka-m5,ka-m1 / ka-m5,paused,1,,收到终局,4,1100,0,
+知识应用,Mindustry,ka-m6,ka-m1 / ka-m6,realtime,1,,收到终局,0,1100,0,
+知识应用,Mindustry,ka-m6,ka-m1 / ka-m6,paused,1,,收到终局,4,1100,0,
+知识应用,Mindustry,ka-m7,ka-m1 / ka-m7,realtime,1,,收到终局,0,1100,0,
+知识应用,Mindustry,ka-m7,ka-m1 / ka-m7,paused,1,,收到终局,4,1100,0,
+知识应用,OpenTTD,ka-o4,ka-o1 / ka-o2 / ka-o3 / ka-o4,realtime,1,,收到终局,0,1100,1,
+知识应用,OpenTTD,ka-o4,ka-o1 / ka-o2 / ka-o3 / ka-o4,paused,1,,收到终局,5,1100,1,
+知识应用,OpenTTD,ka-o7,ka-o5 / ka-o6 / ka-o7,realtime,1,,收到终局,0,1100,1,
+知识应用,OpenTTD,ka-o7,ka-o5 / ka-o6 / ka-o7,paused,2,"native host closed, see host.log",收到终局,5,1100,1,
+知识应用,shapez Demo,ka-s1,ka-s1,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s1,ka-s1,paused,1,,收到终局,9,1100,1,
+知识应用,shapez Demo,ka-s2,ka-s2,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s2,ka-s2,paused,1,,收到终局,9,1100,1,
+知识应用,shapez Demo,ka-s3,ka-s3,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s3,ka-s3,paused,1,,收到终局,9,1100,1,
+知识应用,shapez Demo,ka-s4,ka-s4,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s4,ka-s4,paused,1,,收到终局,9,1100,1,
+知识应用,shapez Demo,ka-s5,ka-s5,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s5,ka-s5,paused,1,,收到终局,9,1100,1,
+知识应用,shapez Demo,ka-s6,ka-s6,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s6,ka-s6,paused,1,,收到终局,9,1100,1,
+知识应用,shapez Demo,ka-s7,ka-s7,realtime,1,,收到终局,0,1100,1,
+知识应用,shapez Demo,ka-s7,ka-s7,paused,1,,收到终局,9,1100,1,
+知识应用,韦诺之战,ka-w1,ka-w1,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w1,ka-w1,paused,1,,收到终局,8,1100,1,
+知识应用,韦诺之战,ka-w2,ka-w2,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w2,ka-w2,paused,1,,收到终局,8,1100,1,
+知识应用,韦诺之战,ka-w3,ka-w3,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w3,ka-w3,paused,1,,收到终局,8,1100,1,
+知识应用,韦诺之战,ka-w4,ka-w4,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w4,ka-w4,paused,1,,收到终局,8,1100,1,
+知识应用,韦诺之战,ka-w5,ka-w5,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w5,ka-w5,paused,1,,收到终局,8,1100,1,
+知识应用,韦诺之战,ka-w6,ka-w6,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w6,ka-w6,paused,1,,收到终局,8,1100,1,
+知识应用,韦诺之战,ka-w7,ka-w7,realtime,1,,收到终局,0,1100,1,
+知识应用,韦诺之战,ka-w7,ka-w7,paused,1,,收到终局,8,1100,1,
+动作控制,DDNet,mc-ddnet-amethyst,mc-ddnet-amethyst,realtime,2,"native host closed, see host.log",收到终局,0,1100,1,1258
+动作控制,DDNet,mc-ddnet-amethyst,mc-ddnet-amethyst,paused,1,,收到终局,7,1100,1,184
+动作控制,DDNet,mc-ddnet-blackbear2,mc-ddnet-blackbear2,realtime,1,,收到终局,0,1100,1,1251
+动作控制,DDNet,mc-ddnet-blackbear2,mc-ddnet-blackbear2,paused,2,"native host closed, see host.log",收到终局,7,1100,1,157
+动作控制,DDNet,mc-ddnet-blackbear3,mc-ddnet-blackbear3,realtime,1,,收到终局,0,1100,1,1248
+动作控制,DDNet,mc-ddnet-blackbear3,mc-ddnet-blackbear3,paused,1,,收到终局,7,1100,1,158
+动作控制,DDNet,mc-ddnet-hook-it,mc-ddnet-hook-it,realtime,1,,收到终局,0,1100,1,1255
+动作控制,DDNet,mc-ddnet-hook-it,mc-ddnet-hook-it,paused,1,,收到终局,7,1100,1,170
+动作控制,DDNet,mc-ddnet-jumper,mc-ddnet-jumper,realtime,1,,收到终局,0,1100,1,1257
+动作控制,DDNet,mc-ddnet-jumper,mc-ddnet-jumper,paused,1,,收到终局,7,1100,1,171
+动作控制,DDNet,mc-ddnet-mazepack,mc-ddnet-mazepack,realtime,1,,收到终局,0,1100,1,1248
+动作控制,DDNet,mc-ddnet-mazepack,mc-ddnet-mazepack,paused,1,,收到终局,7,1100,1,163
+动作控制,DDNet,mc-ddnet-nytro,mc-ddnet-nytro,realtime,1,,收到终局,0,1100,1,1257
+动作控制,DDNet,mc-ddnet-nytro,mc-ddnet-nytro,paused,1,,收到终局,7,1100,1,172
+动作控制,Hedgewars,mc-hedgewars-basic-training-flying-saucer,mc-hedgewars-basic-training-flying-saucer,realtime,1,,收到终局,0,1100,1,1274
+动作控制,Hedgewars,mc-hedgewars-basic-training-flying-saucer,mc-hedgewars-basic-training-flying-saucer,paused,1,,收到终局,6,1100,1,163
+动作控制,Hedgewars,mc-hedgewars-basic-training-movement,mc-hedgewars-basic-training-movement,realtime,1,,收到终局,0,1100,1,1256
+动作控制,Hedgewars,mc-hedgewars-basic-training-movement,mc-hedgewars-basic-training-movement,paused,1,,收到终局,6,1100,1,157
+动作控制,Hedgewars,mc-hedgewars-basic-training-rope,mc-hedgewars-basic-training-rope,realtime,1,,收到终局,0,1100,1,1261
+动作控制,Hedgewars,mc-hedgewars-basic-training-rope,mc-hedgewars-basic-training-rope,paused,1,,收到终局,6,1100,1,154
+动作控制,Hedgewars,mc-hedgewars-basic-training-sniper-rifle,mc-hedgewars-basic-training-sniper-rifle,realtime,1,,收到终局,0,1100,1,1253
+动作控制,Hedgewars,mc-hedgewars-basic-training-sniper-rifle,mc-hedgewars-basic-training-sniper-rifle,paused,1,,收到终局,6,1100,1,143
+动作控制,Hedgewars,mc-hedgewars-target-practice-bazooka-easy,mc-hedgewars-target-practice-bazooka-easy,realtime,1,,收到终局,0,1100,1,1262
+动作控制,Hedgewars,mc-hedgewars-target-practice-bazooka-easy,mc-hedgewars-target-practice-bazooka-easy,paused,1,,收到终局,6,1100,1,151
+动作控制,Hedgewars,mc-hedgewars-target-practice-grenade-hard,mc-hedgewars-target-practice-grenade-hard,realtime,1,,收到终局,0,1100,1,1259
+动作控制,Hedgewars,mc-hedgewars-target-practice-grenade-hard,mc-hedgewars-target-practice-grenade-hard,paused,1,,收到终局,6,1100,1,145
+动作控制,Hedgewars,mc-hedgewars-target-practice-shotgun,mc-hedgewars-target-practice-shotgun,realtime,2,"native host closed, see host.log",收到终局,0,1100,1,1262
+动作控制,Hedgewars,mc-hedgewars-target-practice-shotgun,mc-hedgewars-target-practice-shotgun,paused,1,,收到终局,6,1100,1,146
+动作控制,Mineclonia,mc-mineclonia-m4,mc-mineclonia-m1 / mc-mineclonia-m2 / mc-mineclonia-m3 / mc-mineclonia-m4,realtime,1,,收到终局,0,1100,1,1275
+动作控制,Mineclonia,mc-mineclonia-m4,mc-mineclonia-m1 / mc-mineclonia-m2 / mc-mineclonia-m3 / mc-mineclonia-m4,paused,1,,收到终局,5,1100,1,191
+动作控制,Mineclonia,mc-mineclonia-m7,mc-mineclonia-m1 / mc-mineclonia-m5 / mc-mineclonia-m6 / mc-mineclonia-m7,realtime,1,,收到终局,0,1100,1,1288
+动作控制,Mineclonia,mc-mineclonia-m7,mc-mineclonia-m1 / mc-mineclonia-m5 / mc-mineclonia-m6 / mc-mineclonia-m7,paused,2,"native host closed, see host.log",收到终局,5,1100,1,187
+动作控制,Neverball,mc-neverball-bumper,mc-neverball-bumper,realtime,1,,收到终局,0,1100,1,1283
+动作控制,Neverball,mc-neverball-bumper,mc-neverball-bumper,paused,1,,收到终局,5,1100,1,175
+动作控制,Neverball,mc-neverball-coins,mc-neverball-coins,realtime,1,,收到终局,0,1100,1,1299
+动作控制,Neverball,mc-neverball-coins,mc-neverball-coins,paused,1,,收到终局,5,1100,1,192
+动作控制,Neverball,mc-neverball-easy,mc-neverball-easy,realtime,1,,收到终局,0,1100,1,1281
+动作控制,Neverball,mc-neverball-easy,mc-neverball-easy,paused,1,,收到终局,5,1100,1,175
+动作控制,Neverball,mc-neverball-easyhalfpipe,mc-neverball-easyhalfpipe,realtime,1,,收到终局,0,1100,1,1294
+动作控制,Neverball,mc-neverball-easyhalfpipe,mc-neverball-easyhalfpipe,paused,1,,收到终局,5,1100,1,182
+动作控制,Neverball,mc-neverball-peasy,mc-neverball-peasy,realtime,1,,收到终局,0,1100,1,1288
+动作控制,Neverball,mc-neverball-peasy,mc-neverball-peasy,paused,1,,收到终局,5,1100,1,173
+动作控制,Neverball,mc-neverball-roundlaby,mc-neverball-roundlaby,realtime,1,,收到终局,0,1100,1,1267
+动作控制,Neverball,mc-neverball-roundlaby,mc-neverball-roundlaby,paused,1,,收到终局,5,1100,1,156
+动作控制,Neverball,mc-neverball-slalom,mc-neverball-slalom,realtime,1,,收到终局,0,1100,1,1281
+动作控制,Neverball,mc-neverball-slalom,mc-neverball-slalom,paused,1,,收到终局,5,1100,1,177
+动作控制,SuperTux,mc-supertux-above-arctic-skies,mc-supertux-above-arctic-skies,realtime,2,"native host closed, see host.log",收到终局,0,1100,1,1284
+动作控制,SuperTux,mc-supertux-above-arctic-skies,mc-supertux-above-arctic-skies,paused,1,,收到终局,5,1100,1,200
+动作控制,SuperTux,mc-supertux-bouncy-coils,mc-supertux-bouncy-coils,realtime,1,,收到终局,0,1100,1,1286
+动作控制,SuperTux,mc-supertux-bouncy-coils,mc-supertux-bouncy-coils,paused,1,,收到终局,5,1100,1,166
+动作控制,SuperTux,mc-supertux-crumbling-path,mc-supertux-crumbling-path,realtime,1,,收到终局,0,1100,1,1298
+动作控制,SuperTux,mc-supertux-crumbling-path,mc-supertux-crumbling-path,paused,1,,收到终局,5,1100,1,184
+动作控制,SuperTux,mc-supertux-frozen-bridge,mc-supertux-frozen-bridge,realtime,1,,收到终局,0,1100,1,1266
+动作控制,SuperTux,mc-supertux-frozen-bridge,mc-supertux-frozen-bridge,paused,1,,收到终局,5,1100,1,156
+动作控制,SuperTux,mc-supertux-owls-skydive-commando,mc-supertux-owls-skydive-commando,realtime,1,,收到终局,0,1100,1,1284
+动作控制,SuperTux,mc-supertux-owls-skydive-commando,mc-supertux-owls-skydive-commando,paused,1,,收到终局,5,1100,1,173
+动作控制,SuperTux,mc-supertux-shattered-bridge,mc-supertux-shattered-bridge,realtime,1,,收到终局,0,1100,1,1277
+动作控制,SuperTux,mc-supertux-shattered-bridge,mc-supertux-shattered-bridge,paused,1,,收到终局,5,1100,1,175
+动作控制,SuperTux,mc-supertux-welcome-antarctica,mc-supertux-welcome-antarctica,realtime,1,,收到终局,0,1100,1,1258
+动作控制,SuperTux,mc-supertux-welcome-antarctica,mc-supertux-welcome-antarctica,paused,1,,收到终局,5,1100,1,157
+动作控制,SuperTuxKart,mc-supertuxkart-cocoa-temple,mc-supertuxkart-cocoa-temple,realtime,1,,收到终局,0,1100,1,1295
+动作控制,SuperTuxKart,mc-supertuxkart-cocoa-temple,mc-supertuxkart-cocoa-temple,paused,1,,收到终局,6,1100,1,179
+动作控制,SuperTuxKart,mc-supertuxkart-gran-paradiso-island,mc-supertuxkart-gran-paradiso-island,realtime,1,,收到终局,0,1100,1,1276
+动作控制,SuperTuxKart,mc-supertuxkart-gran-paradiso-island,mc-supertuxkart-gran-paradiso-island,paused,1,,收到终局,6,1100,1,177
+动作控制,SuperTuxKart,mc-supertuxkart-lighthouse,mc-supertuxkart-lighthouse,realtime,1,,收到终局,0,1100,1,1272
+动作控制,SuperTuxKart,mc-supertuxkart-lighthouse,mc-supertuxkart-lighthouse,paused,1,,收到终局,6,1100,1,169
+动作控制,SuperTuxKart,mc-supertuxkart-mines,mc-supertuxkart-mines,realtime,1,,收到终局,0,1100,1,1274
+动作控制,SuperTuxKart,mc-supertuxkart-mines,mc-supertuxkart-mines,paused,1,,收到终局,6,1100,1,168
+动作控制,SuperTuxKart,mc-supertuxkart-olivermath,mc-supertuxkart-olivermath,realtime,1,,收到终局,0,1100,1,1267
+动作控制,SuperTuxKart,mc-supertuxkart-olivermath,mc-supertuxkart-olivermath,paused,1,,收到终局,6,1100,1,151
+动作控制,SuperTuxKart,mc-supertuxkart-snowtuxpeak,mc-supertuxkart-snowtuxpeak,realtime,1,,收到终局,0,1100,1,1268
+动作控制,SuperTuxKart,mc-supertuxkart-snowtuxpeak,mc-supertuxkart-snowtuxpeak,paused,1,,收到终局,6,1100,1,162
+动作控制,SuperTuxKart,mc-supertuxkart-stk-enterprise,mc-supertuxkart-stk-enterprise,realtime,1,,收到终局,0,1100,1,1269
+动作控制,SuperTuxKart,mc-supertuxkart-stk-enterprise,mc-supertuxkart-stk-enterprise,paused,1,,收到终局,6,1100,1,177
+推理与规划,2048,rp-2048-match-1,rp-2048-match-1,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-1,rp-2048-match-1,paused,1,,收到终局,8,1100,1,
+推理与规划,2048,rp-2048-match-2,rp-2048-match-2,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-2,rp-2048-match-2,paused,1,,收到终局,8,1100,1,
+推理与规划,2048,rp-2048-match-3,rp-2048-match-3,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-3,rp-2048-match-3,paused,1,,收到终局,8,1100,1,
+推理与规划,2048,rp-2048-match-4,rp-2048-match-4,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-4,rp-2048-match-4,paused,1,,收到终局,8,1100,1,
+推理与规划,2048,rp-2048-match-5,rp-2048-match-5,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-5,rp-2048-match-5,paused,1,,收到终局,8,1100,1,
+推理与规划,2048,rp-2048-match-6,rp-2048-match-6,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-6,rp-2048-match-6,paused,1,,收到终局,8,1100,1,
+推理与规划,2048,rp-2048-match-7,rp-2048-match-7,realtime,1,,收到终局,0,1100,1,
+推理与规划,2048,rp-2048-match-7,rp-2048-match-7,paused,1,,收到终局,8,1100,1,
+推理与规划,密室逃脱,rp-escape-7,rp-escape-1 / rp-escape-2 / rp-escape-3 / rp-escape-4 / rp-escape-5 / rp-escape-6 / rp-escape-7,realtime,1,,收到终局,0,1100,1,
+推理与规划,密室逃脱,rp-escape-7,rp-escape-1 / rp-escape-2 / rp-escape-3 / rp-escape-4 / rp-escape-5 / rp-escape-6 / rp-escape-7,paused,1,,收到终局,10,1100,1,
+推理与规划,汉诺塔,rp-hanoi-3-disks,rp-hanoi-3-disks,realtime,1,,收到终局,0,1100,1,
+推理与规划,汉诺塔,rp-hanoi-3-disks,rp-hanoi-3-disks,paused,1,,收到终局,8,1100,1,
+推理与规划,汉诺塔,rp-hanoi-4-disks,rp-hanoi-4-disks,realtime,1,,收到终局,0,1100,1,
+推理与规划,汉诺塔,rp-hanoi-4-disks,rp-hanoi-4-disks,paused,1,,收到终局,8,1100,1,
+推理与规划,汉诺塔,rp-hanoi-bridge,rp-hanoi-bridge,realtime,1,,收到终局,0,1100,0,
+推理与规划,汉诺塔,rp-hanoi-bridge,rp-hanoi-bridge,paused,1,,收到终局,8,1100,0,
+推理与规划,关灯谜题,rp-lights-out-3x3-0001,rp-lights-out-3x3-0001,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-lights-out-3x3-0001,rp-lights-out-3x3-0001,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-lights-out-5x5-0001,rp-lights-out-5x5-0001,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-lights-out-5x5-0001,rp-lights-out-5x5-0001,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-lights-out-cross-11-pilot-v1,rp-lights-out-cross-11-pilot-v1,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-lights-out-cross-11-pilot-v1,rp-lights-out-cross-11-pilot-v1,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-lights-out-cross-14-pilot-v1,rp-lights-out-cross-14-pilot-v1,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-lights-out-cross-14-pilot-v1,rp-lights-out-cross-14-pilot-v1,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-lights-out-cross-8-pilot-v1,rp-lights-out-cross-8-pilot-v1,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-lights-out-cross-8-pilot-v1,rp-lights-out-cross-8-pilot-v1,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-lights-sealed,rp-lights-sealed,realtime,1,,收到终局,0,1100,0,
+推理与规划,关灯谜题,rp-lights-sealed,rp-lights-sealed,paused,1,,收到终局,8,1100,0,
+推理与规划,扫雷,rp-minesweeper-beginner-0001,rp-minesweeper-beginner-0001,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-minesweeper-beginner-0001,rp-minesweeper-beginner-0001,paused,1,,收到终局,8,1100,1,
+推理与规划,扫雷,rp-minesweeper-logic-14-pilot-v1,rp-minesweeper-logic-14-pilot-v1,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-minesweeper-logic-14-pilot-v1,rp-minesweeper-logic-14-pilot-v1,paused,1,,收到终局,8,1100,1,
+推理与规划,扫雷,rp-minesweeper-logic-18-pilot-v1,rp-minesweeper-logic-18-pilot-v1,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-minesweeper-logic-18-pilot-v1,rp-minesweeper-logic-18-pilot-v1,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-1,rp-v3-circuit-1,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-1,rp-v3-circuit-1,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-2,rp-v3-circuit-2,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-2,rp-v3-circuit-2,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-3,rp-v3-circuit-3,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-3,rp-v3-circuit-3,paused,1,,收到终局,8,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-4,rp-v3-circuit-4,realtime,1,,收到终局,0,1100,1,
+推理与规划,关灯谜题,rp-v3-circuit-4,rp-v3-circuit-4,paused,1,,收到终局,8,1100,1,
+推理与规划,扫雷,rp-v3-mine-1,rp-v3-mine-1,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-v3-mine-1,rp-v3-mine-1,paused,1,,收到终局,8,1100,1,
+推理与规划,扫雷,rp-v3-mine-2,rp-v3-mine-2,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-v3-mine-2,rp-v3-mine-2,paused,1,,收到终局,8,1100,1,
+推理与规划,扫雷,rp-v3-mine-3,rp-v3-mine-3,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-v3-mine-3,rp-v3-mine-3,paused,1,,收到终局,8,1100,1,
+推理与规划,扫雷,rp-v3-mine-4,rp-v3-mine-4,realtime,1,,收到终局,0,1100,1,
+推理与规划,扫雷,rp-v3-mine-4,rp-v3-mine-4,paused,1,,收到终局,8,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-detour,rp-v3-tower-detour,realtime,1,,收到终局,0,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-detour,rp-v3-tower-detour,paused,1,,收到终局,8,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-recover,rp-v3-tower-recover,realtime,1,,收到终局,0,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-recover,rp-v3-tower-recover,paused,1,,收到终局,8,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-relay,rp-v3-tower-relay,realtime,1,,收到终局,0,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-relay,rp-v3-tower-relay,paused,1,,收到终局,8,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-ring,rp-v3-tower-ring,realtime,1,,收到终局,0,1100,1,
+推理与规划,汉诺塔,rp-v3-tower-ring,rp-v3-tower-ring,paused,1,,收到终局,8,1100,1,
+响应速度,Aim Trainer 3D,rs-aim-easy-1,rs-aim-easy-1,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-easy-1,rs-aim-easy-1,paused,1,,收到终局,8,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-easy-3,rs-aim-easy-3,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-easy-3,rs-aim-easy-3,paused,1,,收到终局,8,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-easy-5,rs-aim-easy-5,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-easy-5,rs-aim-easy-5,paused,1,,收到终局,8,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-hard-1,rs-aim-hard-1,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-hard-1,rs-aim-hard-1,paused,1,,收到终局,8,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-hard-3,rs-aim-hard-3,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-hard-3,rs-aim-hard-3,paused,1,,收到终局,8,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-medium-1,rs-aim-medium-1,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-medium-1,rs-aim-medium-1,paused,1,,收到终局,8,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-medium-3,rs-aim-medium-3,realtime,1,,收到终局,0,2500,1,
+响应速度,Aim Trainer 3D,rs-aim-medium-3,rs-aim-medium-3,paused,1,,收到终局,8,2500,1,
+响应速度,GCompris,rs-drops-dice-2,rs-drops-dice-2,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-dice-2,rs-drops-dice-2,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-dice-4,rs-drops-dice-4,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-dice-4,rs-drops-dice-4,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-dice-6,rs-drops-dice-6,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-dice-6,rs-drops-dice-6,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-dice-7,rs-drops-dice-7,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-dice-7,rs-drops-dice-7,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-dice-8,rs-drops-dice-8,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-dice-8,rs-drops-dice-8,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-domino-2,rs-drops-domino-2,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-domino-2,rs-drops-domino-2,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-domino-4,rs-drops-domino-4,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-domino-4,rs-drops-domino-4,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-domino-6,rs-drops-domino-6,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-domino-6,rs-drops-domino-6,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-drops-domino-8,rs-drops-domino-8,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-drops-domino-8,rs-drops-domino-8,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-go,rs-go,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-go,rs-go,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-pair,rs-pair,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-pair,rs-pair,paused,1,,收到终局,2,2500,1,
+响应速度,QuestBox,rs-quest-counter,rs-quest-counter,realtime,1,,收到终局,0,2500,1,4019.5
+响应速度,QuestBox,rs-quest-counter,rs-quest-counter,paused,1,,收到终局,9,2500,1,366.4
+响应速度,QuestBox,rs-quest-double,rs-quest-double,realtime,1,,收到终局,0,2500,1,4121.6
+响应速度,QuestBox,rs-quest-double,rs-quest-double,paused,1,,收到终局,9,2500,1,333.6
+响应速度,QuestBox,rs-quest-guard,rs-quest-guard,realtime,1,,收到终局,0,2500,1,3989.1
+响应速度,QuestBox,rs-quest-guard,rs-quest-guard,paused,1,,收到终局,9,2500,1,418.1
+响应速度,QuestBox,rs-quest-inhibit,rs-quest-inhibit,realtime,1,,收到终局,0,2500,1,4348.3
+响应速度,QuestBox,rs-quest-inhibit,rs-quest-inhibit,paused,1,,收到终局,9,2500,1,342.0
+响应速度,QuestBox,rs-quest-jab,rs-quest-jab,realtime,1,,收到终局,0,2500,1,4303.1
+响应速度,QuestBox,rs-quest-jab,rs-quest-jab,paused,1,,收到终局,9,2500,1,280.1
+响应速度,QuestBox,rs-quest-slip,rs-quest-slip,realtime,1,,收到终局,0,2500,0,
+响应速度,QuestBox,rs-quest-slip,rs-quest-slip,paused,1,,收到终局,9,2500,1,282.6
+响应速度,QuestBox,rs-quest-stop,rs-quest-stop,realtime,1,,收到终局,0,2500,0,
+响应速度,QuestBox,rs-quest-stop,rs-quest-stop,paused,1,,收到终局,9,2500,1,376.0
+响应速度,GCompris,rs-reactnow-fish-1,rs-reactnow-fish-1,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-reactnow-fish-1,rs-reactnow-fish-1,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-reactnow-fish-2,rs-reactnow-fish-2,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-reactnow-fish-2,rs-reactnow-fish-2,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-reactnow-fish-3,rs-reactnow-fish-3,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-reactnow-fish-3,rs-reactnow-fish-3,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-reactnow-fish-4,rs-reactnow-fish-4,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-reactnow-fish-4,rs-reactnow-fish-4,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-reactnow-fish-5,rs-reactnow-fish-5,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-reactnow-fish-5,rs-reactnow-fish-5,paused,1,,收到终局,2,2500,1,
+响应速度,GCompris,rs-reactnow-fish-6,rs-reactnow-fish-6,realtime,1,,收到终局,0,2500,1,
+响应速度,GCompris,rs-reactnow-fish-6,rs-reactnow-fish-6,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-recover,rs-recover,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-recover,rs-recover,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-reflex-intercept,rs-reflex-intercept,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-reflex-intercept,rs-reflex-intercept,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-select,rs-select,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-select,rs-select,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-speed-doom-basic,rs-speed-doom-basic,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-speed-doom-basic,rs-speed-doom-basic,paused,1,,收到终局,2,2500,1,
+响应速度,ViZDoom,rs-speed-doom-simpler,rs-speed-doom-simpler,realtime,1,,收到终局,0,2500,1,
+响应速度,ViZDoom,rs-speed-doom-simpler,rs-speed-doom-simpler,paused,1,,收到终局,2,2500,1,

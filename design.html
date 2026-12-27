@@ -40,14 +40,19 @@
 </article>
 </div>
 <footer>
-<details id="score"><summary>A 组 RC4 · 如何计分与解锁</summary>
+<details id="score"><summary>A 组 RC4 · 环境时钟、计分与解锁</summary>
+<p><strong>主表默认实时</strong>　<code>--clock realtime</code>。任务卡随首帧下发，无准备期。模型思考时游戏按原生规则运行。响应速度包含推理、工具和通信耗时。</p>
+<p><strong>暂停对照</strong>　<code>--clock paused</code>。收到观测后自动停住，执行动作或结束时恢复，环境时限扣除冻结时长。每批两套执行器使用同一模式，模型不能切换。暂停结果单列，速度分不能代表真实反应速度。</p>
+<p><strong>原生推进</strong>　A 组 23 款游戏、170 题均支持两种模式。111 题实时驱动，59 题按输入或回合推进。后者即使使用实时模式也不会自动走棋、提交布局或操作手柄。</p>
+<p><strong>无模型检查</strong>　实时、暂停各 141 / 141 条路径收到终局。首轮 275 / 282，另 7 次游戏提前退出，复测后成功。每局提交一次操作，限时题等待宿主结算，其余请求结束。检查不代表模型通关或所有分支均已解锁。</p>
+<p>Factorio Demo 三次各等 2 秒，实时每次增加 119 个游戏刻，暂停每次增加 0 个。其他引擎仍须逐一核实内部计时。<a href="a-clock-paths.csv" download>下载双模式检查表 ↓</a>　<a href="dimensions.html?group=A">按游戏审查 ↗</a></p>
 <p><strong>候选范围</strong>　23 款游戏，170 项。Factorio Demo 仅有 5 关，仍缺 2 关。题量包含待接入场景，不能当作实机验收数。B 组与历史榜单沿用原版本。</p>
 <p><strong>基础分</strong>　Level 看原生通关，Match 看完整对局胜负，Skill 核对指定的操作，Mission 按独立节点判分。各项达标 1 分，否则 0 分。最多三试，首胜即停。</p>
-<p><strong>维度调整</strong>　响应速度取首试。每个正确目标按 1 / (1 + 秒数 / 3) 得分，漏答和错误计零，除以预定目标数。整局最多 90 秒，无准备或暂停。推理与规划试用基础分 / (1 + max(0, 累计调用数 − 1) / 500)。动作控制和知识应用保持基础分。</p>
+<p><strong>维度调整</strong>　响应速度取首试。每个正确目标按 1 / (1 + 秒数 / 3) 得分，漏答和错误计零，除以预定目标数。主表整局最多 90 秒，连续计时，原生终局优先。推理与规划试用基础分 / (1 + max(0, 累计调用数 − 1) / 500)。动作控制和知识应用保持基础分。</p>
 <p><strong>逐题等权</strong>　维度分或 A 组分 = 100 × 范围内单题分之和 / 该范围计划题量。缺证须复验，未冻结不发布正式成绩。<a href="rc4-A.json" download>下载 A 组判分清单 ↓</a></p>
 <p><strong>每题一个主维度。</strong> 视觉空间、非视觉感知、语言与情境、学习与记忆、推理与规划、知识应用、动作控制、响应速度。A 组每款只用一种题型。Skill 不另算总分，也不重复计入多个维度。</p>
 <p><strong>按证据归类。</strong> 例如记住封存订单考学习与记忆，交替出拳考动作控制。只有完成任务确实依赖声音、振动或姿态信号，且通过信号遮蔽对照与判据验收，才考虑计入非视觉感知。RC2 已验收听觉任务，触觉、动觉与嗅觉未测，调试题与代理向量不能填分。</p>
-<p><strong>新链的计分约定。</strong> Mission 必须通过父题才开放子题。继承同一份已验证的父状态，失败只阻断自己的后续分支。父题只计一次，父题合法失败后未解锁的子题记零，环境异常则等待补跑。展示有效题数、计划数和未解锁数，覆盖不全不发布整套正式总分。关卡序号、对局档位与树深均不作分数权重。</p>
+<p><strong>A 组 Mission</strong>　每条分支从根独立开局，同一路径内通过父题后再继续。共享节点按各路径等权平均，每个 ID 只计一次。前置失败后未解锁的节点记零，环境异常单独补跑。展示有效题数、计划数和未解锁数，覆盖不全不发布整套正式总分。关卡序号、对局档位与树深均不作分数权重。</p>
 <p>此页展示工程设计与现有目录的对应关系。模拟解锁只在本页生效，旧实验仍按各自版本独立运行与计分。<a href="design-examples.json">查看四例的节点定义 ↗</a></p>
 </details>
 <details><summary>数据下载与旧版索引</summary>
@@ -56,4 +61,4 @@
 </footer></main>
 <link rel="stylesheet" href="review.css?v=liveb970e68">
 <script src="review.js?v=rc4r1"></script>
-<script>function scoreView(){if(location.hash==="#score"){const box=document.getElementById("score");box.open=true;box.scrollIntoView();}}addEventListener("hashchange",scoreView);addEventListener("load",scoreView)</script><script src="group-a.js?v=rc4r1"></script><script src="rc2.js?v=rc4r1"></script><script src="design-ui.js?v=rc4r1"></script></html>
+<script>function scoreView(){if(location.hash==="#score"){const box=document.getElementById("score");box.open=true;box.scrollIntoView();}}addEventListener("hashchange",scoreView);addEventListener("load",scoreView)</script><script src="group-a.js?v=clock640b3a5"></script><script src="rc2.js?v=clock640b3a5"></script><script src="design-ui.js?v=rc4r1"></script></html>

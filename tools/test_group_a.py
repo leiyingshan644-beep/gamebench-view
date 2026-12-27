@@ -26,3 +26,27 @@ class GroupA(unittest.TestCase):
             self.assertEqual(t['verified'],bool(t['example']))
         self.assertFalse(a['release'])
         self.assertEqual(len(a['commit']),40)
+
+    def test_clock_routes(self):
+        with (ROOT/'a-clock-paths.csv').open(encoding='utf-8-sig') as f:
+            rows=list(csv.DictReader(f))
+        tasks={t['id']:t for t in json.loads((ROOT/'rc4-A.json').read_text())['tasks']}
+        self.assertEqual(len(rows),282)
+        leaves=set(tasks)-{t['parent'] for t in tasks.values()}
+        self.assertEqual(len(leaves),141)
+        expected={(k,m) for k in leaves for m in ('paused','realtime')}
+        self.assertEqual({(r['路径终点'],r['时钟模式']) for r in rows},expected)
+        self.assertEqual(sum(int(r['测试次数'])>1 for r in rows),7)
+        for r in rows:
+            self.assertEqual(r['最终状态'],'收到终局')
+            self.assertEqual(int(r['暂停进程数'])>0,r['时钟模式']=='paused')
+            parent=None
+            for k in r['该局任务ID（不代表已解锁）'].split(' / '):
+                self.assertEqual(tasks[k]['parent'],parent)
+                self.assertEqual(tasks[k]['game'],r['游戏'])
+                parent=k
+            self.assertEqual(parent,r['路径终点'])
+        design=(ROOT/'design.html').read_text()
+        for text in ['--clock realtime','--clock paused','a-clock-paths.csv','141 / 141','7 次']:
+            self.assertIn(text,design)
+        self.assertIn('design.html#score',(ROOT/'dimensions.html').read_text())

@@ -1,4 +1,16 @@
 'use strict';
+// A-clock-switch 640b3a5. Keep the frozen task cards separate from runner settings.
+function groupAClock(game){
+  const step={
+    '2048':'棋盘按合法输入更新','汉诺塔':'棋盘按合法输入更新',
+    '关灯谜题':'棋盘按合法输入更新','扫雷':'棋盘按合法输入更新',
+    '密室逃脱':'每个有效 XR 输入推进 100 毫秒','韦诺之战':'按游戏回合推进',
+    'shapez Demo':'提交布局与生产秒数后推进','Mindustry':'提交布局后按波次结算'
+  };
+  return Object.hasOwn(step,game)?'输入驱动 · '+step[game]+'。实时模式也不会自动操作。':
+    '实时驱动 · 主表推理期间按游戏原生规则运行。';
+}
+
 // Compose the new A cards with the untouched B rows. RC3 experiments keep their old IDs.
 async function groupA(data) {
   const res=await fetch('rc4-A.json?v=rc4r1');
@@ -42,7 +54,7 @@ async function groupA(data) {
   for(const c of Object.values(classes)){
     if(!c.games.some(g=>g.game===c.default))c.default=c.games[0].game;
   }
-  classes.Mission.description='先完成父节点，在同一局继续或由同一玩家恢复父存档。每个节点只计一次。';
+  classes.Mission.description='A 组各分支从根独立开局，同一路径内先完成父节点再继续。共享节点按各路径平均，每题只计一次。B 组沿用 RC3。';
   rows.push(...b);
   if(b.length!==82||games.size!==23||new Set(rows.map(t=>t.id)).size!==252)throw Error('分组数据异常');
   return {...data,version:'A 组 RC4 · B 组 RC3',catalog:'rc4',plan,rows,games:new Set(rows.map(t=>t.game)).size,
@@ -63,6 +75,10 @@ function currentExample(t,open){
     if(!v)continue;
     const row=add(body,'p','');add(row,'strong',k+'　');add(row,'span',v);
   }
-  add(body,'p','新版尚无模型盲测成绩。工程验证和过往实验均不计入本版分数。','review-meta');
+  const clock=add(body,'p','','review-meta');
+  add(clock,'strong','环境时钟　');
+  add(clock,'span',groupAClock(t.game)+' 推理暂停仅用于独立对照。');
+  add(clock,'a',' 时钟验收与计分 ↗').href='design.html#score';
+  add(body,'p','以上为默认主表规则。工程检查与模型通关分开记录。','review-meta');
   return box;
 }

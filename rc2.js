@@ -61,7 +61,7 @@ const rc2 = (() => {
     if(d){
       const caption=document.createElement('span');
       caption.textContent=d.archive?(d.archivedTask?'此题不在本轮审查中，保留原判据与记录。':'235 主表候选 · 6 补充仿真 · 2 依赖分支'):
-        d.games+' 款游戏 · A 组正例 '+d.plan.tasks.filter(t=>t.verified).length+' / 170，待盲测 · B 组 82 题沿用旧版';
+        d.games+' 款游戏 · A 组正例 '+d.plan.tasks.filter(t=>t.verified).length+' / 170 · B 组 82 题沿用旧版';
       el.append(caption);
       if(d.archive){
         link('返回单维审查',legacy);
@@ -70,7 +70,7 @@ const rc2 = (() => {
           if(!url.search&&!url.pathname.endsWith('dimensions.html'))a.href+='?batch=archive';
         }
       }else{
-        link('计分说明 ↗','design.html#score');
+        link('A 组时钟与计分 ↗','design.html#score');
         link('A / B 审查表 ↗','dimensions.html');
         link('原始存档',legacy+'?batch=archive');
       }
