@@ -1,228 +1,164 @@
 \clearpage
-\section{External Harnesses by Model, Reasoning Setting and Clock}\label{sec:external-grid}
-\begin{table}[!ht]
-\centering
-\caption{\textbf{Planned scores by ability (0--100), panel A.} Each model uses four controllers. I and II refer to the two settings printed below the model name. R runs in real time. P pauses the environment during inference. Dashes mark pending scores.}\label{tab:external-grid}
-\begingroup
-\fontsize{8}{9.25}\selectfont
-\setlength{\tabcolsep}{1.2pt}
-\renewcommand{\arraystretch}{1.045}
-\definecolor{mxink}{HTML}{234A65}
-\definecolor{mxlight}{HTML}{EDF3F7}
-\definecolor{mxrule}{HTML}{6A7D8B}
-\newcommand{\mxpair}{\multicolumn{2}{c}{\scriptsize I} & \multicolumn{2}{c}{\scriptsize II}}
-\newcommand{\mxrp}{R & P & R & P}
-\newcommand{\mxd}{\textcolor[HTML]{8F9DA8}{\textendash}}
-\newcommand{\mxempty}{\textcolor[HTML]{77818B}{$\emptyset$}}
-\newcommand{\mxblock}{\mxd & \mxd & \mxd & \mxd}
-\newcommand{\mxblank}{\mxempty & \mxempty & \mxempty & \mxempty}
-\newcommand{\mxlast}{\mxblock}
-\newcommand{\mxrow}[3]{#1 & \textcolor{mxrule}{#2} & #3 & \mxblock & \mxblock & \mxblock & \mxlast \\}
+\section{Game Controllers Across Thirteen Vision-Language Models}\label{sec:external-grid}
 
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcl*{4}{cccc}@{}}
-\toprule
-\rowcolor{mxlight}\multicolumn{3}{l}{\color{mxink}\bfseries A / RC4} & \multicolumn{4}{c}{\bfseries Response speed (36)} & \multicolumn{4}{c}{\bfseries Motor control (42)} & \multicolumn{4}{c}{\bfseries Reasoning (38)} & \multicolumn{4}{c}{\bfseries Knowledge (54)}\\
-\cmidrule(lr){4-7}\cmidrule(lr){8-11}\cmidrule(lr){12-15}\cmidrule(lr){16-19}
-& & & \mxpair & \mxpair & \mxpair & \mxpair\\
-\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17}\cmidrule(lr){18-19}
-Model & Type & Harness & \mxrp & \mxrp & \mxrp & \mxrp\\
-\midrule
-\mxrow{\textbf{Qwen3.8 Flash}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize false / true}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{GPT-6.1 Terra}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize none / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{GPT-6 Luna}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize none / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{Qwen3-VL-Plus}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize false / true}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{GLM-4.6V}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize disabled / enabled}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{Claude Haiku 5.5}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{Kimi K3.2 Flash}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{Gemini 3.5 Flash-Lite}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize minimal / high}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{GPT-6.2 Sol}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\midrule
-\mxrow{\textbf{Claude Sonnet 5.5}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
-\bottomrule
-\end{tabular*}
-\endgroup
-\par\medskip
-\begin{minipage}{\linewidth}\small
-\textbf{Controllers.} V uses turn-based visual decisions, S streams commands, C executes code and M runs concurrent controllers. GameStation uses Pure GUI and smolagents uses CodeAgent. Each task contributes once.\par\smallskip
-\textbf{Panel A.} Score 170 tasks across 141 paths. Run I/R first for all 40 pairs. Complete the other three conditions first for Qwen3.8 Flash and GPT-6.1 Terra. P is diagnostic only for response speed. Keep auxiliary settings fixed.
-\end{minipage}
-\end{table}
-\clearpage
-\noindent\textbf{Appendix F. External harnesses by model, reasoning setting and clock (continued)}
-\par\smallskip
 \begin{table}[!ht]
 \centering
-\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{Panel B, candidate tasks.} I and II are model-specific reasoning settings. R is real time and P pauses during inference. Dashes mark pending scores. $\emptyset$ marks abilities without eligible tasks.}
+\caption{\textbf{Panel A. Matched game controller comparison.} We plan one real-time first attempt per path. Each cell reports the mean task score on a 0--100 scale. Parentheses give task counts. $N$ counts paired valid tasks. Dashes indicate pending measurements.}\label{tab:external-grid}
 \begingroup
-\fontsize{8}{9.25}\selectfont
-\setlength{\tabcolsep}{1.2pt}
-\renewcommand{\arraystretch}{1.045}
-\definecolor{mxink}{HTML}{234A65}
-\definecolor{mxlight}{HTML}{EDF3F7}
-\definecolor{mxrule}{HTML}{6A7D8B}
-\newcommand{\mxpair}{\multicolumn{2}{c}{\scriptsize I} & \multicolumn{2}{c}{\scriptsize II}}
-\newcommand{\mxrp}{R & P & R & P}
-\newcommand{\mxd}{\textcolor[HTML]{8F9DA8}{\textendash}}
-\newcommand{\mxempty}{\textcolor[HTML]{77818B}{$\emptyset$}}
-\newcommand{\mxblock}{\mxd & \mxd & \mxd & \mxd}
-\newcommand{\mxblank}{\mxempty & \mxempty & \mxempty & \mxempty}
-\newcommand{\mxlast}{\mxblock}
-\newcommand{\mxrow}[3]{#1 & \textcolor{mxrule}{#2} & #3 & \mxblock & \mxblock & \mxblock & \mxlast \\}
-\renewcommand{\mxlast}{\mxblank}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcl*{4}{cccc}@{}}
+\fontsize{9}{10}\selectfont
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.38}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrrr@{}}
 \toprule
-\rowcolor{mxlight}\multicolumn{3}{l}{\color{mxink}\bfseries B / Under review} & \multicolumn{4}{c}{\bfseries Visuospatial (54)} & \multicolumn{4}{c}{\bfseries Language (20)} & \multicolumn{4}{c}{\bfseries Learning (8)} & \multicolumn{4}{c}{\bfseries Nonvisual (0)}\\
-\cmidrule(lr){4-7}\cmidrule(lr){8-11}\cmidrule(lr){12-15}\cmidrule(lr){16-19}
-& & & \mxpair & \mxpair & \mxpair & \mxpair\\
-\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17}\cmidrule(lr){18-19}
-Model & Type & Harness & \mxrp & \mxrp & \mxrp & \mxrp\\
+\rowcolor[HTML]{ECF3F7}\textbf{Model} & Setting & Controller & Speed (36) & Motor (42) & Planning (38) & Knowledge (54) & $N$\\
 \midrule
-\mxrow{\textbf{Qwen3.8 Flash}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize false / true}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{Qwen3.8 Flash} & false & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{GPT-6.1 Terra}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize none / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{GPT-6 Luna} & none & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{GPT-6 Luna}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize none / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{GPT-6.1 Terra} & none & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{Qwen3-VL-Plus}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize false / true}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{GPT-6.3 Astra} & low & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{GLM-4.6V}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize disabled / enabled}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{Claude Haiku 5.5} & low & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{Claude Haiku 5.5}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{Gemini 3.5 Flash-Lite} & minimal & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{Kimi K3.2 Flash}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{GLM-4.6V} & disabled & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{Gemini 3.5 Flash-Lite}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize minimal / high}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{Kimi K3.2 Flash} & low & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{GPT-6.2 Sol}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{DeepSeek V4.1 Flash} & disabled & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \midrule
-\mxrow{\textbf{Claude Sonnet 5.5}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}
-\mxrow{\scriptsize low / medium}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}
-\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}
-\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}
+\textbf{Doubao Seed 2.0 Lite} & pending & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
+\midrule
+\textbf{Hunyuan Hy4} & pending & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
+\midrule
+\textbf{MiMo V2.6 Flash} & pending & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
+\midrule
+\textbf{MiniMax M3.1 Flash} & pending & GameStation Pure GUI & -- & -- & -- & -- & --\\
+ &  & ViCoR Full & -- & -- & -- & -- & --\\
 \bottomrule
 \end{tabular*}
 \endgroup
-\par\medskip
-\begin{minipage}{\linewidth}\small
-\textbf{Controllers.} V uses turn-based visual decisions, S streams commands, C executes code and M runs concurrent controllers. GameStation uses Pure GUI and smolagents uses CodeAgent. Each task contributes once.\par\smallskip
-\textbf{Panel B.} The RC3 review snapshot contains 82 candidates. Freeze eligible tasks before running. Low effort may still involve reasoning. Do not equate it with disabled thinking or impute missing scores as zero.
-\end{minipage}
 \end{table}
+
+\noindent\textbf{Controllers.} We use the public \href{https://github.com/xrose3159/GameStation}{GameStation Pure GUI} interface with recent images and physical actions. The full GSH system in the paper has a different tool contract. \href{https://arxiv.org/abs/2611.18723}{ViCoR Full} pairs a deliberative controller with a visual reflex branch. Both roles must use the model assigned to that row. All branches share one call budget.\par\medskip
+\noindent\textbf{Conditions.} The setting column records the proposed primary reasoning parameter. Low effort may still involve reasoning. Resolve every pending setting before evaluation. Fix the model snapshot, start state, public instructions, available devices and real-time clock across each pair. Reject privileged state access.\par\medskip
+\noindent\textbf{Workload.} The A-RC4 catalog maps 170 tasks to 141 paths. Each of the 26 configurations runs the same paths, for 3,666 scheduled episodes. A shared node is averaged across its branches and counted once. Report coverage by controller as well as paired differences on common valid tasks.
 \clearpage
-\section{Skydive as a Desktop Product}\label{sec:sky}
+\noindent\textbf{Appendix F. Game controllers across thirteen vision-language models (continued)}
+
+\begin{table}[!ht]
+\centering
+\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{Panel B. Candidate tasks under review.} The 82 candidates await acceptance. $\emptyset$ denotes an empty task pool. Unmeasured outcomes remain blank in the data export.}
+\begingroup
+\fontsize{9}{10}\selectfont
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.38}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrrr@{}}
+\toprule
+\rowcolor[HTML]{ECF3F7}\textbf{Model} & Setting & Controller & Spatial (54) & Language (20) & Memory (8) & Nonvisual (0) & $N$\\
+\midrule
+\textbf{Qwen3.8 Flash} & false & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{GPT-6 Luna} & none & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{GPT-6.1 Terra} & none & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{GPT-6.3 Astra} & low & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{Claude Haiku 5.5} & low & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{Gemini 3.5 Flash-Lite} & minimal & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{GLM-4.6V} & disabled & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{Kimi K3.2 Flash} & low & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{DeepSeek V4.1 Flash} & disabled & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{Doubao Seed 2.0 Lite} & pending & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{Hunyuan Hy4} & pending & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{MiMo V2.6 Flash} & pending & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\midrule
+\textbf{MiniMax M3.1 Flash} & pending & GameStation Pure GUI & -- & -- & -- & $\emptyset$ & --\\
+ &  & ViCoR Full & -- & -- & -- & $\emptyset$ & --\\
+\bottomrule
+\end{tabular*}
+\endgroup
+\end{table}
+
+\noindent\textbf{Controllers.} We use the public \href{https://github.com/xrose3159/GameStation}{GameStation Pure GUI} interface with recent images and physical actions. The full GSH system in the paper has a different tool contract. \href{https://arxiv.org/abs/2611.18723}{ViCoR Full} pairs a deliberative controller with a visual reflex branch. Both roles must use the model assigned to that row. All branches share one call budget.\par\medskip
+\noindent\textbf{Conditions.} The setting column records the proposed primary reasoning parameter. Low effort may still involve reasoning. Resolve every pending setting before evaluation. Fix the model snapshot, start state, public instructions, available devices and real-time clock across each pair. Reject privileged state access.\par\medskip
+\noindent\textbf{Eligibility.} Freeze the B catalog separately. No nonvisual measurement is planned until a task requires a nonvisual signal and passes the evidence audit. Do not pool incompatible task revisions, unsupported devices or missing observations into an overall score.
+\clearpage
+\section{Full-Duplex Study with Freefall and Skydive}\label{sec:sky}
 \noindent
-\href{https://arxiv.org/pdf/2612.40075}{QuickGameBench} evaluates GPT-6.1 Terra both through Codex and through the live desktop interface of \href{https://openai.com/index/meet-skydive/}{OpenAI Skydive}. We follow this distinction and compare the product with the four Terra configurations already scheduled in Table~\ref{tab:external-grid}. Native screen capture, tool execution, reasoning settings and internal budgets may differ.
+Run \href{https://github.com/walidboulanouar/freefall}{Freefall} with GPT-6.1 Terra at reasoning effort \texttt{none}. Evaluate \href{https://openai.com/index/meet-skydive/}{OpenAI Skydive} through the official desktop product. Record its build, input permissions and actual model label. A shared model name does not guarantee identical weights, inference settings or tools. If the backbone cannot be verified, limit conclusions to product-level differences.
 
 \begin{table}[!ht]
-\caption{\textbf{Skydive product comparison, planned.} Scores are mean first-attempt task scores (0--100) on the same initial states in real time. $N$ is the number of tasks with valid evidence for all five systems. Parentheses give candidate pool sizes. A dash means pending. $\emptyset$ denotes an empty pool.}
+\caption{\textbf{Planned first-attempt scores and interaction checks.} $N$ counts tasks with valid evidence for both systems. Compute both scores on that intersection. $\Delta$ is Freefall minus Skydive in points. Dashes indicate pending measurements. $\emptyset$ indicates no eligible tasks.}
 \label{tab:skydive}
 \centering\small
 \begingroup
-\renewcommand{\arraystretch}{1.35}
-\setlength{\tabcolsep}{3pt}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\renewcommand{\arraystretch}{1.42}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
-& & \textbf{Product} & \multicolumn{4}{c}{\textbf{GPT-6.1 Terra API, setting I, real time}}\\
-\cmidrule(lr){3-3}\cmidrule(lr){4-7}
-Ability & $N$ & Skydive & GameStation & Freefall & smolagents & ViCoR\\
+Ability & Pool & $N$ & Freefall & Skydive & $\Delta$\\
 \midrule
-\rowcolor[HTML]{ECF3F7}\multicolumn{7}{l}{\textbf{A / RC4}}\\
-Response speed (36) & -- & -- & -- & -- & -- & --\\
-Motor control (42) & -- & -- & -- & -- & -- & --\\
-Reasoning and planning (38) & -- & -- & -- & -- & -- & --\\
-Knowledge application (54) & -- & -- & -- & -- & -- & --\\
-\rowcolor[HTML]{ECF3F7}\multicolumn{7}{l}{\textbf{B / Under review}}\\
-Visuospatial (54) & -- & -- & -- & -- & -- & --\\
-Language and context (20) & -- & -- & -- & -- & -- & --\\
-Learning and memory (8) & -- & -- & -- & -- & -- & --\\
-Nonvisual perception (0) & 0 & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\rowcolor[HTML]{ECF3F7}\multicolumn{6}{l}{\textbf{A / RC4}}\\
+Response speed & 36 & -- & -- & -- & --\\
+Motor control & 42 & -- & -- & -- & --\\
+Reasoning and planning & 38 & -- & -- & -- & --\\
+Knowledge application & 54 & -- & -- & -- & --\\
+\rowcolor[HTML]{ECF3F7}\multicolumn{6}{l}{\textbf{B / Under review}}\\
+Visuospatial & 54 & -- & -- & -- & --\\
+Language and context & 20 & -- & -- & -- & --\\
+Learning and memory & 8 & -- & -- & -- & --\\
+Nonvisual perception & 0 & 0 & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\midrule
+\multicolumn{3}{l}{\textbf{Interaction checks}} & Freefall & Skydive & Unit\\
+\midrule
+\multicolumn{3}{l}{New input received during execution} & -- & -- & yes/no\\
+\multicolumn{3}{l}{Stale actions suppressed after interruption} & -- & -- & yes/no\\
+\multicolumn{3}{l}{Median time to first effective action} & -- & -- & ms\\
+\multicolumn{3}{l}{Median time to terminal event} & -- & -- & s\\
 \bottomrule
 \end{tabular*}
 \endgroup
 \end{table}
 
-\noindent\textbf{Matching.} Before scoring, verify the product build, available devices and model label. Use a single written task card, no coaching, clean memory, identical starts, common time limits and the same terminal evidence. Report excluded tasks, missing traces and end-to-end time. Do not copy full-set averages into this table. Recompute the four reference scores on the exact intersection. If the product model cannot be verified, label it unknown. Never infer internal tokens or cost from wall time.
+\noindent\textbf{Matched trials.} The A panel schedules up to 141 paths per system. Audit the compatible subset before scoring. Start each attempt with clean memory, a single written task card and the same real-time limit. Use the same initial conditions and terminal evidence. Report excluded games, missing traces and valid failures separately. Do not import scores from Table~\ref{tab:external-grid}.
 
 \medskip
-\noindent\textbf{Why these APIs?} We use several settings to prevent a single vendor or inference budget from dominating the controller comparison. The following studies motivate endpoint selection. Their published scores are not imported.
-\par\medskip
-\begingroup\small
-\renewcommand{\arraystretch}{1.3}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{0.22\linewidth}p{0.42\linewidth}p{0.28\linewidth}@{}}
-\toprule
-Study & Examples evaluated in the study & Use in this design\\
-\midrule
-\href{https://arxiv.org/abs/2612.40075}{QuickGameBench} & GPT-6 Luna, 6.1 Terra, 6.2 Sol, 6.3 Astra, Claude Haiku and Sonnet 5.5 & Five shared models and a separate product comparison.\\
-\href{https://arxiv.org/abs/2604.07429}{GameWorld} & GLM-4.6V, Qwen3-VL-Plus, Kimi K2.5, Gemini 3 Flash Preview and Seed-1.8 & Two shared models. Kimi K3.2 Flash updates the Kimi family.\\
-\href{https://arxiv.org/abs/2608.18307}{ComponentBench} & GPT-5.4, GPT-5 mini, Gemini 3.1 Flash-Lite and UI-TARS-1.5-7B & Include a newer Flash-Lite endpoint and freeze input devices.\\
-\href{https://arxiv.org/abs/2611.00191}{MemU-Bench} & GPT-5.5, Gemini 3.1 Pro and Qwen3.5-397B-A17B & Control initial memory and history access.\\
-\bottomrule
-\end{tabular*}
-\endgroup
-\par\medskip
-\noindent Qwen3.8 Flash provides continuity with the pilot. Matching a model name does not establish an identical checkpoint. Record the resolved model version and validate reasoning controls before running each pair.
+\noindent\textbf{Duplex validation.} In separate practice episodes, timestamp observation delivery during an ongoing action and test cancellation of a pending action after a controlled interruption. Do not inject extra instructions into scored trials. Streaming output alone cannot establish concurrent input handling. Distinguish externally observed behavior from instrumented events. Mark unobservable internals unknown.
+
+\medskip
+\noindent\textbf{Interpretation.} As in \href{https://arxiv.org/pdf/2612.40075}{QuickGameBench}, native video and input pipelines can change performance. Report both the task outcomes and the interaction checks. Never infer a product's internal tokens, model latency or cost from wall time.

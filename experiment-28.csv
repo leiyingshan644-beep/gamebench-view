@@ -1,0 +1,29 @@
+﻿实验组,厂商,模型,API,控制器,推理设置,环境时钟,尝试,范围,计划路径,计费说明
+M01,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,enable_thinking=false,realtime,首试,A-RC4,141,API
+M02,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,enable_thinking=false,realtime,首试,A-RC4,141,API
+M03,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,reasoning.effort=none,realtime,首试,A-RC4,141,API
+M04,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,reasoning.effort=none,realtime,首试,A-RC4,141,API
+M05,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,reasoning.effort=none,realtime,首试,A-RC4,141,API
+M06,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,reasoning.effort=none,realtime,首试,A-RC4,141,API
+M07,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,reasoning.effort=low,realtime,首试,A-RC4,141,API
+M08,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,reasoning.effort=low,realtime,首试,A-RC4,141,API
+M09,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,output_config.effort=low,realtime,首试,A-RC4,141,API
+M10,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,output_config.effort=low,realtime,首试,A-RC4,141,API
+M11,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking_level=minimal,realtime,首试,A-RC4,141,API
+M12,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking_level=minimal,realtime,首试,A-RC4,141,API
+M13,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking.type=disabled,realtime,首试,A-RC4,141,API
+M14,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking.type=disabled,realtime,首试,A-RC4,141,API
+M15,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,reasoning_effort=low,realtime,首试,A-RC4,141,API
+M16,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,reasoning_effort=low,realtime,首试,A-RC4,141,API
+M17,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking.type=disabled,realtime,首试,A-RC4,141,API
+M18,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking.type=disabled,realtime,首试,A-RC4,141,API
+M19,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,平台默认，待验,realtime,首试,A-RC4,141,API
+M20,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,平台默认，待验,realtime,首试,A-RC4,141,API
+M21,腾讯,混元 Hy4,hy4,GameStation Pure GUI,平台默认，待验,realtime,首试,A-RC4,141,API
+M22,腾讯,混元 Hy4,hy4,ViCoR Full,平台默认，待验,realtime,首试,A-RC4,141,API
+M23,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,平台默认，待验,realtime,首试,A-RC4,141,API
+M24,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,平台默认，待验,realtime,首试,A-RC4,141,API
+M25,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,平台默认，待验,realtime,首试,A-RC4,141,API
+M26,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,平台默认，待验,realtime,首试,A-RC4,141,API
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,reasoning.effort=none,realtime,首试,A-RC4,141,API
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生，待核,realtime,首试,A-RC4,141,原生产品单列
