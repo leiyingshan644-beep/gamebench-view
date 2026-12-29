@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>外部 Harness 实验明细 · GUA-Bench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e151c;color:#ecf3fa;font:15px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}a{color:#8ce5c5;text-decoration:none}a:hover{text-decoration:underline}main,nav{width:min(1420px,94%);margin:auto}nav,.line,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #293845}nav{padding:16px 0;gap:24px}nav b{font-size:21px;margin-right:auto}main{padding:34px 0 65px}.line{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,34px);line-height:1.28;letter-spacing:-.02em}h2{font-size:21px}p,small,summary,.dim{color:#afc2d3}p{margin-top:8px}small{font-size:13px}section{margin-top:32px}.wrap{overflow:auto;border:1px solid #324350;background:#131e28;border-radius:12px;margin:12px 0}table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;white-space:nowrap}td,th{padding:10px 12px;text-align:right;border-bottom:1px solid #283845}th{background:#1b2b38;color:#c1d4e4;font-size:13px}tr:last-child td{border-bottom:0}td:first-child,th:first-child{text-align:left}tbody tr:hover td{background:#1a3038}button,input,select{font:inherit;color:inherit;background:#131e28;border:1px solid #364d5d;border-radius:7px;padding:6px 12px}button{cursor:pointer}button[aria-pressed=true]{background:#21453f;border-color:#76debf;color:#a8ffdf}.tabs{gap:6px}.matrix td,.matrix th{padding:7px 8px;text-align:center;min-width:36px}.matrix td:first-child,.matrix th:first-child{position:sticky;left:0;text-align:left;background:#162430;z-index:1}.matrix tr:first-child th:not(:first-child){color:#a7ead6;font-size:15px;padding:11px 6px}.matrix .border{border-left:1px solid #405463}.matrix tr:nth-child(odd) td{border-bottom:1px solid #22323f}.matrix tr:nth-child(8) td{border-bottom:2px solid #628da5}.matrix .weak{color:#8095a6}.matrix .na{color:#e2b778;background:#29262255}.matrix td:nth-child(2){text-align:left;min-width:155px}.matrix td:first-child{color:#b0c9df}.matrix sup{color:#8ce5c5}.matrix tr:nth-child(2) th{font-size:12px}code{color:#95ccf6}ul{padding-left:20px}.hlist td{text-align:left}.hlist td:last-child{white-space:normal;min-width:286px}.hlist th{text-align:left}.pill{color:#9ceac8;margin-right:8px;font-size:12px}.num{color:#97ebca;font-weight:650}.controls{display:flex;gap:16px;flex-wrap:wrap;margin:15px 0}.controls label{color:#b2c7d7;font-size:13px}.controls input,.controls select{display:block;width:120px;margin-top:3px;color:#eff8ff}.controls select{width:auto}.controls input:invalid{border-color:orange}#quote{background:#13232f;padding:20px;border-radius:12px;border:1px solid #324350}.rates input{width:82px;padding:3px 6px;text-align:right}details{margin-top:14px}summary{cursor:pointer}#cost{border-top:1px solid #385264;padding-top:24px}.bar{color:#8ce5c5;font-size:13px;letter-spacing:.08em;margin-bottom:8px}@media(max-width:680px){nav{gap:14px;font-size:13px}nav b{font-size:16px}main{padding:22px 0 40px}table{font-size:13px}.matrix td:first-child,.matrix th:first-child{position:static}.matrix td:nth-child(2){position:sticky;left:0;background:#162430;min-width:123px}section{margin-top:22px}button{font-size:13px;padding:5px 8px}.controls{gap:10px}p,small{font-size:13px}.line{gap:8px}}
+</style></head>
+<body><header><nav><b>GUA-Bench</b><a href="paper.html#p12">论文附录 F ↗</a><a href="external-matrix.csv" download>下载明细 CSV ↓</a></nav></header>
+<main><div class="bar">附录 F　/　表 7　·　候选方案</div>
+<h1>外部 Harness 实验明细</h1>
+<p>固定任务和设备，在同一模型内比较控制方式。2 个 API × 8 个 Harness × 2 档思考 × 2 种环境时钟，共 64 组条件。一次运行可同时产出多个维度的成绩。</p>
+<section><div class="line"><div class="tabs" id="group"><button>A 组 · 170 题</button><button>B 组 · 82 题待审</button></div><div class="tabs" id="scope"><button>全部 8 款</button><button>首批 4 款</button></div></div>
+<div class="wrap"><table class="matrix" id="matrix" aria-label="按模型、控制器和能力分组的预计实验"></table></div>
+<p id="foot"></p>
+<small>— 待测　∅ 无题　·　每题等权，先合并同一任务的分支再算维度均值。仅实时列用于正式响应速度，暂停列只作对照。全表仅列计划，未沿用历史得分。</small></section>
+<section><h2>四类架构 · 每类先验证一款</h2>
+<div class="wrap"><table class="hlist"><thead><tr><th>类别</th><th>候选实现与来源</th><th>轮次</th><th>接入审查</th></tr></thead><tbody id="hrows"></tbody></table></div>
+<p>候选名单尚未冻结。ViCoR、AutoPILOT 目前按论文方案列入，需核验代码和复现条件。所有模型角色使用同一 API，规划、定位、反射共享每局 500 次调用预算。只能通过公共设备交互。游戏与任务卡同步开始。若必须额外使用固定模型或提前写程序，单列系统对照。</p>
+<p><a href="https://github.com/GVCLab/Coding4Games">Coding4Games</a> 的原协议先开发再冻结玩家，留作独立编程实验。<a href="https://github.com/bytedance/UI-TARS-desktop">UI-TARS Desktop</a> 和 <a href="https://github.com/BAAI-Agents/Cradle">Cradle</a> 是替补，分别先核验模型可替换性及游戏专属技能。</p></section>
+<section><h2>模型开关与对照口径</h2><p><a href="https://help.aliyun.com/zh/model-studio/qwen3-8-flash">Qwen3.8 Flash</a> 采用 <code>enable_thinking=false / true</code>。<a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra">GPT-6.1 Terra</a> 采用 <code>reasoning.effort=none / medium</code>。两家单独做开关对照，不能假设开启后用量相同。思考开关只改变主决策模型。ViCoR 的快速反射分支固定关闭思考，其他辅助角色也须在两档间保持配置一致并单独记录。所有接口均需先验收图像输入、动作解析、流式输出与计费记录。</p>
+<p>实时模式下环境按原生规则推进。暂停仅由宿主在推理期间控制，玩家不能控钟。A 组 141 条路径中，89 条原生实时推进，52 条按操作推进。评估暂停影响时应分开报告。API 与时钟组合尚需接入验证。</p></section>
+
+</main>
+<script>
+const data={"h": [["GameStation GUI", "GameStation · Pure GUI", "https://github.com/xrose3159/GameStation", "游戏 CUA。用最近画面逐轮下指令，关闭上游自动暂停。"], ["Agent S", "Agent S", "https://github.com/simular-ai/Agent-S", "通用桌面 CUA。核对定位器是否可用同一模型，禁用额外搜索。"], ["Freefall", "Freefall", "https://github.com/walidboulanouar/freefall", "流式桌面控制。冻结无语音移植版，检查打断后旧指令是否仍会执行。"], ["NanoSkydive", "NanoSkydive", "https://github.com/TianyuCodings/NanoSkydive", "固定逐行派发，关闭人工指导。规划与执行共用同一模型和预算。"], ["smolagents", "smolagents · CodeAgent", "https://github.com/huggingface/smolagents", "在受限解释器中生成操作程序。仅开放公共观测与动作，禁读环境文件。"], ["AutoPILOT", "AutoPILOT", "https://arxiv.org/abs/2611.28202", "游戏闭环控制器。开局后生成，核对程序接管期间的动作数。需核验实现来源。"], ["ViCoR", "ViCoR", "https://arxiv.org/abs/2611.18723", "实时游戏中的视觉反射。记录触发来源、陈旧帧拒绝和重复写入。"], ["MiniSkydive", "MiniSkydive", "https://github.com/MiG-NJU/MiniSkydive", "实时桌面控制。保留异步协作，关闭外部提示并审计并发调用。"]], "groups": ["逐轮视觉决策", "流式与可中断控制", "编程控制", "多路协作"], "models": [["qwen3.8-flash", "Qwen3.8 Flash", ["enable_thinking=false", "enable_thinking=true"]], ["gpt-6.1-terra", "GPT-6.1 Terra", ["reasoning.effort=none", "reasoning.effort=medium"]]], "dims": [["响应速度", "动作控制", "推理与规划", "知识应用"], ["视觉空间", "语言与情境", "学习与记忆", "非视觉感知"]], "counts": [[36, 42, 38, 54], [54, 20, 8, 0]]}, el=id=>document.getElementById(id);
+let group=0,scope=0;
+function draw(){
+for(const [id,index] of [['group',group],['scope',scope]])[...el(id).children].forEach((b,i)=>{b.setAttribute('aria-pressed',String(index===i));b.onclick=()=>{if(id==='group')group=i;else scope=i;draw()}});
+const row=data.counts[group];
+let head='<thead><tr><th rowspan="3">模型</th><th rowspan="3">Harness</th>'+data.dims[group].map((d,i)=>'<th colspan="4" class="border">'+d+'　'+row[i]+'</th>').join('')+'</tr><tr>'+('<th colspan="2" class="border">思考关</th><th colspan="2">思考开</th>').repeat(4)+'</tr><tr>'+('<th class="border">实时</th><th>暂停</th><th>实时</th><th>暂停</th>').repeat(4)+'</tr></thead>';
+let body='';
+for(const [,model] of data.models)data.h.forEach(([n],i)=>{
+if(scope&&i%2)return;
+body+='<tr><td>'+(i?'':model)+'</td><td>'+n+(i%2?'':' <sup>首批</sup>')+'</td>'+row.map(c=>Array.from({length:4},(_,j)=>'<td class="'+(c?'weak':'na')+(j?'':' border')+'">'+(c?'—':'∅')+'</td>').join('')).join('')+'</tr>'});
+el('matrix').innerHTML=head+'<tbody>'+body+'</tbody>';
+el('foot').textContent=group?'B 组为 RC3 审查快照。非视觉感知尚无符合条件的题，其他三维还需要验收。':'A 组为 A-RC4，170 个计分任务按 141 条路径运行。表头数字为任务数。';
+el('hrows').innerHTML=data.h.map(([n,v,url,d],i)=>'<tr><td>'+data.groups[i>>1]+'</td><td><a href="'+url+'">'+v+' ↗</a></td><td>'+(i%2?'扩展':'<span class="num">首批</span>')+'</td><td>'+d+'</td></tr>').join('');
+}
+draw();
+
+</script></body></html>

@@ -1,0 +1,61 @@
+\clearpage
+\section{External Harnesses by Model, Reasoning Mode and Environment Clock}
+\label{sec:external-grid}
+\noindent
+To test how the choice of controller changes performance, we compare the same harnesses within each model. Each panel holds the task set fixed across rows. The two panels partition the eight abilities. All entries are prospective.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Planned scores by ability (0--100).} Each pair of columns gives the score with the environment running (R) or paused during inference (P). Off and On refer to model reasoning. A dash marks a pending measurement. The symbol $\emptyset$ marks an ability without eligible tasks in this snapshot.}
+\label{tab:external-grid}
+\begingroup
+\definecolor{mxink}{HTML}{234A65}
+\definecolor{mxlight}{HTML}{EDF3F7}
+\definecolor{mxrule}{HTML}{6A7D8B}
+\newcommand{\mxpair}{\multicolumn{2}{c}{\scriptsize Off} & \multicolumn{2}{c}{\scriptsize On}}
+\newcommand{\mxrp}{R & P & R & P}
+\newcommand{\mxd}{\textcolor[HTML]{8F9DA8}{\textendash}}
+\newcommand{\mxempty}{\textcolor[HTML]{77818B}{$\emptyset$}}
+\newcommand{\mxblock}{\mxd & \mxd & \mxd & \mxd}
+\newcommand{\mxblank}{\mxempty & \mxempty & \mxempty & \mxempty}
+\newcommand{\mxlast}{\mxblock}
+\newcommand{\mxrow}[3]{#1 & \textcolor{mxrule}{#2} & #3 & \mxblock & \mxblock & \mxblock & \mxlast \\}
+\newcommand{\mxmodel}[1]{%
+\mxrow{\textbf{#1}}{V}{\href{https://github.com/xrose3159/GameStation}{GameStation GUI}}%
+\mxrow{}{V}{\href{https://github.com/simular-ai/Agent-S}{Agent S}}%
+\mxrow{}{S}{\href{https://github.com/walidboulanouar/freefall}{Freefall}}%
+\mxrow{}{S}{\href{https://github.com/TianyuCodings/NanoSkydive}{NanoSkydive}}%
+\mxrow{}{C}{\href{https://github.com/huggingface/smolagents}{smolagents}}%
+\mxrow{}{C}{\href{https://arxiv.org/abs/2611.28202}{AutoPILOT}}%
+\mxrow{}{M}{\href{https://arxiv.org/abs/2611.18723}{ViCoR}}%
+\mxrow{}{M}{\href{https://github.com/MiG-NJU/MiniSkydive}{MiniSkydive}}}
+\newcommand{\mxpanel}[5]{%
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcl*{4}{cccc}@{}}
+\toprule
+\rowcolor{mxlight}\multicolumn{3}{l}{\color{mxink}\bfseries #1} &
+\multicolumn{4}{c}{\bfseries #2} & \multicolumn{4}{c}{\bfseries #3} & \multicolumn{4}{c}{\bfseries #4} & \multicolumn{4}{c}{\bfseries #5}\\
+\cmidrule(lr){4-7}\cmidrule(lr){8-11}\cmidrule(lr){12-15}\cmidrule(lr){16-19}
+& & & \mxpair & \mxpair & \mxpair & \mxpair\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17}\cmidrule(lr){18-19}
+Model & Type & Harness & \mxrp & \mxrp & \mxrp & \mxrp\\
+\midrule
+\mxmodel{Qwen3.8 Flash}
+\midrule
+\mxmodel{GPT-6.1 Terra}
+\bottomrule
+\end{tabular*}}
+\fontsize{8}{9.25}\selectfont
+\setlength{\tabcolsep}{1.1pt}
+\renewcommand{\arraystretch}{1.14}
+\mxpanel{A\enspace RC4}{Response speed}{Motor control}{Reasoning}{Knowledge}
+\par\medskip
+\renewcommand{\mxlast}{\mxblank}
+\mxpanel{B\enspace Under review}{Visuospatial}{Language}{Learning}{Nonvisual}
+\par\medskip
+\endgroup
+\begin{minipage}{\linewidth}\small
+\textbf{Controllers.} V denotes turn-based visual decisions, S streaming commands, C code execution, and M concurrent controllers. We propose the Pure GUI variant of GameStation and the CodeAgent variant of smolagents. Each port requires a compatibility check before scoring.\par\smallskip
+\textbf{Conditions.} Qwen uses explicit thinking off or on. GPT uses reasoning effort none or medium. These switches define within-model contrasts. We count all planner, grounding and control calls against one budget. No player receives a preparation interval. Only R measures real response speed. P is a diagnostic control.\par\smallskip
+\textbf{Coverage.} Panel A uses 170 task IDs across 141 paths. Panel B lists 82 candidates across the first three columns. Report each task once after averaging shared nodes across branches. Never pool results from different clocks or treat missing cells as zeros.
+\end{minipage}
+\end{table}
