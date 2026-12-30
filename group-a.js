@@ -11,23 +11,35 @@ function groupAClock(game){
     '实时驱动 · 主表推理期间按游戏原生规则运行。';
 }
 
-// Compose the new A cards with the untouched B rows. RC3 experiments keep their old IDs.
-async function groupA(data) {
-  const res=await fetch('rc4-A.json?v=rc4r1');
-  if(!res.ok)throw Error('A 组题卡不可用');
-  const plan=await res.json();
+// Review assignments never determine experiment inclusion or scoring.
+async function unifiedCatalog(data) {
+  const [plan,archive]=await Promise.all(['catalog.json?v=1230','rc4-A.json?v=rc4r1'].map(async url=>{
+    const r=await fetch(url);if(!r.ok)throw Error('Missing catalog');return r.json();
+  }));
   const {classes,split}=data;
-  const byID=new Map(plan.tasks.map(t=>[t.id,t]));
-  if(plan.version!=='A-RC4'||byID.size!==170||plan.tasks.length!==170)throw Error('RC4 manifest');
-  const b=data.rows.filter(r=>r.owner==='B');
+  const previous=new Map(archive.tasks.map(t=>[t.id,t]));
+  const bound=new Set(Object.values(plan.paths).flat());
+  if(plan.version!=='GB-20261230'||bound.size!==plan.bound||plan.tasks.length!==289)throw Error('Catalog mismatch');
+  for(const c of Object.values(classes))c.games=[];
+  split.ability={};
   const rows=[];
-  const legacy=new Set(b.map(t=>t.id));
-  for(const c of Object.values(classes)){
-    c.games=c.games.filter(g=>Object.keys(g.nodes).some(k=>legacy.has(k)));
-  }
   const games=new Map();
   for(const t of plan.tasks){
-    if(split.ability[t.game]!==t.dimension||!split.axes.A.includes(t.dimension)||legacy.has(t.id))throw Error(t.id);
+    if(t.bound!==bound.has(t.id))throw Error(t.id);
+    if(t.bound){
+      const old=previous.get(t.id);
+      if(old?.card_sha256!==t.card_sha256)throw Error('Historical ID drift '+t.id);
+      t.verified=old.verified;t.example=old.example;
+    }else{
+      data.platforms[t.game]=[t.id.slice(7,-3),t.platform];
+      t.start='审查设计 · 尚未绑定统一运行包';
+      t.controls='具体输入及观测权限待运行验收。';
+      t.budget='拟沿用统一上限，内部时限待核验。';
+      t.negative=t.review;
+      t.evidence='审查条目 '+t.source_ref;
+    }
+    split.ability[t.game]=t.dimension;
+    const owner=Object.keys(split.axes).find(k=>split.axes[k].includes(t.dimension));
     if(!games.has(t.game)){
       const g={game:t.game,kind:t.type,primary:t.type,source:'游戏',nodes:{},groups:[]};
       games.set(t.game,g);
@@ -35,31 +47,30 @@ async function groupA(data) {
     }
     const g=games.get(t.game);
     if(g.kind!==t.type||t.parent&&!g.nodes[t.parent])throw Error('题型或前置冲突 '+t.id);
-    const mode=t.type==='Mission'?'paths':t.type==='Level'?'sequence':'parallel';
-    const label=t.type==='Mission'?(t.parent?'完成「'+g.nodes[t.parent].title+'」后':'起点'):
+    const mode=t.type==='Mission'&&!t.bound?'parallel':t.type==='Mission'?'paths':t.type==='Level'?'sequence':'parallel';
+    const label=t.type==='Mission'&&!t.bound?'独立地图 · 题内按序计分':t.type==='Mission'?(t.parent?'完成「'+g.nodes[t.parent].title+'」后':'起点'):
       t.game==='GCompris'?t.name.split(' · ')[0]:t.game==='Aim Trainer 3D'?t.params.tier:
-      t.type==='Level'?'原生关卡':t.type==='Match'?'独立对局':'独立专项';
+      t.type==='Level'?'关卡':t.type==='Match'?'独立对局':'独立专项';
     let group=g.groups.find(s=>s.label===label);
     if(!group){group={label,mode,ids:[]};g.groups.push(group)}
     group.ids.push(t.id);
-    const node={title:t.name,ability:t.dimension,owner:'A',place:'主表候选',track:'A 组候选',requires:t.parent?[t.parent]:[],
+    const node={title:t.name,ability:t.dimension,owner,place:t.bound?'已有执行路径':t.stage,track:t.type,requires:t.parent?[t.parent]:[],
       steps:t.parent?[t.parent,t.id]:[t.id],goal:t.goal,evidence:t.rule,method:t.type+' · '+t.dimension,
       note:t.status,rules:t.controls,card_sha256:t.card_sha256,rc4:t};
     g.nodes[t.id]=node;
     rows.push({...node,id:t.id,game:t.game,kind:t.type,source:'游戏'});
-    data.reviews[t.id]={rc4:t,status:'未盲测',changed:true,rules:{
+    data.reviews[t.id]={rc4:t,status:t.bound?'未录入本版成绩':'待验收',changed:true,rules:{
       游戏介绍:t.game+' · '+t.type,观测与图例:t.start,操作方式:t.controls,当前任务:t.goal,
       胜利条件:t.rule,失败与限制:t.negative,资源预算:t.budget}};
   }
   for(const c of Object.values(classes)){
     if(!c.games.some(g=>g.game===c.default))c.default=c.games[0].game;
   }
-  classes.Mission.description='A 组各分支从根独立开局，同一路径内先完成父节点再继续。共享节点按各路径平均，每题只计一次。B 组沿用 RC3。';
-  rows.push(...b);
-  if(b.length!==82||games.size!==23||new Set(rows.map(t=>t.id)).size!==252)throw Error('分组数据异常');
-  return {...data,version:'A 组 RC4 · B 组 RC3',catalog:'rc4',plan,rows,games:new Set(rows.map(t=>t.game)).size,
-    total:rows.length,candidates:rows.length,excluded:[],split:{...split,reasons:{}},
-    codeURL:'https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/'+plan.commit+'/scripts/group_a'};
+  classes.Mission.description='分支任务从根独立开局，共享节点只计一次。独立地图的题内节点按顺序累计进度。';
+  if(games.size!==plan.games||new Set(rows.map(t=>t.id)).size!==rows.length)throw Error('Identity mismatch');
+  return {...data,version:'八维目录 · 2026.12.30',catalog:'unified',plan,rows,games:games.size,
+    total:rows.length,candidates:plan.bound,excluded:[],split:{...split,reasons:{}},
+    codeURL:'https://github.com/leiyingshan644-beep/game-agent-benchmark/tree/c58db54/scripts/group_a'};
 }
 
 function currentExample(t,open){
@@ -67,6 +78,15 @@ function currentExample(t,open){
   box.className='task-review';box.open=open;
   function add(host,tag,text,cls){
     const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;host.append(el);return el;
+  }
+  if(!t.bound){
+    add(box,'summary','审查依据 · '+t.stage);
+    const body=add(box,'div','','review-body');
+    add(body,'p',t.source_ref+' · '+t.rule);
+    add(body,'p','复核重点　'+t.review);
+    add(body,'p','目录编号仅用于追踪设计，未计入实验。','review-meta');
+    add(body,'a','查看审查原文 ↗').href='review-details.html#'+t.id;
+    return box;
   }
   add(box,'summary','核对任务 · 证据、反例与计分');
   const body=add(box,'div','','review-body');

@@ -1,865 +1,865 @@
-﻿实验组,厂商,模型,API,控制器,思考模式,环境时钟,尝试,分组,维度,候选题数,共同有效题数,首试分（0–100）,状态,版本,运行编号
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,候选参数待验证,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,候选参数待验证,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,候选参数待验证,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,候选参数待验证,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,B,视觉空间,54,,,待审,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,B,语言与情境,20,,,待审,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,B,学习与记忆,8,,,待审,,
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,B,非视觉感知,0,,,无题,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,B,视觉空间,54,,,待审,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,B,语言与情境,20,,,待审,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,B,学习与记忆,8,,,待审,,
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,B,非视觉感知,0,,,无题,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,A,响应速度,36,,,未确认支持，禁止启动,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,A,动作控制,42,,,未确认支持，禁止启动,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,A,推理与规划,38,,,未确认支持，禁止启动,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,A,知识应用,54,,,未确认支持，禁止启动,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,B,视觉空间,54,,,待审,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,B,语言与情境,20,,,待审,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,B,学习与记忆,8,,,待审,,
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,B,非视觉感知,0,,,无题,,
+﻿实验组,厂商,模型,API,控制器,思考模式,环境时钟,尝试,维度,共同有效题数,首试分（0–100）,状态,版本,运行编号,设计条目
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,响应速度,,,候选参数待验证,GB-20261230,,36
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,动作控制,,,候选参数待验证,GB-20261230,,42
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,推理与规划,,,候选参数待验证,GB-20261230,,38
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,知识应用,,,候选参数待验证,GB-20261230,,54
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,非视觉感知,,,待验收,GB-20261230,,21
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,视觉空间,,,待验收,GB-20261230,,56
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,语言与情境,,,待验收,GB-20261230,,21
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,学习与记忆,,,待验收,GB-20261230,,21
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,非视觉感知,,,待验收,GB-20261230,,21
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,响应速度,,,未确认支持，禁止启动,GB-20261230,,36
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,动作控制,,,未确认支持，禁止启动,GB-20261230,,42
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,推理与规划,,,未确认支持，禁止启动,GB-20261230,,38
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,知识应用,,,未确认支持，禁止启动,GB-20261230,,54
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,视觉空间,,,待验收,GB-20261230,,56
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,语言与情境,,,待验收,GB-20261230,,21
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,学习与记忆,,,待验收,GB-20261230,,21
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,非视觉感知,,,待验收,GB-20261230,,21

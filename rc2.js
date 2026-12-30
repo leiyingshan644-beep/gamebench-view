@@ -19,7 +19,7 @@ const rc2 = (() => {
       rows.some(t=>d.reviews[t.id].speed&&!ids.has(t.id)))throw Error('Review coverage mismatch');
     for(const t of current)t.owner=owners.get(t.ability);
     // Old deep links keep their evidence, even after the task leaves review.
-    const archivedTask=rows.find(t=>t.id===query.get('task')&&(!ids.has(t.id)||current.some(r=>r.id===t.id&&r.owner==='A')));
+    const archivedTask=rows.find(t=>t.id===query.get('task'));
     const historyPage=!location.pathname.endsWith('dimensions.html');
     if(historyPage&&(batch==='archive'||archivedTask)){
       return {...d,rows,archive:true,archivedTask,split};
@@ -45,14 +45,14 @@ const rc2 = (() => {
     if(!d.commit.startsWith('e7bf388')||d.eligible_for_score!==false||new Set(rows.map(t=>t.id)).size!==d.total||
        rows.length!==d.total||rows.filter(t=>t.source!=='游戏').length!==d.simulations)throw Error('RC2 mismatch');
     const selected=select(d,rows,await scope);
-    return selected.archive?selected:groupA(selected);
+    return selected.archive?selected:unifiedCatalog(selected);
   }) : Promise.resolve(null);
 
   function banner(el,d,legacy){
     el.hidden=false;
     el.classList.add('version-note');
     const line=document.createElement('b');
-    line.textContent=d?(d.archive?'RC3 原始存档 · 243 项':d.version+' · '+d.total+' 题'):'V4 · 历史目录';
+    line.textContent=d?(d.archive?'RC3 原始存档 · 243 项':d.version+' · '+d.total+' 项设计'):'V4 · 历史目录';
     el.append(line);
     function link(title,href){
       const a=document.createElement('a');
@@ -61,17 +61,17 @@ const rc2 = (() => {
     if(d){
       const caption=document.createElement('span');
       caption.textContent=d.archive?(d.archivedTask?'此题不在本轮审查中，保留原判据与记录。':'235 主表候选 · 6 补充仿真 · 2 依赖分支'):
-        d.games+' 款游戏 · A 组正例 '+d.plan.tasks.filter(t=>t.verified).length+' / 170 · B 组 82 题沿用旧版';
+        d.games+' 款游戏 · '+d.plan.bound+' 项有执行路径 · '+(d.total-d.plan.bound)+' 项待验收（含诊断）';
       el.append(caption);
       if(d.archive){
-        link('返回单维审查',legacy);
+        link('返回八维目录',legacy);
         for(const a of document.querySelectorAll('.task-views a')){
           const url=new URL(a.href);
           if(!url.search&&!url.pathname.endsWith('dimensions.html'))a.href+='?batch=archive';
         }
       }else{
-        link('A 组时钟与计分 ↗','design.html#score');
-        link('A / B 审查表 ↗','dimensions.html');
+        link('时钟与计分 ↗','design.html#score');
+        link('八维审查表 ↗','dimensions.html');
         link('原始存档',legacy+'?batch=archive');
       }
       link('查看 V4',legacy+'?batch=v4');
@@ -99,7 +99,7 @@ const rc2 = (() => {
     return Object.entries(names).map(([key,label])=>label+(t.checks[key]===true?' ✓':' 不适用')).join('　');
   }
   function evidence(d,t){
-    if(d.reviews[t.id]?.rc4)return d.codeURL;
+    if(d.reviews[t.id]?.rc4)return d.reviews[t.id].rc4.bound?d.codeURL:'review-details.html#'+t.id;
     if(t.id.startsWith('neverball_v4_'))return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/scripts/v5/evidence/p3_ball.jsonl';
     if(d.reviews[t.id]?.speed)return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/docs/evaluations/v5-1-live-execution/README.md';
     if(d.reviews[t.id]?.changed)return 'https://github.com/leiyingshan644-beep/game-agent-benchmark/blob/'+d.reviewCode+'/docs/development-log/2026-12-24-mission-review.md';

@@ -1,4 +1,6 @@
-"""python tools/export_group_a.py ../gb-group-a-review"""
+"""Historical RC4 export only. See tools/test_unified_catalog.py for current files.
+Build docs/catalog in the benchmark repo with python3 -m scripts.benchmark_catalog --export docs/catalog.
+python tools/export_group_a.py ../gb-group-a-review"""
 import csv
 import json
 import subprocess

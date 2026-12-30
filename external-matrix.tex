@@ -3,7 +3,7 @@
 
 \begin{table}[!ht]
 \centering
-\caption{\textbf{A1. Thinking mode and environment clock.} Each model and controller pair occupies one row. Each ability has four first-attempt conditions. Scores range from 0 to 100. Parentheses give task counts.}\label{tab:external-grid}
+\caption{\textbf{1. Thinking mode and environment clock.} Each model and controller pair occupies one row. Each ability has four first-attempt conditions. Scores range from 0 to 100. Counts refer to designs.}\label{tab:external-grid}
 \begingroup
 \fontsize{8.4}{10}\selectfont
 \setlength{\tabcolsep}{1pt}
@@ -59,7 +59,7 @@
 \end{tabular*}
 \endgroup
 \end{table}
-\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility and $\emptyset$ for an empty task pool.\par\medskip
+\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility.\par\medskip
 \noindent\textbf{Thinking mode.} Record the exact API parameters and model snapshot in the \href{https://leiyingshan644-beep.github.io/gamebench-view/experiment-log.csv}{experiment log}. Require evidence for each mode. Low effort alone does not establish that thinking was off.\par\medskip
 \noindent\textbf{Clock.} In realtime the game follows its native rules. In paused trials the host freezes the game during inference and deducts that wait from game time. Log wall time separately. Only realtime measures real response speed.\par\medskip
 \noindent\textbf{Design.} All 13 models use \href{https://github.com/xrose3159/GameStation}{GameStation Pure GUI} and \href{https://arxiv.org/abs/2611.18723}{ViCoR Full}. GPT-6.1 Terra also uses Freefall. The 27 rows yield 108 candidate conditions across all abilities. Table~\ref{tab:skydive} is a separate study.
@@ -68,7 +68,7 @@
 
 \begin{table}[!ht]
 \centering
-\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{A2. Reasoning and planning and knowledge application.} Use the same starts for all four conditions. Each score uses the first attempt. Parentheses give task counts.}
+\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{2. Reasoning and planning and knowledge application.} Use the same starts for all four conditions. Each score uses the first attempt. Counts refer to designs.}
 \begingroup
 \fontsize{8.4}{10}\selectfont
 \setlength{\tabcolsep}{1pt}
@@ -124,23 +124,23 @@
 \end{tabular*}
 \endgroup
 \end{table}
-\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility and $\emptyset$ for an empty task pool.\par\medskip
+\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility.\par\medskip
 \noindent\textbf{Thinking mode.} Record the exact API parameters and model snapshot in the \href{https://leiyingshan644-beep.github.io/gamebench-view/experiment-log.csv}{experiment log}. Require evidence for each mode. Low effort alone does not establish that thinking was off.\par\medskip
 \noindent\textbf{Clock.} In realtime the game follows its native rules. In paused trials the host freezes the game during inference and deducts that wait from game time. Log wall time separately. Only realtime measures real response speed.\par\medskip
-\noindent\textbf{Workload.} The 170 A-RC4 tasks share 141 paths per condition, for at most 15,228 first attempts. Average shared nodes across branches and count each node once. All roles share 500 calls per path.
+\noindent\textbf{Workload.} Of 289 designs, 170 share 141 paths per condition. The full workload awaits validation. Average shared nodes across branches and count each node once. All roles share 500 calls per path.
 \clearpage
 \noindent\textbf{Appendix F. Game controllers across thirteen vision-language models (continued)}
 
 \begin{table}[!ht]
 \centering
-\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{B1. Visuospatial and language and context.} Panel B awaits task review. Each score uses the first attempt. Parentheses give task counts.}
+\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{3. Visuospatial and language and context.} Each score uses the first attempt. Counts refer to designs.}
 \begingroup
 \fontsize{8.4}{10}\selectfont
 \setlength{\tabcolsep}{1pt}
 \renewcommand{\arraystretch}{1.24}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll*{8}{c}@{}}
 \toprule
- & & \multicolumn{4}{c}{\textbf{Visuospatial (54)}} & \multicolumn{4}{c}{\textbf{Language and context (20)}}\\
+ & & \multicolumn{4}{c}{\textbf{Visuospatial (56)}} & \multicolumn{4}{c}{\textbf{Language and context (21)}}\\
 \cmidrule(lr){3-6}\cmidrule(lr){7-10}
  & & \multicolumn{2}{c}{\textbf{thinking-off}} & \multicolumn{2}{c}{\textbf{thinking-on}} & \multicolumn{2}{c}{\textbf{thinking-off}} & \multicolumn{2}{c}{\textbf{thinking-on}}\\
 \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
@@ -189,100 +189,98 @@
 \end{tabular*}
 \endgroup
 \end{table}
-\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility and $\emptyset$ for an empty task pool.\par\medskip
+\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility.\par\medskip
 \noindent\textbf{Thinking mode.} Record the exact API parameters and model snapshot in the \href{https://leiyingshan644-beep.github.io/gamebench-view/experiment-log.csv}{experiment log}. Require evidence for each mode. Low effort alone does not establish that thinking was off.\par\medskip
 \noindent\textbf{Clock.} In realtime the game follows its native rules. In paused trials the host freezes the game during inference and deducts that wait from game time. Log wall time separately. Only realtime measures real response speed.\par\medskip
-\noindent\textbf{Coverage.} The 82 candidates in B need a separate release. Match initial states and tools across systems. Report paired valid counts in the export and document exclusions.
+\noindent\textbf{Coverage.} The 119 pending entries include prototypes and diagnostics. Match initial states and tools across systems. Report paired valid counts in the export and document exclusions.
 \clearpage
 \noindent\textbf{Appendix F. Game controllers across thirteen vision-language models (continued)}
 
 \begin{table}[!ht]
 \centering
-\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{B2. Learning and memory and nonvisual perception.} Panel B awaits task review. Each score uses the first attempt. Parentheses give task counts.}
+\caption*{\textit{Table~\ref{tab:external-grid} (continued).} \textbf{4. Learning and memory and nonvisual perception.} Each score uses the first attempt. Counts refer to designs.}
 \begingroup
 \fontsize{8.4}{10}\selectfont
 \setlength{\tabcolsep}{1pt}
 \renewcommand{\arraystretch}{1.24}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll*{8}{c}@{}}
 \toprule
- & & \multicolumn{4}{c}{\textbf{Learning and memory (8)}} & \multicolumn{4}{c}{\textbf{Nonvisual perception (0)}}\\
+ & & \multicolumn{4}{c}{\textbf{Learning and memory (21)}} & \multicolumn{4}{c}{\textbf{Nonvisual perception (21)}}\\
 \cmidrule(lr){3-6}\cmidrule(lr){7-10}
  & & \multicolumn{2}{c}{\textbf{thinking-off}} & \multicolumn{2}{c}{\textbf{thinking-on}} & \multicolumn{2}{c}{\textbf{thinking-off}} & \multicolumn{2}{c}{\textbf{thinking-on}}\\
 \cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
 \textbf{Model} & \textbf{Harness} & \scriptsize realtime & \scriptsize paused & \scriptsize realtime & \scriptsize paused & \scriptsize realtime & \scriptsize paused & \scriptsize realtime & \scriptsize paused\\
 \midrule
-\textbf{Qwen3.8 Flash} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{Qwen3.8 Flash} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{GPT-6 Luna} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{GPT-6 Luna} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{GPT-6.1 Terra} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & Freefall & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{GPT-6.1 Terra} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
+ & Freefall & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{GPT-6.3 Astra} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{GPT-6.3 Astra} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{Claude Haiku 5.5} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{Claude Haiku 5.5} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{Gemini 3.5 Flash-Lite} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{Gemini 3.5 Flash-Lite} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{GLM-4.6V} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{GLM-4.6V} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{Kimi K3.2 Flash} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{Kimi K3.2 Flash} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{DeepSeek V4.1 Flash} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{DeepSeek V4.1 Flash} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{Doubao Seed 2.0 Lite} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{Doubao Seed 2.0 Lite} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{Hunyuan Hy4} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{Hunyuan Hy4} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{MiMo V2.6 Flash} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{MiMo V2.6 Flash} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \midrule
-\textbf{MiniMax M3.1 Flash} & GameStation & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
- & ViCoR Full & -- & -- & -- & -- & $\emptyset$ & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+\textbf{MiniMax M3.1 Flash} & GameStation & -- & -- & -- & -- & -- & -- & -- & --\\
+ & ViCoR Full & -- & -- & -- & -- & -- & -- & -- & --\\
 \bottomrule
 \end{tabular*}
 \endgroup
 \end{table}
-\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility and $\emptyset$ for an empty task pool.\par\medskip
+\noindent\textbf{Reading the table.} Compare thinking modes at the same clock and clocks at the same thinking mode. Dashes mark pending results. Use N/A for confirmed incompatibility.\par\medskip
 \noindent\textbf{Thinking mode.} Record the exact API parameters and model snapshot in the \href{https://leiyingshan644-beep.github.io/gamebench-view/experiment-log.csv}{experiment log}. Require evidence for each mode. Low effort alone does not establish that thinking was off.\par\medskip
 \noindent\textbf{Clock.} In realtime the game follows its native rules. In paused trials the host freezes the game during inference and deducts that wait from game time. Log wall time separately. Only realtime measures real response speed.\par\medskip
-\noindent\textbf{Eligibility.} Nonvisual tasks require audited sensory evidence. Keep this ability empty until eligible tasks are available. Missing observations do not count as zero scores.
+\noindent\textbf{Eligibility.} The 21 designs include 14 auditory tasks and seven haptic diagnostics. Require verified signal delivery. Missing observations do not count as zero scores.
 \clearpage
 \section{Full-Duplex Study with Freefall and Skydive}\label{sec:sky}
 \noindent
 Run \href{https://github.com/walidboulanouar/freefall}{Freefall} with GPT-6.1 Terra at reasoning effort \texttt{none}. Evaluate \href{https://openai.com/index/meet-skydive/}{OpenAI Skydive} through the official desktop product. Record its build, input permissions and actual model label. A shared model name does not guarantee identical weights, inference settings or tools. If the backbone cannot be verified, limit conclusions to product-level differences.
 
 \begin{table}[!ht]
-\caption{\textbf{Realtime only. First-attempt scores and interaction checks.} $N$ counts tasks with valid evidence for both systems. Compute both scores on that intersection. $\Delta$ is Freefall minus Skydive in points. Dashes indicate pending measurements. $\emptyset$ indicates no eligible tasks.}
+\caption{\textbf{Realtime only. First-attempt scores and interaction checks.} $N$ counts tasks with valid evidence for both systems. Compute both scores on that intersection. $\Delta$ is Freefall minus Skydive in points. Dashes indicate pending measurements.}
 \label{tab:skydive}
 \centering\small
 \begingroup
 \renewcommand{\arraystretch}{1.42}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
-Ability & Pool & $N$ & Freefall & Skydive & $\Delta$\\
+Ability & Designs & $N$ & Freefall & Skydive & $\Delta$\\
 \midrule
-\rowcolor[HTML]{ECF3F7}\multicolumn{6}{l}{\textbf{A / RC4}}\\
 Response speed & 36 & -- & -- & -- & --\\
 Motor control & 42 & -- & -- & -- & --\\
 Reasoning and planning & 38 & -- & -- & -- & --\\
 Knowledge application & 54 & -- & -- & -- & --\\
-\rowcolor[HTML]{ECF3F7}\multicolumn{6}{l}{\textbf{B / Under review}}\\
-Visuospatial & 54 & -- & -- & -- & --\\
-Language and context & 20 & -- & -- & -- & --\\
-Learning and memory & 8 & -- & -- & -- & --\\
-Nonvisual perception & 0 & 0 & $\emptyset$ & $\emptyset$ & $\emptyset$\\
+Visuospatial & 56 & -- & -- & -- & --\\
+Language and context & 21 & -- & -- & -- & --\\
+Learning and memory & 21 & -- & -- & -- & --\\
+Nonvisual perception & 21 & -- & -- & -- & --\\
 \midrule
 \multicolumn{3}{l}{\textbf{Interaction checks}} & Freefall & Skydive & Unit\\
 \midrule
@@ -295,7 +293,7 @@ Nonvisual perception & 0 & 0 & $\emptyset$ & $\emptyset$ & $\emptyset$\\
 \endgroup
 \end{table}
 
-\noindent\textbf{Matched trials.} The A panel schedules up to 141 paths per system. Audit the compatible subset before scoring. Start each attempt with clean memory, a single written task card and the same real-time limit. Use the same initial conditions and terminal evidence. Report excluded games, missing traces and valid failures separately. Do not import scores from Table~\ref{tab:external-grid}.
+\noindent\textbf{Matched trials.} The current subset has 141 paths per system. Audit the compatible subset before scoring. Start each attempt with clean memory, a single written task card and the same real-time limit. Use the same initial conditions and terminal evidence. Report excluded games, missing traces and valid failures separately. Do not import scores from Table~\ref{tab:external-grid}.
 
 \medskip
 \noindent\textbf{Duplex validation.} In separate practice episodes, timestamp observation delivery during an ongoing action and test cancellation of a pending action after a controlled interruption. Do not inject extra instructions into scored trials. Streaming output alone cannot establish concurrent input handling. Distinguish externally observed behavior from instrumented events. Mark unobservable internals unknown.

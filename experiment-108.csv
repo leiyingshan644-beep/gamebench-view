@@ -1,109 +1,109 @@
-﻿实验组,厂商,模型,API,控制器,思考模式,环境时钟,尝试,范围,计划路径,核验状态
-T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,候选参数待验证
-T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,A-RC4,141,候选参数待验证
-T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,候选参数待验证
-T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,A-RC4,141,候选参数待验证
-T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
-T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,A-RC4,141,未确认支持，禁止启动
-T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,A-RC4,141,未确认支持，禁止启动
-T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,A-RC4,141,未确认支持，禁止启动
+﻿实验组,厂商,模型,API,控制器,思考模式,环境时钟,尝试,范围,核验状态,已绑定路径,全库路径,设计条目,待验收
+T01a,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T01b,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T01c,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T01d,阿里,Qwen3.8 Flash,qwen3.8-flash,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T02a,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T02b,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T02c,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T02d,阿里,Qwen3.8 Flash,qwen3.8-flash,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T03a,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T03b,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T03c,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T03d,OpenAI,GPT-6 Luna,gpt-6-luna,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T04a,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T04b,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T04c,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T04d,OpenAI,GPT-6 Luna,gpt-6-luna,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T05a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T05b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T05c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T05d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T06a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T06b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T06c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T06d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T07a,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T07b,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T07c,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T07d,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T08a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T08b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T08c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T08d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T09a,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T09b,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T09c,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T09d,OpenAI,GPT-6.3 Astra,gpt-6.3-astra,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T10a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T10b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T10c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T10d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T11a,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T11b,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T11c,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T11d,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T12a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T12b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T12c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T12d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T13a,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T13b,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T13c,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T13d,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T14a,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T14b,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T14c,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T14d,智谱,GLM-4.6V,glm-4.6v,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T15a,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T15b,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T15c,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T15d,智谱,GLM-4.6V,glm-4.6v,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T16a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T16b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T16c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T16d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T17a,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T17b,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T17c,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T17d,月之暗面,Kimi K3.2 Flash,kimi-k3.2-flash,ViCoR Full,thinking-on,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T18a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T18b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T18c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T18d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T19a,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,realtime,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T19b,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-off,paused,首试,GB-20261230,候选参数待验证,141,待冻结,289,119
+T19c,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T19d,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,ViCoR Full,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T20a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T20b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T20c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T20d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T21a,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T21b,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T21c,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T21d,字节跳动,Doubao Seed 2.0 Lite,doubao-seed-2-0-lite-260428,ViCoR Full,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T22a,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T22b,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T22c,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T22d,腾讯,混元 Hy4,hy4,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T23a,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T23b,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T23c,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T23d,腾讯,混元 Hy4,hy4,ViCoR Full,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T24a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T24b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T24c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T24d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T25a,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T25b,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T25c,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T25d,小米,MiMo V2.6 Flash,mimo-v2.6-flash,ViCoR Full,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T26a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T26b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T26c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T26d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,GameStation Pure GUI,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T27a,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T27b,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-off,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T27c,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,realtime,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119
+T27d,MiniMax,MiniMax M3.1 Flash,minimax-m3.1-flash,ViCoR Full,thinking-on,paused,首试,GB-20261230,未确认支持，禁止启动,141,待冻结,289,119

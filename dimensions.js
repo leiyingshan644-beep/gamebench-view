@@ -42,7 +42,7 @@
       }
     }
   }
-  const rows = catalog.rows.filter(t => t.place === '主表候选').map(t => {
+  const rows = catalog.rows.map(t => {
     const owner = owners.get(t.game);
     const review = catalog.reviews[t.id];
     const speed = t.ability === '响应速度';
@@ -55,7 +55,7 @@
     return {...t, title, owner, review, priority, wins, speed};
   });
   const games = list => new Set(list.map(t => t.game));
-  if(rows.length!==252||games(rows).size!==35)throw Error('Invalid current set');
+  if(rows.length!==catalog.total||games(rows).size!==catalog.games)throw Error('Invalid current set');
   let team = ['A','B'].includes(params.get('group')) ? params.get('group') : '';
   let axis = params.get('axis');
   let game = params.get('game');
@@ -87,7 +87,7 @@
     el(summary,'span',t.kind,t.kind+' kind');
     el(summary,'b',t.title);
     const flags = el(summary,'span',null,'flags');
-    if(t.rc4)el(flags,'span',t.rc4.verified?'有通关正例':'待通关验证',t.rc4.verified?'reviewed':'flag');
+    if(t.rc4)el(flags,'span',!t.rc4.bound?t.rc4.stage:t.rc4.verified?'有通关正例':'待通关验证',t.rc4.verified?'reviewed':'flag');
     else el(flags,'span',t.priority?'单次未过':'单次通过',t.priority?'flag':'history');
     const info = el(block,'div',null,'info');
     el(info,'code',t.id);
@@ -134,17 +134,17 @@
   }
 
   function render() {
-    $('export').href=(team==='B'?'single-':'rc4-')+(team||'tasks')+'.csv';
+    $('export').href=team?'audit-'+team+'.csv':'catalog.csv';
     $('export').textContent=team?'下载 '+team+' 组审查表 ↓':'下载全部审查表 ↓';
     const pool = rows.filter(t => !team || team === t.owner);
     for (const button of $('teams').children) button.setAttribute('aria-pressed',button.dataset.team === team);
-    $('count').textContent = '仅优先待审 · '+pool.filter(t => t.priority).length;
+    $('count').textContent = '待验收或缺正例 · '+pool.filter(t => t.priority).length;
     const query = $('query').value.trim().toLowerCase();
     const matches = pool.filter(t => (!$('priority').checked || t.priority) &&
       [t.game,t.title,t.id,t.goal].some(s => s.toLowerCase().includes(query)));
     const aTasks=matches.filter(t=>t.rc4);
     $('total').textContent = games(matches).size+' 款游戏 · '+matches.length+' 题'+
-      (aTasks.length?'　A 组通关正例 '+aTasks.filter(t=>t.rc4.verified).length+' / '+aTasks.length:'');
+      (aTasks.length?'　已有执行路径 '+aTasks.filter(t=>t.rc4.bound).length+' / '+aTasks.length:'');
     const lists = axes.map(a => matches.filter(t => t.ability === a));
     const max = Math.max(1,...lists.map(list => list.length));
     if (!matches.some(t => t.ability === axis)) axis = axes.find((_,i) => lists[i].length);
@@ -152,10 +152,10 @@
       const list = lists[i];
       button.hidden = Boolean(team && byAxis.get(axes[i]) !== team);
       button.disabled = !list.length;
-      const label = byAxis.get(axes[i])+' 组 · ';
+      const label = '';
       button.setAttribute('aria-pressed',axes[i] === axis);
       button.querySelector('strong').textContent = list.length+' 题';
-      button.querySelector('small').textContent = label+(list.length ? games(list).size+' 款游戏'+(byAxis.get(axes[i])==='A'?' · 正例 '+list.filter(t=>t.rc4?.verified).length:' · RC3') :
+      button.querySelector('small').textContent = label+(list.length ? games(list).size+' 款游戏'+' · 已绑定 '+list.filter(t=>t.rc4.bound).length :
         pool.some(t => t.ability === axes[i]) ? '无匹配任务' : '待补独立游戏');
       button.querySelector('i').style.width = 100*list.length/max+'%';
     }
@@ -173,13 +173,13 @@
       const button = el($('items'),'button');
       button.setAttribute('aria-pressed',game === name);
       el(button,'span',name);
-      el(button,'small',team ? entries.length : owners.get(name)+' · '+entries.length);
+      el(button,'small',entries.length);
       button.onclick = () => { game = name; task = ''; render(); };
       el($('mobile'),'option',name+' · '+entries.length+' 题').value = name;
     }
     $('mobile').value = game;
     $('name').textContent = game;
-    $('meta').textContent = owners.get(game)+' 组 · '+axis+' · '+current.entries.length+' 题';
+    $('meta').textContent = axis+' · '+current.entries.length+' 题';
     if (!current.entries.some(t => t.id === task)) task = current.entries[0].id;
     for (const t of current.entries) showTask(t);
     sync();
@@ -187,7 +187,7 @@
 
   for (const key of ['','A','B']) {
     const n = rows.filter(t => !key || key === t.owner).length;
-    const button = el($('teams'),'button',(key ? key+' 组' : '全部')+' '+n);
+    const button = el($('teams'),'button',(key ? '审查 '+key : '全部')+' '+n);
     button.dataset.team = key;
     button.onclick = () => {
       team = key;

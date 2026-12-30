@@ -1,17 +1,17 @@
-﻿实验组,厂商,模型,API,控制器,思考模式,环境时钟,尝试,分组,维度,候选题数,共同有效题数,首试分（0–100）,状态,版本,运行编号,接收新观测与执行重叠,中断后旧动作撤销,证据可见性,首个有效动作延迟中位数（ms）,端到端用时中位数（s）,模型实测标识,排除原因
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,响应速度,36,,,候选参数待验证,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,动作控制,42,,,候选参数待验证,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,推理与规划,38,,,候选参数待验证,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,A,知识应用,54,,,候选参数待验证,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,视觉空间,54,,,待审,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,语言与情境,20,,,待审,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,学习与记忆,8,,,待审,,,,,,,,,
-D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,B,非视觉感知,0,,,无题,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,A,响应速度,36,,,产品与版本待核,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,A,动作控制,42,,,产品与版本待核,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,A,推理与规划,38,,,产品与版本待核,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,A,知识应用,54,,,产品与版本待核,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,B,视觉空间,54,,,待审,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,B,语言与情境,20,,,待审,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,B,学习与记忆,8,,,待审,,,,,,,,,
-D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,B,非视觉感知,0,,,无题,,,,,,,,,
+﻿实验组,厂商,模型,API,控制器,思考模式,环境时钟,尝试,维度,共同有效题数,首试分（0–100）,状态,版本,运行编号,接收新观测与执行重叠,中断后旧动作撤销,证据可见性,首个有效动作延迟中位数（ms）,端到端用时中位数（s）,模型实测标识,排除原因,设计条目
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,响应速度,,,候选参数待验证,GB-20261230,,,,,,,,,36
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,动作控制,,,候选参数待验证,GB-20261230,,,,,,,,,42
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,推理与规划,,,候选参数待验证,GB-20261230,,,,,,,,,38
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,知识应用,,,候选参数待验证,GB-20261230,,,,,,,,,54
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,视觉空间,,,待验收,GB-20261230,,,,,,,,,56
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,语言与情境,,,待验收,GB-20261230,,,,,,,,,21
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,学习与记忆,,,待验收,GB-20261230,,,,,,,,,21
+D01,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,Freefall,thinking-off,realtime,首试,非视觉感知,,,待验收,GB-20261230,,,,,,,,,21
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,响应速度,,,产品与版本待核,GB-20261230,,,,,,,,,36
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,动作控制,,,产品与版本待核,GB-20261230,,,,,,,,,42
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,推理与规划,,,产品与版本待核,GB-20261230,,,,,,,,,38
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,知识应用,,,产品与版本待核,GB-20261230,,,,,,,,,54
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,视觉空间,,,待验收,GB-20261230,,,,,,,,,56
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,语言与情境,,,待验收,GB-20261230,,,,,,,,,21
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,学习与记忆,,,待验收,GB-20261230,,,,,,,,,21
+D02,OpenAI,Terra 待核,,OpenAI Skydive,原生待核,realtime,首试,非视觉感知,,,待验收,GB-20261230,,,,,,,,,21
